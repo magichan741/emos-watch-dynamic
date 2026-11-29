@@ -1,7 +1,7 @@
 {
   "name": "最新电影",
   "cover": "https://image.tmdb.org/t/p/w780/aynC9gZOtwoyZx05l00wYmSxpqc.jpg",
-  "updated_at": "2026-11-29 01:01:29",
+  "updated_at": "2026-11-29 11:54:21",
   "videos": [
     {
       "tmdb_id": 1480665,
@@ -1246,16 +1246,10 @@
       "sort": 52
     },
     {
-      "tmdb_id": 1269325,
-      "tmdb_type": "movie",
-      "title": "误杀瞒天记3",
-      "sort": 52
-    },
-    {
       "tmdb_id": 1786738,
       "tmdb_type": "movie",
       "title": "恐怖直播",
-      "sort": 53
+      "sort": 52
     },
     {
       "tmdb_id": 1763619,
@@ -1279,7 +1273,7 @@
       "tmdb_id": 1632103,
       "tmdb_type": "movie",
       "title": "La città dei vivi",
-      "sort": 54
+      "sort": 53
     },
     {
       "tmdb_id": 1599191,
@@ -1303,6 +1297,12 @@
       "tmdb_id": 1423712,
       "tmdb_type": "movie",
       "title": "Monsieur",
+      "sort": 54
+    },
+    {
+      "tmdb_id": 1269325,
+      "tmdb_type": "movie",
+      "title": "误杀瞒天记3",
       "sort": 55
     },
     {
