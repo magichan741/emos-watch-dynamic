@@ -928,6 +928,17 @@
    45
   ]
  },
+ "279601": {
+  "episodes": 4,
+  "genres": [
+   35,
+   10751
+  ],
+  "networks": [
+   "Netflix"
+  ],
+  "runtime": []
+ },
  "280632": {
   "episodes": 32,
   "genres": [
@@ -1026,6 +1037,17 @@
   "runtime": [
    45
   ]
+ },
+ "284512": {
+  "episodes": 36,
+  "genres": [
+   9648,
+   18
+  ],
+  "networks": [
+   "Mango TV"
+  ],
+  "runtime": []
  },
  "284558": {
   "episodes": 8,
@@ -1231,6 +1253,16 @@
   ],
   "runtime": []
  },
+ "288670": {
+  "episodes": 20,
+  "genres": [
+   35
+  ],
+  "networks": [
+   "Sky One"
+  ],
+  "runtime": []
+ },
  "288673": {
   "episodes": 8,
   "genres": [
@@ -1375,6 +1407,17 @@
   ],
   "networks": [
    "Netflix"
+  ],
+  "runtime": []
+ },
+ "292696": {
+  "episodes": 40,
+  "genres": [
+   18,
+   35
+  ],
+  "networks": [
+   "Tencent Video"
   ],
   "runtime": []
  },
@@ -1609,6 +1652,17 @@
   "genres": [
    80,
    9648
+  ],
+  "networks": [
+   "Netflix"
+  ],
+  "runtime": []
+ },
+ "300527": {
+  "episodes": 8,
+  "genres": [
+   35,
+   18
   ],
   "networks": [
    "Netflix"
@@ -2126,6 +2180,18 @@
   ],
   "networks": [
    "Netflix"
+  ],
+  "runtime": []
+ },
+ "320958": {
+  "episodes": 85,
+  "genres": [
+   18,
+   10766,
+   10751
+  ],
+  "networks": [
+   "Las Estrellas"
   ],
   "runtime": []
  },
