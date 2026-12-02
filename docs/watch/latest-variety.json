@@ -1,7 +1,7 @@
 {
   "name": "最新热播综艺",
   "cover": "https://image.tmdb.org/t/p/w780/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
-  "updated_at": "2026-12-01 20:03:07",
+  "updated_at": "2026-12-02 13:58:11",
   "videos": [
     {
       "tmdb_id": 154770,
@@ -100,15 +100,15 @@
       "sort": 16
     },
     {
-      "tmdb_id": 108433,
-      "tmdb_type": "tv",
-      "title": "十三邀",
-      "sort": 17
-    },
-    {
       "tmdb_id": 338938,
       "tmdb_type": "tv",
       "title": "后会友期",
+      "sort": 17
+    },
+    {
+      "tmdb_id": 108433,
+      "tmdb_type": "tv",
+      "title": "十三邀",
       "sort": 18
     },
     {
@@ -142,15 +142,15 @@
       "sort": 23
     },
     {
-      "tmdb_id": 207023,
-      "tmdb_type": "tv",
-      "title": "鲁健访谈",
-      "sort": 24
-    },
-    {
       "tmdb_id": 239038,
       "tmdb_type": "tv",
       "title": "爱的修学旅行",
+      "sort": 24
+    },
+    {
+      "tmdb_id": 207023,
+      "tmdb_type": "tv",
+      "title": "鲁健访谈",
       "sort": 25
     },
     {
@@ -160,16 +160,22 @@
       "sort": 26
     },
     {
-      "tmdb_id": 331649,
-      "tmdb_type": "tv",
-      "title": "大哥小助理",
-      "sort": 27
-    },
-    {
       "tmdb_id": 255818,
       "tmdb_type": "tv",
       "title": "此生要去的100个地方",
+      "sort": 27
+    },
+    {
+      "tmdb_id": 331649,
+      "tmdb_type": "tv",
+      "title": "大哥小助理",
       "sort": 28
+    },
+    {
+      "tmdb_id": 301350,
+      "tmdb_type": "tv",
+      "title": "陈鲁豫·慢谈",
+      "sort": 29
     }
   ]
 }
