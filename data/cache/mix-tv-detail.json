@@ -779,6 +779,17 @@
    "Tencent Video"
   ]
  },
+ "272938": {
+  "genres": [
+   35,
+   10759,
+   10765
+  ],
+  "networks": [
+   "iQiyi",
+   "Youku"
+  ]
+ },
  "273160": {
   "genres": [
    18,
@@ -1403,6 +1414,16 @@
   ],
   "networks": [
    "MGM+"
+  ]
+ },
+ "286988": {
+  "genres": [
+   18,
+   35
+  ],
+  "networks": [
+   "Hunan Television",
+   "Mango TV"
   ]
  },
  "287009": {
