@@ -1,7 +1,7 @@
 {
   "name": "最新热播综艺",
   "cover": "https://image.tmdb.org/t/p/w780/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
-  "updated_at": "2026-12-03 02:25:46",
+  "updated_at": "2026-12-03 18:25:07",
   "videos": [
     {
       "tmdb_id": 154770,
@@ -100,15 +100,15 @@
       "sort": 16
     },
     {
-      "tmdb_id": 338938,
-      "tmdb_type": "tv",
-      "title": "后会友期",
-      "sort": 17
-    },
-    {
       "tmdb_id": 108433,
       "tmdb_type": "tv",
       "title": "十三邀",
+      "sort": 17
+    },
+    {
+      "tmdb_id": 338938,
+      "tmdb_type": "tv",
+      "title": "后会友期",
       "sort": 18
     },
     {
@@ -142,21 +142,21 @@
       "sort": 23
     },
     {
+      "tmdb_id": 239038,
+      "tmdb_type": "tv",
+      "title": "爱的修学旅行",
+      "sort": 24
+    },
+    {
       "tmdb_id": 206367,
       "tmdb_type": "tv",
       "title": "这就是中国",
-      "sort": 24
+      "sort": 25
     },
     {
       "tmdb_id": 207023,
       "tmdb_type": "tv",
       "title": "鲁健访谈",
-      "sort": 25
-    },
-    {
-      "tmdb_id": 239038,
-      "tmdb_type": "tv",
-      "title": "爱的修学旅行",
       "sort": 26
     },
     {
