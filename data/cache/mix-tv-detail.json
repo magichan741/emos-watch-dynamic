@@ -1092,6 +1092,15 @@
    "iQiyi"
   ]
  },
+ "280916": {
+  "genres": [
+   18,
+   35
+  ],
+  "networks": [
+   "Tencent Video"
+  ]
+ },
  "280948": {
   "genres": [
    35,
@@ -1524,6 +1533,14 @@
    "Mango TV"
   ]
  },
+ "287976": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "TF1"
+  ]
+ },
  "288385": {
   "genres": [
    9648,
@@ -1770,6 +1787,14 @@
    10759,
    18,
    9648
+  ],
+  "networks": [
+   "BBC One"
+  ]
+ },
+ "292108": {
+  "genres": [
+   35
   ],
   "networks": [
    "BBC One"
@@ -2365,6 +2390,15 @@
   ],
   "networks": [
    "Cosmote TV"
+  ]
+ },
+ "306129": {
+  "genres": [
+   18,
+   9648
+  ],
+  "networks": [
+   "Fuji TV"
   ]
  },
  "306207": {
