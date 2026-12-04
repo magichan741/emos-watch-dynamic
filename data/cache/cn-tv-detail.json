@@ -489,6 +489,22 @@
   "runtime": [],
   "status": "Ended"
  },
+ "274660": {
+  "episodes": 40,
+  "genres": [
+   18,
+   10765
+  ],
+  "networks": [
+   "Mango TV",
+   "Tencent Video"
+  ],
+  "platform": "Mango TV",
+  "runtime": [
+   45
+  ],
+  "status": "Returning Series"
+ },
  "275297": {
   "episodes": 40,
   "genres": [
