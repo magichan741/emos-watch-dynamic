@@ -1088,6 +1088,19 @@
   "runtime": [],
   "status": "Ended"
  },
+ "300451": {
+  "episodes": 1,
+  "genres": [
+   9648,
+   18
+  ],
+  "networks": [
+   "Youku"
+  ],
+  "platform": "Youku",
+  "runtime": [],
+  "status": "Returning Series"
+ },
  "301345": {
   "episodes": 36,
   "genres": [
