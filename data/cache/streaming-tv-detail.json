@@ -373,6 +373,17 @@
   ],
   "runtime": []
  },
+ "253960": {
+  "episodes": 8,
+  "genres": [
+   10765,
+   80
+  ],
+  "networks": [
+   "Netflix"
+  ],
+  "runtime": []
+ },
  "254071": {
   "episodes": 6,
   "genres": [
@@ -1467,6 +1478,17 @@
   ],
   "networks": [
    "FOX"
+  ],
+  "runtime": []
+ },
+ "291392": {
+  "episodes": 32,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Hunan Television",
+   "Mango TV"
   ],
   "runtime": []
  },
