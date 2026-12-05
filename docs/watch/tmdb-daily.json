@@ -1,24 +1,24 @@
 {
   "name": "TMDB 每日热门",
-  "cover": "https://image.tmdb.org/t/p/w780/f3NfaHrYoLlPpMMIoI5DkPdtkhY.jpg",
-  "updated_at": "2026-12-05 01:11:45",
+  "cover": "https://image.tmdb.org/t/p/w780/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
+  "updated_at": "2026-12-05 12:39:17",
   "videos": [
-    {
-      "tmdb_id": 1137888,
-      "tmdb_type": "movie",
-      "title": "丢失的圣诞礼物",
-      "sort": 1
-    },
     {
       "tmdb_id": 1003596,
       "tmdb_type": "movie",
       "title": "复仇者联盟5",
-      "sort": 2
+      "sort": 1
     },
     {
       "tmdb_id": 1379537,
       "tmdb_type": "movie",
       "title": "画廊主",
+      "sort": 2
+    },
+    {
+      "tmdb_id": 1137888,
+      "tmdb_type": "movie",
+      "title": "丢失的圣诞礼物",
       "sort": 3
     },
     {
@@ -28,93 +28,93 @@
       "sort": 4
     },
     {
-      "tmdb_id": 288672,
-      "tmdb_type": "tv",
-      "title": "傲慢与偏见",
-      "sort": 5
-    },
-    {
-      "tmdb_id": 1591961,
+      "tmdb_id": 1400940,
       "tmdb_type": "movie",
-      "title": "疯了！我的女友是女性主义者",
-      "sort": 6
+      "title": "泥面人",
+      "sort": 5
     },
     {
       "tmdb_id": 969681,
       "tmdb_type": "movie",
       "title": "蜘蛛侠：崭新之日",
-      "sort": 7
-    },
-    {
-      "tmdb_id": 1588626,
-      "tmdb_type": "movie",
-      "title": "重返心动圣诞",
-      "sort": 8
-    },
-    {
-      "tmdb_id": 1078446,
-      "tmdb_type": "movie",
-      "title": "暴力之夜2",
-      "sort": 9
-    },
-    {
-      "tmdb_id": 1255833,
-      "tmdb_type": "movie",
-      "title": "鲸口脱险",
-      "sort": 10
-    },
-    {
-      "tmdb_id": 259909,
-      "tmdb_type": "tv",
-      "title": "嗜血法医：杀魔复生",
-      "sort": 11
-    },
-    {
-      "tmdb_id": 157061,
-      "tmdb_type": "tv",
-      "title": "魔鬼时刻",
-      "sort": 12
-    },
-    {
-      "tmdb_id": 1400940,
-      "tmdb_type": "movie",
-      "title": "泥面人",
-      "sort": 13
+      "sort": 6
     },
     {
       "tmdb_id": 1368337,
       "tmdb_type": "movie",
       "title": "奥德赛",
+      "sort": 7
+    },
+    {
+      "tmdb_id": 157061,
+      "tmdb_type": "tv",
+      "title": "魔鬼时刻",
+      "sort": 8
+    },
+    {
+      "tmdb_id": 1255833,
+      "tmdb_type": "movie",
+      "title": "鲸口脱险",
+      "sort": 9
+    },
+    {
+      "tmdb_id": 1519780,
+      "tmdb_type": "movie",
+      "title": "小屁孩日记：圣诞节大暴走",
+      "sort": 10
+    },
+    {
+      "tmdb_id": 288672,
+      "tmdb_type": "tv",
+      "title": "Pride and Prejudice",
+      "sort": 11
+    },
+    {
+      "tmdb_id": 1591961,
+      "tmdb_type": "movie",
+      "title": "疯了！我的女友是女性主义者",
+      "sort": 12
+    },
+    {
+      "tmdb_id": 259909,
+      "tmdb_type": "tv",
+      "title": "嗜血法医：杀魔复生",
+      "sort": 13
+    },
+    {
+      "tmdb_id": 1058424,
+      "tmdb_type": "movie",
+      "title": "希望",
       "sort": 14
     },
     {
-      "tmdb_id": 334379,
-      "tmdb_type": "tv",
-      "title": "火焰女皇",
+      "tmdb_id": 1078446,
+      "tmdb_type": "movie",
+      "title": "暴力之夜2",
       "sort": 15
-    },
-    {
-      "tmdb_id": 294607,
-      "tmdb_type": "tv",
-      "title": "三位一体：核灭边缘",
-      "sort": 16
-    },
-    {
-      "tmdb_id": 1402181,
-      "tmdb_type": "movie",
-      "title": "சீன்",
-      "sort": 17
-    },
-    {
-      "tmdb_id": 1616675,
-      "tmdb_type": "movie",
-      "title": "枕边秘密",
-      "sort": 18
     },
     {
       "tmdb_id": 1801852,
       "tmdb_type": "movie",
       "title": "弗拉格尔石窟：节日礼物",
+      "sort": 16
+    },
+    {
+      "tmdb_id": 340516,
+      "tmdb_type": "tv",
+      "title": "十二月风起时",
+      "sort": 17
+    },
+    {
+      "tmdb_id": 294607,
+      "tmdb_type": "tv",
+      "title": "三位一体：核灭边缘",
+      "sort": 18
+    },
+    {
+      "tmdb_id": 1588626,
+      "tmdb_type": "movie",
+      "title": "重返心动圣诞",
       "sort": 19
     },
     {

@@ -875,6 +875,14 @@
    "Netflix"
   ]
  },
+ "276472": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "JTBC"
+  ]
+ },
  "277439": {
   "genres": [
    80,
@@ -1293,6 +1301,14 @@
   ],
   "networks": [
    "tvN"
+  ]
+ },
+ "284753": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Netflix"
   ]
  },
  "284825": {
@@ -2732,6 +2748,15 @@
    "Kanal D"
   ]
  },
+ "318560": {
+  "genres": [
+   80,
+   18
+  ],
+  "networks": [
+   "START"
+  ]
+ },
  "318634": {
   "genres": [
    18
@@ -2849,6 +2874,15 @@
   ],
   "networks": [
    "Netflix"
+  ]
+ },
+ "322571": {
+  "genres": [
+   9648,
+   18
+  ],
+  "networks": [
+   "Prime Video"
   ]
  },
  "323411": {

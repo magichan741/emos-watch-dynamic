@@ -1,7 +1,7 @@
 {
   "name": "最新日漫",
   "cover": "https://image.tmdb.org/t/p/w780/id15rr4VKQOrxBBBgMe7MfITzTT.jpg",
-  "updated_at": "2026-12-05 01:11:45",
+  "updated_at": "2026-12-05 12:39:17",
   "videos": [
     {
       "tmdb_id": 326247,
@@ -132,7 +132,7 @@
     {
       "tmdb_id": 337456,
       "tmdb_type": "tv",
-      "title": "ゆうさんち！from 遊ハち",
+      "title": "欢迎光临游之家！",
       "sort": 22
     },
     {
