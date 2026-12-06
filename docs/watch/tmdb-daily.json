@@ -1,18 +1,18 @@
 {
   "name": "TMDB 每日热门",
-  "cover": "https://image.tmdb.org/t/p/w780/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
-  "updated_at": "2026-12-06 01:20:41",
+  "cover": "https://image.tmdb.org/t/p/w780/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
+  "updated_at": "2026-12-06 12:13:26",
   "videos": [
-    {
-      "tmdb_id": 1003596,
-      "tmdb_type": "movie",
-      "title": "复仇者联盟5",
-      "sort": 1
-    },
     {
       "tmdb_id": 1400940,
       "tmdb_type": "movie",
       "title": "泥面人",
+      "sort": 1
+    },
+    {
+      "tmdb_id": 1003596,
+      "tmdb_type": "movie",
+      "title": "复仇者联盟5",
       "sort": 2
     },
     {
@@ -28,9 +28,9 @@
       "sort": 4
     },
     {
-      "tmdb_id": 1170608,
-      "tmdb_type": "movie",
-      "title": "沙丘3",
+      "tmdb_id": 258862,
+      "tmdb_type": "tv",
+      "title": "神之珠",
       "sort": 5
     },
     {
@@ -40,9 +40,9 @@
       "sort": 6
     },
     {
-      "tmdb_id": 157061,
-      "tmdb_type": "tv",
-      "title": "魔鬼时刻",
+      "tmdb_id": 1170608,
+      "tmdb_type": "movie",
+      "title": "沙丘3",
       "sort": 7
     },
     {
@@ -52,27 +52,27 @@
       "sort": 8
     },
     {
+      "tmdb_id": 1255833,
+      "tmdb_type": "movie",
+      "title": "鲸口脱险",
+      "sort": 9
+    },
+    {
+      "tmdb_id": 302987,
+      "tmdb_type": "tv",
+      "title": "天赋",
+      "sort": 10
+    },
+    {
       "tmdb_id": 1519780,
       "tmdb_type": "movie",
       "title": "小屁孩日记：圣诞节大暴走",
-      "sort": 9
+      "sort": 11
     },
     {
       "tmdb_id": 1402181,
       "tmdb_type": "movie",
       "title": "案发现场",
-      "sort": 10
-    },
-    {
-      "tmdb_id": 1255833,
-      "tmdb_type": "movie",
-      "title": "鲸口脱险",
-      "sort": 11
-    },
-    {
-      "tmdb_id": 258862,
-      "tmdb_type": "tv",
-      "title": "神之珠",
       "sort": 12
     },
     {
@@ -88,27 +88,27 @@
       "sort": 14
     },
     {
-      "tmdb_id": 302987,
+      "tmdb_id": 157061,
       "tmdb_type": "tv",
-      "title": "天赋",
+      "title": "魔鬼时刻",
       "sort": 15
     },
     {
-      "tmdb_id": 1591961,
+      "tmdb_id": 1588626,
       "tmdb_type": "movie",
-      "title": "疯了！我的女友是女性主义者",
+      "title": "重返心动圣诞",
       "sort": 16
     },
     {
-      "tmdb_id": 233732,
-      "tmdb_type": "tv",
-      "title": "相爱的重量",
+      "tmdb_id": 1300968,
+      "tmdb_type": "movie",
+      "title": "饥饿游戏：收获日出",
       "sort": 17
     },
     {
-      "tmdb_id": 294607,
-      "tmdb_type": "tv",
-      "title": "核潜密令",
+      "tmdb_id": 1153576,
+      "tmdb_type": "movie",
+      "title": "街头霸王",
       "sort": 18
     },
     {
@@ -118,9 +118,9 @@
       "sort": 19
     },
     {
-      "tmdb_id": 1422041,
+      "tmdb_id": 1078446,
       "tmdb_type": "movie",
-      "title": "黑球",
+      "title": "暴力之夜2",
       "sort": 20
     }
   ]
