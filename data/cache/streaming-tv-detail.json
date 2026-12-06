@@ -417,6 +417,18 @@
   ],
   "runtime": []
  },
+ "254482": {
+  "episodes": 28,
+  "genres": [
+   18,
+   9648,
+   10768
+  ],
+  "networks": [
+   "Youku"
+  ],
+  "runtime": []
+ },
  "254528": {
   "episodes": 10,
   "genres": [
@@ -1024,6 +1036,19 @@
    65
   ]
  },
+ "281010": {
+  "episodes": 16,
+  "genres": [
+   18,
+   10765,
+   9648,
+   35
+  ],
+  "networks": [
+   "SBS"
+  ],
+  "runtime": []
+ },
  "281016": {
   "episodes": 10,
   "genres": [
@@ -1119,6 +1144,17 @@
   "runtime": [
    45
   ]
+ },
+ "284110": {
+  "episodes": 48,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "CCTV-1",
+   "Tencent Video"
+  ],
+  "runtime": []
  },
  "284512": {
   "episodes": 36,
@@ -1960,6 +1996,18 @@
   ],
   "networks": [
    "FX"
+  ],
+  "runtime": []
+ },
+ "305245": {
+  "episodes": 6,
+  "genres": [
+   80,
+   18,
+   9648
+  ],
+  "networks": [
+   "HBO Max"
   ],
   "runtime": []
  },

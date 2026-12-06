@@ -219,6 +219,16 @@
    "MGM+"
   ]
  },
+ "239901": {
+  "genres": [
+   18,
+   35
+  ],
+  "networks": [
+   "iQiyi",
+   "Youku"
+  ]
+ },
  "240459": {
   "genres": [
    18,
@@ -1275,6 +1285,15 @@
    "Mango TV"
   ]
  },
+ "284110": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "CCTV-1",
+   "Tencent Video"
+  ]
+ },
  "284512": {
   "genres": [
    9648,
@@ -1292,6 +1311,15 @@
   "networks": [
    "Prime Video",
    "Stan"
+  ]
+ },
+ "284631": {
+  "genres": [
+   80,
+   18
+  ],
+  "networks": [
+   "Prime Video"
   ]
  },
  "284725": {
@@ -1342,6 +1370,17 @@
   ],
   "networks": [
    "iQiyi"
+  ]
+ },
+ "285278": {
+  "genres": [
+   9648,
+   18,
+   80,
+   35
+  ],
+  "networks": [
+   "ENA"
   ]
  },
  "285322": {
@@ -2016,6 +2055,16 @@
    "HBO"
   ]
  },
+ "296009": {
+  "genres": [
+   35,
+   10751,
+   18
+  ],
+  "networks": [
+   "Channel A"
+  ]
+ },
  "296140": {
   "genres": [
    35,
@@ -2322,6 +2371,15 @@
    "TBS"
   ]
  },
+ "302837": {
+  "genres": [
+   18,
+   80
+  ],
+  "networks": [
+   "Netflix"
+  ]
+ },
  "303044": {
   "genres": [
    18
@@ -2578,6 +2636,14 @@
   ],
   "networks": [
    "Las Estrellas"
+  ]
+ },
+ "310239": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Netflix"
   ]
  },
  "310800": {

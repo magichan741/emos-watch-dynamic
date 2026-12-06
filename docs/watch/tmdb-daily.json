@@ -1,7 +1,7 @@
 {
   "name": "TMDB 每日热门",
   "cover": "https://image.tmdb.org/t/p/w780/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-  "updated_at": "2026-12-06 12:13:26",
+  "updated_at": "2026-12-07 01:17:54",
   "videos": [
     {
       "tmdb_id": 1400940,
@@ -16,33 +16,33 @@
       "sort": 2
     },
     {
-      "tmdb_id": 1379537,
-      "tmdb_type": "movie",
-      "title": "画廊主",
-      "sort": 3
-    },
-    {
-      "tmdb_id": 1137888,
-      "tmdb_type": "movie",
-      "title": "丢失的圣诞礼物",
-      "sort": 4
-    },
-    {
       "tmdb_id": 258862,
       "tmdb_type": "tv",
       "title": "神之珠",
-      "sort": 5
-    },
-    {
-      "tmdb_id": 1368337,
-      "tmdb_type": "movie",
-      "title": "奥德赛",
-      "sort": 6
+      "sort": 3
     },
     {
       "tmdb_id": 1170608,
       "tmdb_type": "movie",
       "title": "沙丘3",
+      "sort": 4
+    },
+    {
+      "tmdb_id": 1379537,
+      "tmdb_type": "movie",
+      "title": "画廊主",
+      "sort": 5
+    },
+    {
+      "tmdb_id": 1137888,
+      "tmdb_type": "movie",
+      "title": "丢失的圣诞礼物",
+      "sort": 6
+    },
+    {
+      "tmdb_id": 1368337,
+      "tmdb_type": "movie",
+      "title": "奥德赛",
       "sort": 7
     },
     {
@@ -52,33 +52,33 @@
       "sort": 8
     },
     {
-      "tmdb_id": 1255833,
-      "tmdb_type": "movie",
-      "title": "鲸口脱险",
-      "sort": 9
-    },
-    {
       "tmdb_id": 302987,
       "tmdb_type": "tv",
       "title": "天赋",
-      "sort": 10
-    },
-    {
-      "tmdb_id": 1519780,
-      "tmdb_type": "movie",
-      "title": "小屁孩日记：圣诞节大暴走",
-      "sort": 11
+      "sort": 9
     },
     {
       "tmdb_id": 1402181,
       "tmdb_type": "movie",
       "title": "案发现场",
-      "sort": 12
+      "sort": 10
+    },
+    {
+      "tmdb_id": 1255833,
+      "tmdb_type": "movie",
+      "title": "鲸口脱险",
+      "sort": 11
     },
     {
       "tmdb_id": 1058424,
       "tmdb_type": "movie",
       "title": "希望",
+      "sort": 12
+    },
+    {
+      "tmdb_id": 1300968,
+      "tmdb_type": "movie",
+      "title": "饥饿游戏：收获日出",
       "sort": 13
     },
     {
@@ -88,39 +88,39 @@
       "sort": 14
     },
     {
-      "tmdb_id": 157061,
-      "tmdb_type": "tv",
-      "title": "魔鬼时刻",
-      "sort": 15
-    },
-    {
       "tmdb_id": 1588626,
       "tmdb_type": "movie",
       "title": "重返心动圣诞",
+      "sort": 15
+    },
+    {
+      "tmdb_id": 1519780,
+      "tmdb_type": "movie",
+      "title": "小屁孩日记：圣诞节大暴走",
       "sort": 16
     },
     {
-      "tmdb_id": 1300968,
-      "tmdb_type": "movie",
-      "title": "饥饿游戏：收获日出",
+      "tmdb_id": 294607,
+      "tmdb_type": "tv",
+      "title": "核潜密令",
       "sort": 17
+    },
+    {
+      "tmdb_id": 171802,
+      "tmdb_type": "tv",
+      "title": "Blade Runner 2099",
+      "sort": 18
     },
     {
       "tmdb_id": 1153576,
       "tmdb_type": "movie",
       "title": "街头霸王",
-      "sort": 18
-    },
-    {
-      "tmdb_id": 1765072,
-      "tmdb_type": "movie",
-      "title": "一切如你所见",
       "sort": 19
     },
     {
-      "tmdb_id": 1078446,
-      "tmdb_type": "movie",
-      "title": "暴力之夜2",
+      "tmdb_id": 157061,
+      "tmdb_type": "tv",
+      "title": "魔鬼时刻",
       "sort": 20
     }
   ]

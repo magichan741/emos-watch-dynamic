@@ -1,7 +1,7 @@
 {
   "name": "最新热播综艺",
   "cover": "https://image.tmdb.org/t/p/w780/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
-  "updated_at": "2026-12-06 12:13:26",
+  "updated_at": "2026-12-07 01:17:54",
   "videos": [
     {
       "tmdb_id": 154770,
@@ -22,21 +22,21 @@
       "sort": 3
     },
     {
+      "tmdb_id": 223348,
+      "tmdb_type": "tv",
+      "title": "开讲啦",
+      "sort": 4
+    },
+    {
       "tmdb_id": 231620,
       "tmdb_type": "tv",
       "title": "现在就出发",
-      "sort": 4
+      "sort": 5
     },
     {
       "tmdb_id": 89861,
       "tmdb_type": "tv",
       "title": "密室大逃脱",
-      "sort": 5
-    },
-    {
-      "tmdb_id": 223348,
-      "tmdb_type": "tv",
-      "title": "开讲啦",
       "sort": 6
     },
     {
@@ -82,15 +82,15 @@
       "sort": 13
     },
     {
-      "tmdb_id": 338938,
-      "tmdb_type": "tv",
-      "title": "后会友期",
-      "sort": 14
-    },
-    {
       "tmdb_id": 108433,
       "tmdb_type": "tv",
       "title": "十三邀",
+      "sort": 14
+    },
+    {
+      "tmdb_id": 338938,
+      "tmdb_type": "tv",
+      "title": "后会友期",
       "sort": 15
     },
     {
@@ -106,15 +106,15 @@
       "sort": 17
     },
     {
-      "tmdb_id": 94773,
-      "tmdb_type": "tv",
-      "title": "舞蹈新风暴",
-      "sort": 18
-    },
-    {
       "tmdb_id": 215280,
       "tmdb_type": "tv",
       "title": "南波万的聚会",
+      "sort": 18
+    },
+    {
+      "tmdb_id": 94773,
+      "tmdb_type": "tv",
+      "title": "舞蹈新风暴",
       "sort": 19
     },
     {
@@ -142,15 +142,15 @@
       "sort": 23
     },
     {
-      "tmdb_id": 331649,
-      "tmdb_type": "tv",
-      "title": "大哥小助理",
-      "sort": 24
-    },
-    {
       "tmdb_id": 301355,
       "tmdb_type": "tv",
       "title": "偏爱之恋",
+      "sort": 24
+    },
+    {
+      "tmdb_id": 331649,
+      "tmdb_type": "tv",
+      "title": "大哥小助理",
       "sort": 25
     }
   ]
