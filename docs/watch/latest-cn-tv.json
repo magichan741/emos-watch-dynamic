@@ -1,7 +1,7 @@
 {
   "name": "最新流媒体剧集",
   "cover": "https://image.tmdb.org/t/p/w780/nWuOUzOHrn4VB7zRrrcZQHcB5Vx.jpg",
-  "updated_at": "2026-12-07 01:17:54",
+  "updated_at": "2026-12-07 12:28:44",
   "videos": [
     {
       "tmdb_id": 279246,
@@ -28,21 +28,21 @@
       "sort": 4
     },
     {
-      "tmdb_id": 233732,
-      "tmdb_type": "tv",
-      "title": "相爱的重量",
-      "sort": 5
-    },
-    {
       "tmdb_id": 288672,
       "tmdb_type": "tv",
       "title": "Pride and Prejudice",
-      "sort": 6
+      "sort": 5
     },
     {
       "tmdb_id": 292741,
       "tmdb_type": "tv",
       "title": "夜曲",
+      "sort": 6
+    },
+    {
+      "tmdb_id": 233732,
+      "tmdb_type": "tv",
+      "title": "相爱的重量",
       "sort": 7
     },
     {

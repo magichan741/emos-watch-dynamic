@@ -1,7 +1,7 @@
 {
   "name": "最新剧集",
   "cover": "https://image.tmdb.org/t/p/w780/nWuOUzOHrn4VB7zRrrcZQHcB5Vx.jpg",
-  "updated_at": "2026-12-07 01:17:54",
+  "updated_at": "2026-12-07 12:28:44",
   "videos": [
     {
       "tmdb_id": 279246,
@@ -34,21 +34,21 @@
       "sort": 5
     },
     {
-      "tmdb_id": 233732,
-      "tmdb_type": "tv",
-      "title": "相爱的重量",
-      "sort": 6
-    },
-    {
       "tmdb_id": 288672,
       "tmdb_type": "tv",
       "title": "Pride and Prejudice",
-      "sort": 7
+      "sort": 6
     },
     {
       "tmdb_id": 292741,
       "tmdb_type": "tv",
       "title": "夜曲",
+      "sort": 7
+    },
+    {
+      "tmdb_id": 233732,
+      "tmdb_type": "tv",
+      "title": "相爱的重量",
       "sort": 8
     },
     {
@@ -154,21 +154,21 @@
       "sort": 25
     },
     {
-      "tmdb_id": 292044,
-      "tmdb_type": "tv",
-      "title": "不为人知的故事",
-      "sort": 26
-    },
-    {
       "tmdb_id": 343798,
       "tmdb_type": "tv",
       "title": "第二次世界大战：深入敌后",
-      "sort": 27
+      "sort": 26
     },
     {
       "tmdb_id": 340516,
       "tmdb_type": "tv",
       "title": "十二月风起时",
+      "sort": 27
+    },
+    {
+      "tmdb_id": 292044,
+      "tmdb_type": "tv",
+      "title": "不为人知的故事",
       "sort": 28
     },
     {
