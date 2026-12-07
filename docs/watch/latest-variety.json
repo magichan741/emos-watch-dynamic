@@ -1,7 +1,7 @@
 {
   "name": "最新热播综艺",
   "cover": "https://image.tmdb.org/t/p/w780/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
-  "updated_at": "2026-12-07 12:28:44",
+  "updated_at": "2026-12-08 05:59:48",
   "videos": [
     {
       "tmdb_id": 154770,
@@ -22,21 +22,21 @@
       "sort": 3
     },
     {
-      "tmdb_id": 223348,
-      "tmdb_type": "tv",
-      "title": "开讲啦",
-      "sort": 4
-    },
-    {
       "tmdb_id": 231620,
       "tmdb_type": "tv",
       "title": "现在就出发",
-      "sort": 5
+      "sort": 4
     },
     {
       "tmdb_id": 89861,
       "tmdb_type": "tv",
       "title": "密室大逃脱",
+      "sort": 5
+    },
+    {
+      "tmdb_id": 223348,
+      "tmdb_type": "tv",
+      "title": "开讲啦",
       "sort": 6
     },
     {
@@ -46,15 +46,15 @@
       "sort": 7
     },
     {
-      "tmdb_id": 103147,
-      "tmdb_type": "tv",
-      "title": "心动的信号",
-      "sort": 8
-    },
-    {
       "tmdb_id": 109096,
       "tmdb_type": "tv",
       "title": "密室大逃脱 大神版",
+      "sort": 8
+    },
+    {
+      "tmdb_id": 103147,
+      "tmdb_type": "tv",
+      "title": "心动的信号",
       "sort": 9
     },
     {
@@ -118,15 +118,15 @@
       "sort": 19
     },
     {
-      "tmdb_id": 301350,
-      "tmdb_type": "tv",
-      "title": "陈鲁豫·慢谈",
-      "sort": 20
-    },
-    {
       "tmdb_id": 239038,
       "tmdb_type": "tv",
       "title": "爱的修学旅行",
+      "sort": 20
+    },
+    {
+      "tmdb_id": 301350,
+      "tmdb_type": "tv",
+      "title": "陈鲁豫·慢谈",
       "sort": 21
     },
     {
@@ -146,12 +146,6 @@
       "tmdb_type": "tv",
       "title": "此生要去的100个地方",
       "sort": 24
-    },
-    {
-      "tmdb_id": 301355,
-      "tmdb_type": "tv",
-      "title": "偏爱之恋",
-      "sort": 25
     }
   ]
 }

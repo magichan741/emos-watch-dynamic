@@ -1549,6 +1549,17 @@
   ],
   "runtime": []
  },
+ "291506": {
+  "episodes": 8,
+  "genres": [
+   35,
+   80
+  ],
+  "networks": [
+   "Netflix"
+  ],
+  "runtime": []
+ },
  "291507": {
   "episodes": 8,
   "genres": [
@@ -1598,6 +1609,18 @@
   "episodes": 16,
   "genres": [
    10759,
+   18
+  ],
+  "networks": [
+   "tvN"
+  ],
+  "runtime": []
+ },
+ "293608": {
+  "episodes": 16,
+  "genres": [
+   80,
+   35,
    18
   ],
   "networks": [

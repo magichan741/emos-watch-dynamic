@@ -1,42 +1,42 @@
 {
   "name": "TMDB 每日热门",
-  "cover": "https://image.tmdb.org/t/p/w780/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-  "updated_at": "2026-12-07 12:28:44",
+  "cover": "https://image.tmdb.org/t/p/w780/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
+  "updated_at": "2026-12-08 05:59:48",
   "videos": [
-    {
-      "tmdb_id": 1400940,
-      "tmdb_type": "movie",
-      "title": "泥面人",
-      "sort": 1
-    },
     {
       "tmdb_id": 1003596,
       "tmdb_type": "movie",
       "title": "复仇者联盟5",
-      "sort": 2
+      "sort": 1
     },
     {
-      "tmdb_id": 258862,
-      "tmdb_type": "tv",
-      "title": "神之珠",
-      "sort": 3
-    },
-    {
-      "tmdb_id": 1137888,
+      "tmdb_id": 1400940,
       "tmdb_type": "movie",
-      "title": "丢失的圣诞礼物",
-      "sort": 4
+      "title": "泥面人",
+      "sort": 2
     },
     {
       "tmdb_id": 1170608,
       "tmdb_type": "movie",
       "title": "沙丘3",
+      "sort": 3
+    },
+    {
+      "tmdb_id": 791523,
+      "tmdb_type": "movie",
+      "title": "荒野丛林",
+      "sort": 4
+    },
+    {
+      "tmdb_id": 1368337,
+      "tmdb_type": "movie",
+      "title": "奥德赛",
       "sort": 5
     },
     {
-      "tmdb_id": 1379537,
+      "tmdb_id": 1137888,
       "tmdb_type": "movie",
-      "title": "画廊主",
+      "title": "丢失的圣诞礼物",
       "sort": 6
     },
     {
@@ -46,81 +46,81 @@
       "sort": 7
     },
     {
-      "tmdb_id": 1368337,
-      "tmdb_type": "movie",
-      "title": "奥德赛",
+      "tmdb_id": 64840,
+      "tmdb_type": "tv",
+      "title": "信号",
       "sort": 8
     },
     {
-      "tmdb_id": 302987,
-      "tmdb_type": "tv",
-      "title": "天赋",
+      "tmdb_id": 1379537,
+      "tmdb_type": "movie",
+      "title": "画廊主",
       "sort": 9
+    },
+    {
+      "tmdb_id": 258862,
+      "tmdb_type": "tv",
+      "title": "神之珠",
+      "sort": 10
+    },
+    {
+      "tmdb_id": 858035,
+      "tmdb_type": "movie",
+      "title": "克拉拉与太阳",
+      "sort": 11
     },
     {
       "tmdb_id": 1300968,
       "tmdb_type": "movie",
       "title": "饥饿游戏：收获日出",
-      "sort": 10
+      "sort": 12
+    },
+    {
+      "tmdb_id": 911916,
+      "tmdb_type": "movie",
+      "title": "蜘蛛侠：超越宇宙",
+      "sort": 13
+    },
+    {
+      "tmdb_id": 1422041,
+      "tmdb_type": "movie",
+      "title": "黑球",
+      "sort": 14
     },
     {
       "tmdb_id": 1402181,
       "tmdb_type": "movie",
       "title": "案发现场",
-      "sort": 11
-    },
-    {
-      "tmdb_id": 1255833,
-      "tmdb_type": "movie",
-      "title": "鲸口脱险",
-      "sort": 12
+      "sort": 15
     },
     {
       "tmdb_id": 1765072,
       "tmdb_type": "movie",
       "title": "一切如你所见",
-      "sort": 13
+      "sort": 16
     },
     {
-      "tmdb_id": 259909,
+      "tmdb_id": 85077,
       "tmdb_type": "tv",
-      "title": "嗜血法医：杀魔复生",
-      "sort": 14
-    },
-    {
-      "tmdb_id": 1058424,
-      "tmdb_type": "movie",
-      "title": "希望",
-      "sort": 15
+      "title": "拣选",
+      "sort": 17
     },
     {
       "tmdb_id": 72748,
       "tmdb_type": "tv",
       "title": "神探科莫兰",
-      "sort": 16
-    },
-    {
-      "tmdb_id": 171802,
-      "tmdb_type": "tv",
-      "title": "Blade Runner 2099",
-      "sort": 17
-    },
-    {
-      "tmdb_id": 1153576,
-      "tmdb_type": "movie",
-      "title": "街头霸王",
       "sort": 18
-    },
-    {
-      "tmdb_id": 1519780,
-      "tmdb_type": "movie",
-      "title": "小屁孩日记：圣诞节大暴走",
-      "sort": 19
     },
     {
       "tmdb_id": 1078446,
       "tmdb_type": "movie",
       "title": "暴力之夜2",
+      "sort": 19
+    },
+    {
+      "tmdb_id": 1381071,
+      "tmdb_type": "movie",
+      "title": "哥斯拉-0.0",
       "sort": 20
     }
   ]
