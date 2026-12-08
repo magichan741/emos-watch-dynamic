@@ -1,7 +1,7 @@
 {
   "name": "最新热播综艺",
   "cover": "https://image.tmdb.org/t/p/w780/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
-  "updated_at": "2026-12-08 16:29:42",
+  "updated_at": "2026-12-09 04:38:46",
   "videos": [
     {
       "tmdb_id": 154770,
@@ -28,33 +28,33 @@
       "sort": 4
     },
     {
+      "tmdb_id": 131040,
+      "tmdb_type": "tv",
+      "title": "披荆斩棘",
+      "sort": 5
+    },
+    {
       "tmdb_id": 89861,
       "tmdb_type": "tv",
       "title": "密室大逃脱",
-      "sort": 5
+      "sort": 6
     },
     {
       "tmdb_id": 223348,
       "tmdb_type": "tv",
       "title": "开讲啦",
-      "sort": 6
-    },
-    {
-      "tmdb_id": 131040,
-      "tmdb_type": "tv",
-      "title": "披荆斩棘",
       "sort": 7
-    },
-    {
-      "tmdb_id": 109096,
-      "tmdb_type": "tv",
-      "title": "密室大逃脱 大神版",
-      "sort": 8
     },
     {
       "tmdb_id": 103147,
       "tmdb_type": "tv",
       "title": "心动的信号",
+      "sort": 8
+    },
+    {
+      "tmdb_id": 109096,
+      "tmdb_type": "tv",
+      "title": "密室大逃脱 大神版",
       "sort": 9
     },
     {
@@ -106,33 +106,33 @@
       "sort": 17
     },
     {
+      "tmdb_id": 301350,
+      "tmdb_type": "tv",
+      "title": "陈鲁豫·慢谈",
+      "sort": 18
+    },
+    {
       "tmdb_id": 215280,
       "tmdb_type": "tv",
       "title": "南波万的聚会",
-      "sort": 18
+      "sort": 19
     },
     {
       "tmdb_id": 94773,
       "tmdb_type": "tv",
       "title": "舞蹈新风暴",
-      "sort": 19
-    },
-    {
-      "tmdb_id": 239038,
-      "tmdb_type": "tv",
-      "title": "爱的修学旅行",
       "sort": 20
-    },
-    {
-      "tmdb_id": 301350,
-      "tmdb_type": "tv",
-      "title": "陈鲁豫·慢谈",
-      "sort": 21
     },
     {
       "tmdb_id": 207023,
       "tmdb_type": "tv",
       "title": "鲁健访谈",
+      "sort": 21
+    },
+    {
+      "tmdb_id": 239038,
+      "tmdb_type": "tv",
+      "title": "爱的修学旅行",
       "sort": 22
     },
     {
@@ -146,12 +146,6 @@
       "tmdb_type": "tv",
       "title": "此生要去的100个地方",
       "sort": 24
-    },
-    {
-      "tmdb_id": 301355,
-      "tmdb_type": "tv",
-      "title": "偏爱之恋",
-      "sort": 25
     }
   ]
 }

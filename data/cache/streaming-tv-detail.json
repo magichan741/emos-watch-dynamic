@@ -190,6 +190,18 @@
    75
   ]
  },
+ "233079": {
+  "episodes": 8,
+  "genres": [
+   9648,
+   35,
+   18
+  ],
+  "networks": [
+   "Netflix"
+  ],
+  "runtime": []
+ },
  "233732": {
   "episodes": 7,
   "genres": [
@@ -607,6 +619,17 @@
   ],
   "runtime": []
  },
+ "262793": {
+  "episodes": 8,
+  "genres": [
+   18,
+   80
+  ],
+  "networks": [
+   "Peacock"
+  ],
+  "runtime": []
+ },
  "262932": {
   "episodes": 37,
   "genres": [
@@ -653,6 +676,16 @@
   "runtime": [
    58
   ]
+ },
+ "271338": {
+  "episodes": 8,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "TF1"
+  ],
+  "runtime": []
  },
  "271855": {
   "episodes": 8,
@@ -1864,6 +1897,18 @@
   ],
   "runtime": []
  },
+ "300727": {
+  "episodes": 12,
+  "genres": [
+   18,
+   35,
+   80
+  ],
+  "networks": [
+   "JTBC"
+  ],
+  "runtime": []
+ },
  "301174": {
   "episodes": 177,
   "genres": [
@@ -2065,6 +2110,19 @@
   ],
   "runtime": []
  },
+ "306129": {
+  "episodes": 11,
+  "genres": [
+   18,
+   9648
+  ],
+  "networks": [
+   "Fuji TV"
+  ],
+  "runtime": [
+   44
+  ]
+ },
  "306215": {
   "episodes": 54,
   "genres": [
@@ -2160,6 +2218,17 @@
   ],
   "networks": [
    "Netflix"
+  ],
+  "runtime": []
+ },
+ "308051": {
+  "episodes": 16,
+  "genres": [
+   18,
+   80
+  ],
+  "networks": [
+   "UP Faith & Family"
   ],
   "runtime": []
  },
