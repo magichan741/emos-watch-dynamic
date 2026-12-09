@@ -1155,6 +1155,18 @@
   "runtime": [],
   "status": "Ended"
  },
+ "304083": {
+  "episodes": 30,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Tencent Video"
+  ],
+  "platform": "Tencent Video",
+  "runtime": [],
+  "status": "Returning Series"
+ },
  "304452": {
   "episodes": 40,
   "genres": [
@@ -1180,6 +1192,18 @@
   "platform": "Hunan Television",
   "runtime": [],
   "status": "Ended"
+ },
+ "310818": {
+  "episodes": 24,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "iQiyi"
+  ],
+  "platform": "iQiyi",
+  "runtime": [],
+  "status": "Returning Series"
  },
  "312661": {
   "episodes": 8,

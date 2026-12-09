@@ -1302,6 +1302,18 @@
   ],
   "runtime": []
  },
+ "286183": {
+  "episodes": 12,
+  "genres": [
+   35,
+   18,
+   10751
+  ],
+  "networks": [
+   "Netflix"
+  ],
+  "runtime": []
+ },
  "286506": {
   "episodes": 36,
   "genres": [
@@ -1331,6 +1343,17 @@
   ],
   "networks": [
    "Hulu"
+  ],
+  "runtime": []
+ },
+ "287344": {
+  "episodes": 12,
+  "genres": [
+   35,
+   18
+  ],
+  "networks": [
+   "JTBC"
   ],
   "runtime": []
  },

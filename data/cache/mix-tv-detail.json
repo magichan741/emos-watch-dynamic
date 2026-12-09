@@ -1995,6 +1995,15 @@
    "MBC"
   ]
  },
+ "294446": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Dragon Television",
+   "Tencent Video"
+  ]
+ },
  "294607": {
   "genres": [
    18,
@@ -2592,6 +2601,14 @@
    "Las Estrellas"
   ]
  },
+ "307534": {
+  "genres": [
+   35
+  ],
+  "networks": [
+   "Netflix"
+  ]
+ },
  "307853": {
   "genres": [
    18
@@ -2637,6 +2654,15 @@
   ],
   "networks": [
    "TV Tokyo"
+  ]
+ },
+ "308963": {
+  "genres": [
+   18,
+   80
+  ],
+  "networks": [
+   "Netflix"
   ]
  },
  "309328": {
@@ -2939,6 +2965,15 @@
    "ITV1"
   ]
  },
+ "319990": {
+  "genres": [
+   9648,
+   18
+  ],
+  "networks": [
+   "TV Tokyo"
+  ]
+ },
  "320089": {
   "genres": [
    18,
@@ -3184,6 +3219,14 @@
   ]
  },
  "338562": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Netflix"
+  ]
+ },
+ "338930": {
   "genres": [
    18
   ],
