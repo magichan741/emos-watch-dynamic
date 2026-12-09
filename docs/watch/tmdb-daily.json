@@ -1,18 +1,18 @@
 {
   "name": "TMDB 每日热门",
-  "cover": "https://image.tmdb.org/t/p/w780/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
-  "updated_at": "2026-12-09 04:38:46",
+  "cover": "https://image.tmdb.org/t/p/w780/qAoG1zAfc3Phd0u4A6TY2JjikyW.jpg",
+  "updated_at": "2026-12-09 15:52:15",
   "videos": [
-    {
-      "tmdb_id": 1003596,
-      "tmdb_type": "movie",
-      "title": "复仇者联盟5",
-      "sort": 1
-    },
     {
       "tmdb_id": 1437511,
       "tmdb_type": "movie",
       "title": "如何干一票大的",
+      "sort": 1
+    },
+    {
+      "tmdb_id": 1003596,
+      "tmdb_type": "movie",
+      "title": "复仇者联盟5",
       "sort": 2
     },
     {
@@ -22,45 +22,45 @@
       "sort": 3
     },
     {
-      "tmdb_id": 64840,
-      "tmdb_type": "tv",
-      "title": "信号",
-      "sort": 4
-    },
-    {
       "tmdb_id": 1170608,
       "tmdb_type": "movie",
       "title": "沙丘3",
-      "sort": 5
+      "sort": 4
     },
     {
       "tmdb_id": 1400940,
       "tmdb_type": "movie",
       "title": "泥面人",
+      "sort": 5
+    },
+    {
+      "tmdb_id": 64840,
+      "tmdb_type": "tv",
+      "title": "信号",
       "sort": 6
-    },
-    {
-      "tmdb_id": 858035,
-      "tmdb_type": "movie",
-      "title": "克拉拉与太阳",
-      "sort": 7
-    },
-    {
-      "tmdb_id": 1368337,
-      "tmdb_type": "movie",
-      "title": "奥德赛",
-      "sort": 8
     },
     {
       "tmdb_id": 107113,
       "tmdb_type": "tv",
       "title": "大楼里只有谋杀",
-      "sort": 9
+      "sort": 7
+    },
+    {
+      "tmdb_id": 858035,
+      "tmdb_type": "movie",
+      "title": "克拉拉与太阳",
+      "sort": 8
     },
     {
       "tmdb_id": 1288438,
       "tmdb_type": "movie",
       "title": "Godzilla x Kong: Supernova",
+      "sort": 9
+    },
+    {
+      "tmdb_id": 1368337,
+      "tmdb_type": "movie",
+      "title": "奥德赛",
       "sort": 10
     },
     {
@@ -70,57 +70,57 @@
       "sort": 11
     },
     {
-      "tmdb_id": 1137888,
-      "tmdb_type": "movie",
-      "title": "丢失的圣诞礼物",
-      "sort": 12
-    },
-    {
       "tmdb_id": 1379537,
       "tmdb_type": "movie",
       "title": "画廊主",
-      "sort": 13
+      "sort": 12
     },
     {
       "tmdb_id": 224377,
       "tmdb_type": "tv",
       "title": "哈利·波特",
-      "sort": 14
+      "sort": 13
     },
     {
-      "tmdb_id": 1422041,
-      "tmdb_type": "movie",
-      "title": "黑球",
-      "sort": 15
+      "tmdb_id": 250670,
+      "tmdb_type": "tv",
+      "title": "贵族高中：我们之间的鸿沟",
+      "sort": 14
     },
     {
       "tmdb_id": 1300968,
       "tmdb_type": "movie",
       "title": "饥饿游戏：收获日出",
+      "sort": 15
+    },
+    {
+      "tmdb_id": 1697911,
+      "tmdb_type": "movie",
+      "title": "鼓手男孩",
       "sort": 16
     },
     {
-      "tmdb_id": 258862,
-      "tmdb_type": "tv",
-      "title": "神之珠",
+      "tmdb_id": 1137888,
+      "tmdb_type": "movie",
+      "title": "丢失的圣诞礼物",
       "sort": 17
     },
     {
-      "tmdb_id": 911916,
+      "tmdb_id": 1401586,
       "tmdb_type": "movie",
-      "title": "蜘蛛侠：超越宇宙",
+      "title": "刺猬索尼克4",
       "sort": 18
     },
     {
-      "tmdb_id": 72748,
-      "tmdb_type": "tv",
-      "title": "神探科莫兰",
+      "tmdb_id": 1078446,
+      "tmdb_type": "movie",
+      "title": "暴力之夜2",
       "sort": 19
     },
     {
-      "tmdb_id": 1402181,
+      "tmdb_id": 1339713,
       "tmdb_type": "movie",
-      "title": "案发现场",
+      "title": "痴迷",
       "sort": 20
     }
   ]

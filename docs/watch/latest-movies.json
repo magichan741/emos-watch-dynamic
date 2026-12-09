@@ -1,7 +1,7 @@
 {
   "name": "最新电影",
   "cover": "https://image.tmdb.org/t/p/w780/9n7qh21FnsS2mO7dIIHK61Q6vxy.jpg",
-  "updated_at": "2026-12-09 04:38:46",
+  "updated_at": "2026-12-09 15:52:15",
   "videos": [
     {
       "tmdb_id": 1824685,
@@ -90,7 +90,7 @@
     {
       "tmdb_id": 1452168,
       "tmdb_type": "movie",
-      "title": "Behemoth!",
+      "title": "巨兽！",
       "sort": 4
     },
     {
@@ -366,7 +366,7 @@
     {
       "tmdb_id": 1287520,
       "tmdb_type": "movie",
-      "title": "November 1963",
+      "title": "1963年11月",
       "sort": 16
     },
     {
@@ -2236,10 +2236,16 @@
       "sort": 93
     },
     {
+      "tmdb_id": 1747920,
+      "tmdb_type": "movie",
+      "title": "Neil Peart: No One's Disciple",
+      "sort": 93
+    },
+    {
       "tmdb_id": 1466670,
       "tmdb_type": "movie",
       "title": "Si tu penses bien",
-      "sort": 93
+      "sort": 94
     },
     {
       "tmdb_id": 1433583,
@@ -2263,7 +2269,7 @@
       "tmdb_id": 607833,
       "tmdb_type": "movie",
       "title": "实习生",
-      "sort": 94
+      "sort": 95
     },
     {
       "tmdb_id": 1770859,
@@ -2287,7 +2293,7 @@
       "tmdb_id": 1643135,
       "tmdb_type": "movie",
       "title": "校园大逃杀2：篝火行动",
-      "sort": 95
+      "sort": 96
     },
     {
       "tmdb_id": 1318467,
@@ -2311,7 +2317,7 @@
       "tmdb_id": 1760040,
       "tmdb_type": "movie",
       "title": "102 Minutes: Inside the Towers",
-      "sort": 96
+      "sort": 97
     },
     {
       "tmdb_id": 1701141,
@@ -2335,7 +2341,7 @@
       "tmdb_id": 1596248,
       "tmdb_type": "movie",
       "title": "如果我走了，谁会想念我",
-      "sort": 97
+      "sort": 98
     },
     {
       "tmdb_id": 1591675,
@@ -2359,7 +2365,7 @@
       "tmdb_id": 1513475,
       "tmdb_type": "movie",
       "title": "ആശ",
-      "sort": 98
+      "sort": 99
     },
     {
       "tmdb_id": 1497946,
@@ -2383,7 +2389,7 @@
       "tmdb_id": 1052577,
       "tmdb_type": "movie",
       "title": "将死之国",
-      "sort": 99
+      "sort": 100
     },
     {
       "tmdb_id": 1743695,
@@ -2395,12 +2401,6 @@
       "tmdb_id": 1645164,
       "tmdb_type": "movie",
       "title": "Serpenti",
-      "sort": 100
-    },
-    {
-      "tmdb_id": 1610820,
-      "tmdb_type": "movie",
-      "title": "里斯本的媒人",
       "sort": 100
     }
   ]
