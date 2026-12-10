@@ -1,7 +1,7 @@
 {
   "name": "最新电影",
   "cover": "https://image.tmdb.org/t/p/w780/nXCS8xCMx4VRIZV1LAqHqWDdu7E.jpg",
-  "updated_at": "2026-12-10 07:33:57",
+  "updated_at": "2026-12-10 19:29:51",
   "videos": [
     {
       "tmdb_id": 1421967,
@@ -840,7 +840,7 @@
     {
       "tmdb_id": 1796104,
       "tmdb_type": "movie",
-      "title": "Omega",
+      "title": "欧米伽：怪兽岛",
       "sort": 35
     },
     {
