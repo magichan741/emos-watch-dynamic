@@ -1,7 +1,7 @@
 {
   "name": "最新电影",
   "cover": "https://image.tmdb.org/t/p/w780/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
-  "updated_at": "2026-12-11 09:43:56",
+  "updated_at": "2026-12-11 20:14:44",
   "videos": [
     {
       "tmdb_id": 1213643,
@@ -600,7 +600,7 @@
     {
       "tmdb_id": 1193614,
       "tmdb_type": "movie",
-      "title": "Il faut brûler maman",
+      "title": "老妈火葬团",
       "sort": 26
     },
     {
