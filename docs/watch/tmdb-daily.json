@@ -1,7 +1,7 @@
 {
   "name": "TMDB 每日热门",
   "cover": "https://image.tmdb.org/t/p/w780/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
-  "updated_at": "2026-12-10 19:29:51",
+  "updated_at": "2026-12-11 09:43:56",
   "videos": [
     {
       "tmdb_id": 1003596,
@@ -16,27 +16,27 @@
       "sort": 2
     },
     {
+      "tmdb_id": 270596,
+      "tmdb_type": "tv",
+      "title": "头条背后：琼贝尼特·拉姆齐谋杀案",
+      "sort": 3
+    },
+    {
       "tmdb_id": 1437511,
       "tmdb_type": "movie",
       "title": "如何干一票大的",
-      "sort": 3
+      "sort": 4
     },
     {
       "tmdb_id": 1400940,
       "tmdb_type": "movie",
       "title": "泥面人",
-      "sort": 4
+      "sort": 5
     },
     {
       "tmdb_id": 791523,
       "tmdb_type": "movie",
       "title": "荒野丛林",
-      "sort": 5
-    },
-    {
-      "tmdb_id": 858035,
-      "tmdb_type": "movie",
-      "title": "克拉拉与太阳",
       "sort": 6
     },
     {
@@ -46,75 +46,75 @@
       "sort": 7
     },
     {
-      "tmdb_id": 336108,
-      "tmdb_type": "tv",
-      "title": "骗世同盟",
+      "tmdb_id": 1625106,
+      "tmdb_type": "movie",
+      "title": "冻土追击",
       "sort": 8
     },
     {
-      "tmdb_id": 250670,
+      "tmdb_id": 336108,
       "tmdb_type": "tv",
-      "title": "贵族高中：我们之间的鸿沟",
+      "title": "骗世同盟",
       "sort": 9
+    },
+    {
+      "tmdb_id": 858035,
+      "tmdb_type": "movie",
+      "title": "克拉拉与太阳",
+      "sort": 10
     },
     {
       "tmdb_id": 969681,
       "tmdb_type": "movie",
       "title": "蜘蛛侠：崭新之日",
-      "sort": 10
-    },
-    {
-      "tmdb_id": 64840,
-      "tmdb_type": "tv",
-      "title": "信号",
       "sort": 11
-    },
-    {
-      "tmdb_id": 338215,
-      "tmdb_type": "tv",
-      "title": "铁窗风暴",
-      "sort": 12
     },
     {
       "tmdb_id": 1368337,
       "tmdb_type": "movie",
       "title": "奥德赛",
-      "sort": 13
-    },
-    {
-      "tmdb_id": 310818,
-      "tmdb_type": "tv",
-      "title": "云初令",
-      "sort": 14
+      "sort": 12
     },
     {
       "tmdb_id": 1248832,
       "tmdb_type": "movie",
       "title": "挖掘者",
+      "sort": 13
+    },
+    {
+      "tmdb_id": 250670,
+      "tmdb_type": "tv",
+      "title": "贵族高中：我们之间的鸿沟",
+      "sort": 14
+    },
+    {
+      "tmdb_id": 1458319,
+      "tmdb_type": "movie",
+      "title": "新·驯龙高手2",
       "sort": 15
     },
     {
-      "tmdb_id": 270596,
+      "tmdb_id": 338215,
       "tmdb_type": "tv",
-      "title": "头条背后：琼贝妮·拉姆齐谋杀案",
+      "title": "铁窗风暴",
       "sort": 16
-    },
-    {
-      "tmdb_id": 1288438,
-      "tmdb_type": "movie",
-      "title": "哥斯拉大战金刚3：超新星之战",
-      "sort": 17
-    },
-    {
-      "tmdb_id": 107113,
-      "tmdb_type": "tv",
-      "title": "大楼里只有谋杀",
-      "sort": 18
     },
     {
       "tmdb_id": 1765072,
       "tmdb_type": "movie",
       "title": "一切如你所见",
+      "sort": 17
+    },
+    {
+      "tmdb_id": 1564831,
+      "tmdb_type": "movie",
+      "title": "祸从天降",
+      "sort": 18
+    },
+    {
+      "tmdb_id": 64840,
+      "tmdb_type": "tv",
+      "title": "信号",
       "sort": 19
     },
     {
