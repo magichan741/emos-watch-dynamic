@@ -1,7 +1,7 @@
 {
   "name": "最新电影",
   "cover": "https://image.tmdb.org/t/p/w780/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
-  "updated_at": "2026-12-12 09:42:29",
+  "updated_at": "2026-12-12 20:26:12",
   "videos": [
     {
       "tmdb_id": 1623160,
@@ -532,6 +532,12 @@
       "sort": 23
     },
     {
+      "tmdb_id": 1733518,
+      "tmdb_type": "movie",
+      "title": "Bouma",
+      "sort": 23
+    },
+    {
       "tmdb_id": 1723882,
       "tmdb_type": "movie",
       "title": "Un weekend artificiale",
@@ -547,7 +553,7 @@
       "tmdb_id": 1544126,
       "tmdb_type": "movie",
       "title": "Il rumore delle cose nuove",
-      "sort": 23
+      "sort": 24
     },
     {
       "tmdb_id": 1518204,
@@ -571,7 +577,7 @@
       "tmdb_id": 1664682,
       "tmdb_type": "movie",
       "title": "难以想象的女儿：巴西逆伦调查档案",
-      "sort": 24
+      "sort": 25
     },
     {
       "tmdb_id": 1658555,
@@ -595,7 +601,7 @@
       "tmdb_id": 1567605,
       "tmdb_type": "movie",
       "title": "寒夜怪谈",
-      "sort": 25
+      "sort": 26
     },
     {
       "tmdb_id": 1559980,
@@ -619,7 +625,7 @@
       "tmdb_id": 1379486,
       "tmdb_type": "movie",
       "title": "维多利亚时代的精神病人",
-      "sort": 26
+      "sort": 27
     },
     {
       "tmdb_id": 1247662,
@@ -643,7 +649,7 @@
       "tmdb_id": 1820172,
       "tmdb_type": "movie",
       "title": "詹妮尔·詹姆斯：超浪漫",
-      "sort": 27
+      "sort": 28
     },
     {
       "tmdb_id": 1437511,
@@ -667,7 +673,7 @@
       "tmdb_id": 1798383,
       "tmdb_type": "movie",
       "title": "摄影师贝尔蒂与狼群零距离",
-      "sort": 28
+      "sort": 29
     },
     {
       "tmdb_id": 1794569,
@@ -691,7 +697,7 @@
       "tmdb_id": 1286656,
       "tmdb_type": "movie",
       "title": "我演洛奇",
-      "sort": 29
+      "sort": 30
     },
     {
       "tmdb_id": 1241478,
@@ -715,7 +721,7 @@
       "tmdb_id": 1697911,
       "tmdb_type": "movie",
       "title": "鼓手男孩",
-      "sort": 30
+      "sort": 31
     },
     {
       "tmdb_id": 1662511,
@@ -739,7 +745,7 @@
       "tmdb_id": 1570467,
       "tmdb_type": "movie",
       "title": "恐惧频率",
-      "sort": 31
+      "sort": 32
     },
     {
       "tmdb_id": 1511829,
@@ -763,7 +769,7 @@
       "tmdb_id": 656908,
       "tmdb_type": "movie",
       "title": "罗摩衍那：王子传奇",
-      "sort": 32
+      "sort": 33
     },
     {
       "tmdb_id": 1816668,
@@ -787,7 +793,7 @@
       "tmdb_id": 1642568,
       "tmdb_type": "movie",
       "title": "我不好惹3",
-      "sort": 33
+      "sort": 34
     },
     {
       "tmdb_id": 1630420,
@@ -817,7 +823,7 @@
       "tmdb_id": 1003494,
       "tmdb_type": "movie",
       "title": "玛丽-克莱尔事件",
-      "sort": 34
+      "sort": 35
     },
     {
       "tmdb_id": 1804941,
@@ -841,7 +847,7 @@
       "tmdb_id": 1814502,
       "tmdb_type": "movie",
       "title": "Benko – Size Does Matter",
-      "sort": 35
+      "sort": 36
     },
     {
       "tmdb_id": 1796880,
@@ -865,7 +871,7 @@
       "tmdb_id": 1760311,
       "tmdb_type": "movie",
       "title": "芭比与胡桃夹子的梦幻之旅",
-      "sort": 36
+      "sort": 37
     },
     {
       "tmdb_id": 1117898,
@@ -889,7 +895,7 @@
       "tmdb_id": 1571955,
       "tmdb_type": "movie",
       "title": "失控撞劫",
-      "sort": 37
+      "sort": 38
     },
     {
       "tmdb_id": 1532997,
@@ -913,7 +919,7 @@
       "tmdb_id": 1796104,
       "tmdb_type": "movie",
       "title": "欧米伽：怪兽岛",
-      "sort": 38
+      "sort": 39
     },
     {
       "tmdb_id": 1704895,
@@ -937,7 +943,7 @@
       "tmdb_id": 1603262,
       "tmdb_type": "movie",
       "title": "珠穆朗玛：云中彼岸",
-      "sort": 39
+      "sort": 40
     },
     {
       "tmdb_id": 1541477,
@@ -961,7 +967,7 @@
       "tmdb_id": 1427540,
       "tmdb_type": "movie",
       "title": "心门之外",
-      "sort": 40
+      "sort": 41
     },
     {
       "tmdb_id": 1294189,
@@ -985,7 +991,7 @@
       "tmdb_id": 1544163,
       "tmdb_type": "movie",
       "title": "Quelques mots d'amour",
-      "sort": 41
+      "sort": 42
     },
     {
       "tmdb_id": 1496696,
@@ -1009,7 +1015,7 @@
       "tmdb_id": 1430841,
       "tmdb_type": "movie",
       "title": "歌剧魅影",
-      "sort": 42
+      "sort": 43
     },
     {
       "tmdb_id": 1596275,
@@ -1033,7 +1039,7 @@
       "tmdb_id": 1780005,
       "tmdb_type": "movie",
       "title": "抗击飓风",
-      "sort": 43
+      "sort": 44
     },
     {
       "tmdb_id": 1754364,
@@ -1057,7 +1063,7 @@
       "tmdb_id": 1643567,
       "tmdb_type": "movie",
       "title": "古宅老友记：巴顿庄园鬼上身",
-      "sort": 44
+      "sort": 45
     },
     {
       "tmdb_id": 1453407,
@@ -1081,7 +1087,7 @@
       "tmdb_id": 1371730,
       "tmdb_type": "movie",
       "title": "爱语",
-      "sort": 45
+      "sort": 46
     },
     {
       "tmdb_id": 1084409,
@@ -1105,7 +1111,7 @@
       "tmdb_id": 1606527,
       "tmdb_type": "movie",
       "title": "418",
-      "sort": 46
+      "sort": 47
     },
     {
       "tmdb_id": 1525072,
@@ -1129,7 +1135,7 @@
       "tmdb_id": 1660660,
       "tmdb_type": "movie",
       "title": "Marie Madeleine",
-      "sort": 47
+      "sort": 48
     },
     {
       "tmdb_id": 1584855,
@@ -1153,7 +1159,7 @@
       "tmdb_id": 1480856,
       "tmdb_type": "movie",
       "title": "命悬一线",
-      "sort": 48
+      "sort": 49
     },
     {
       "tmdb_id": 1437981,
@@ -1177,7 +1183,7 @@
       "tmdb_id": 858035,
       "tmdb_type": "movie",
       "title": "克拉拉与太阳",
-      "sort": 49
+      "sort": 50
     },
     {
       "tmdb_id": 1802674,
@@ -1201,7 +1207,7 @@
       "tmdb_id": 1815524,
       "tmdb_type": "movie",
       "title": "Azzurrina – Oltre il tempo",
-      "sort": 50
+      "sort": 51
     },
     {
       "tmdb_id": 1176778,
@@ -1225,7 +1231,7 @@
       "tmdb_id": 1773759,
       "tmdb_type": "movie",
       "title": "单身多专家",
-      "sort": 51
+      "sort": 52
     },
     {
       "tmdb_id": 1771844,
@@ -1249,7 +1255,7 @@
       "tmdb_id": 1654581,
       "tmdb_type": "movie",
       "title": "नय्यी नवेल्ली",
-      "sort": 52
+      "sort": 53
     },
     {
       "tmdb_id": 1620918,
@@ -1273,7 +1279,7 @@
       "tmdb_id": 1458099,
       "tmdb_type": "movie",
       "title": "纽约最后的扒手",
-      "sort": 53
+      "sort": 54
     },
     {
       "tmdb_id": 1452110,
@@ -1297,7 +1303,7 @@
       "tmdb_id": 1477572,
       "tmdb_type": "movie",
       "title": "客乡",
-      "sort": 54
+      "sort": 55
     },
     {
       "tmdb_id": 1438966,
@@ -1321,7 +1327,7 @@
       "tmdb_id": 1241803,
       "tmdb_type": "movie",
       "title": "悲惨世界",
-      "sort": 55
+      "sort": 56
     },
     {
       "tmdb_id": 1234139,
@@ -1345,7 +1351,7 @@
       "tmdb_id": 1783629,
       "tmdb_type": "movie",
       "title": "迈克尔·彻：爆笑明尼苏达",
-      "sort": 56
+      "sort": 57
     },
     {
       "tmdb_id": 1727317,
@@ -1369,7 +1375,7 @@
       "tmdb_id": 1153576,
       "tmdb_type": "movie",
       "title": "街头霸王",
-      "sort": 57
+      "sort": 58
     },
     {
       "tmdb_id": 1790935,
@@ -1393,7 +1399,7 @@
       "tmdb_id": 1798852,
       "tmdb_type": "movie",
       "title": "Angelo Pintus in Nabana",
-      "sort": 58
+      "sort": 59
     },
     {
       "tmdb_id": 1794652,
@@ -1417,7 +1423,7 @@
       "tmdb_id": 1792591,
       "tmdb_type": "movie",
       "title": "Ateş",
-      "sort": 59
+      "sort": 60
     },
     {
       "tmdb_id": 1742441,
@@ -1441,7 +1447,7 @@
       "tmdb_id": 1507696,
       "tmdb_type": "movie",
       "title": "天启Z：新世界",
-      "sort": 60
+      "sort": 61
     },
     {
       "tmdb_id": 1443151,
@@ -1465,7 +1471,7 @@
       "tmdb_id": 1381221,
       "tmdb_type": "movie",
       "title": "米斯蒂·格林",
-      "sort": 61
+      "sort": 62
     },
     {
       "tmdb_id": 1288069,
@@ -1489,7 +1495,7 @@
       "tmdb_id": 1096228,
       "tmdb_type": "movie",
       "title": "马斯克",
-      "sort": 62
+      "sort": 63
     },
     {
       "tmdb_id": 1792069,
@@ -1513,7 +1519,7 @@
       "tmdb_id": 1669915,
       "tmdb_type": "movie",
       "title": "天使与恶徒",
-      "sort": 63
+      "sort": 64
     },
     {
       "tmdb_id": 1639616,
@@ -1537,7 +1543,7 @@
       "tmdb_id": 1412795,
       "tmdb_type": "movie",
       "title": "不速之母",
-      "sort": 64
+      "sort": 65
     },
     {
       "tmdb_id": 1185344,
@@ -1561,7 +1567,7 @@
       "tmdb_id": 1634905,
       "tmdb_type": "movie",
       "title": "吸血鬼嘉年华",
-      "sort": 65
+      "sort": 66
     },
     {
       "tmdb_id": 1547995,
@@ -1585,7 +1591,7 @@
       "tmdb_id": 1429581,
       "tmdb_type": "movie",
       "title": "杜库布与圣波塔什幽灵",
-      "sort": 66
+      "sort": 67
     },
     {
       "tmdb_id": 1400837,
@@ -1615,7 +1621,7 @@
       "tmdb_id": 1547905,
       "tmdb_type": "movie",
       "title": "夜行司机",
-      "sort": 67
+      "sort": 68
     },
     {
       "tmdb_id": 1454834,
@@ -1639,7 +1645,7 @@
       "tmdb_id": 1752355,
       "tmdb_type": "movie",
       "title": "舒马赫1994：传奇诞生",
-      "sort": 68
+      "sort": 69
     },
     {
       "tmdb_id": 1654086,
@@ -1663,7 +1669,7 @@
       "tmdb_id": 1596303,
       "tmdb_type": "movie",
       "title": "万人之上：冬攀乔戈里峰",
-      "sort": 69
+      "sort": 70
     },
     {
       "tmdb_id": 1528830,
@@ -1687,7 +1693,7 @@
       "tmdb_id": 1431738,
       "tmdb_type": "movie",
       "title": "அன்பில் அவன்",
-      "sort": 70
+      "sort": 71
     },
     {
       "tmdb_id": 1401433,
@@ -1711,7 +1717,7 @@
       "tmdb_id": 1290035,
       "tmdb_type": "movie",
       "title": "അവറാച്ചൻ & Sons",
-      "sort": 71
+      "sort": 72
     },
     {
       "tmdb_id": 1786738,
@@ -1735,7 +1741,7 @@
       "tmdb_id": 1676129,
       "tmdb_type": "movie",
       "title": "Au sein des autres",
-      "sort": 72
+      "sort": 73
     },
     {
       "tmdb_id": 1632103,
@@ -1759,7 +1765,7 @@
       "tmdb_id": 1477583,
       "tmdb_type": "movie",
       "title": "法则",
-      "sort": 73
+      "sort": 74
     },
     {
       "tmdb_id": 1439171,
@@ -1783,7 +1789,7 @@
       "tmdb_id": 1244523,
       "tmdb_type": "movie",
       "title": "巨蟒博尤纳",
-      "sort": 74
+      "sort": 75
     },
     {
       "tmdb_id": 1758536,
@@ -1807,7 +1813,7 @@
       "tmdb_id": 1388805,
       "tmdb_type": "movie",
       "title": "LINKIN PARK: UNSHATTER",
-      "sort": 75
+      "sort": 76
     },
     {
       "tmdb_id": 1321666,
@@ -1831,7 +1837,7 @@
       "tmdb_id": 961214,
       "tmdb_type": "movie",
       "title": "复活男",
-      "sort": 76
+      "sort": 77
     },
     {
       "tmdb_id": 1778286,
@@ -1855,7 +1861,7 @@
       "tmdb_id": 1646945,
       "tmdb_type": "movie",
       "title": "天鹅：镜子背后",
-      "sort": 77
+      "sort": 78
     },
     {
       "tmdb_id": 1177529,
@@ -1879,7 +1885,7 @@
       "tmdb_id": 1563627,
       "tmdb_type": "movie",
       "title": "杯雪·一战成名",
-      "sort": 78
+      "sort": 79
     },
     {
       "tmdb_id": 1728084,
@@ -1903,7 +1909,7 @@
       "tmdb_id": 1613037,
       "tmdb_type": "movie",
       "title": "Buzzkill",
-      "sort": 79
+      "sort": 80
     },
     {
       "tmdb_id": 1590718,
@@ -1927,7 +1933,7 @@
       "tmdb_id": 1562777,
       "tmdb_type": "movie",
       "title": "特技车手",
-      "sort": 80
+      "sort": 81
     },
     {
       "tmdb_id": 1540720,
@@ -1951,7 +1957,7 @@
       "tmdb_id": 1437396,
       "tmdb_type": "movie",
       "title": "为了你的母亲",
-      "sort": 81
+      "sort": 82
     },
     {
       "tmdb_id": 1422041,
@@ -1975,7 +1981,7 @@
       "tmdb_id": 1229906,
       "tmdb_type": "movie",
       "title": "家魇",
-      "sort": 82
+      "sort": 83
     },
     {
       "tmdb_id": 1089598,
@@ -1999,7 +2005,7 @@
       "tmdb_id": 1750432,
       "tmdb_type": "movie",
       "title": "蜘蛛侠与复仇者联盟：万圣组队",
-      "sort": 83
+      "sort": 84
     },
     {
       "tmdb_id": 1594043,
@@ -2023,7 +2029,7 @@
       "tmdb_id": 1314122,
       "tmdb_type": "movie",
       "title": "血腥网球",
-      "sort": 84
+      "sort": 85
     },
     {
       "tmdb_id": 1290418,
@@ -2047,7 +2053,7 @@
       "tmdb_id": 1126097,
       "tmdb_type": "movie",
       "title": "查理与哈珀",
-      "sort": 85
+      "sort": 86
     },
     {
       "tmdb_id": 1720724,
@@ -2071,7 +2077,7 @@
       "tmdb_id": 1507877,
       "tmdb_type": "movie",
       "title": "嘉朗丝",
-      "sort": 86
+      "sort": 87
     },
     {
       "tmdb_id": 1503762,
@@ -2095,7 +2101,7 @@
       "tmdb_id": 1394740,
       "tmdb_type": "movie",
       "title": "老千4：别西卜之歌",
-      "sort": 87
+      "sort": 88
     },
     {
       "tmdb_id": 1376856,
@@ -2119,7 +2125,7 @@
       "tmdb_id": 1263337,
       "tmdb_type": "movie",
       "title": "野兽之心",
-      "sort": 88
+      "sort": 89
     },
     {
       "tmdb_id": 1032863,
@@ -2143,7 +2149,7 @@
       "tmdb_id": 1743700,
       "tmdb_type": "movie",
       "title": "Garage Sale Mysteries: Murder Takes the Stage",
-      "sort": 89
+      "sort": 90
     },
     {
       "tmdb_id": 1461062,
@@ -2167,7 +2173,7 @@
       "tmdb_id": 1706702,
       "tmdb_type": "movie",
       "title": "Daniel and the Fiery Furnace",
-      "sort": 90
+      "sort": 91
     },
     {
       "tmdb_id": 1641629,
@@ -2191,7 +2197,7 @@
       "tmdb_id": 1514863,
       "tmdb_type": "movie",
       "title": "最佳舞伴",
-      "sort": 91
+      "sort": 92
     },
     {
       "tmdb_id": 1513253,
@@ -2215,7 +2221,7 @@
       "tmdb_id": 1215889,
       "tmdb_type": "movie",
       "title": "执法界限",
-      "sort": 92
+      "sort": 93
     },
     {
       "tmdb_id": 1021848,
@@ -2239,7 +2245,7 @@
       "tmdb_id": 1760194,
       "tmdb_type": "movie",
       "title": "Optimus Prime Awakening",
-      "sort": 93
+      "sort": 94
     },
     {
       "tmdb_id": 1723662,
@@ -2263,7 +2269,7 @@
       "tmdb_id": 1554129,
       "tmdb_type": "movie",
       "title": "I figli della scimmia",
-      "sort": 94
+      "sort": 95
     },
     {
       "tmdb_id": 1477104,
@@ -2287,7 +2293,7 @@
       "tmdb_id": 1466670,
       "tmdb_type": "movie",
       "title": "Si tu penses bien",
-      "sort": 95
+      "sort": 96
     },
     {
       "tmdb_id": 1433583,
@@ -2311,7 +2317,7 @@
       "tmdb_id": 607833,
       "tmdb_type": "movie",
       "title": "实习生",
-      "sort": 96
+      "sort": 97
     },
     {
       "tmdb_id": 1770859,
@@ -2335,7 +2341,7 @@
       "tmdb_id": 1643135,
       "tmdb_type": "movie",
       "title": "校园大逃杀2：篝火行动",
-      "sort": 97
+      "sort": 98
     },
     {
       "tmdb_id": 1318467,
@@ -2359,7 +2365,7 @@
       "tmdb_id": 1760040,
       "tmdb_type": "movie",
       "title": "102 Minutes: Inside the Towers",
-      "sort": 98
+      "sort": 99
     },
     {
       "tmdb_id": 1701141,
@@ -2383,7 +2389,7 @@
       "tmdb_id": 1596248,
       "tmdb_type": "movie",
       "title": "如果我走了，谁会想念我",
-      "sort": 99
+      "sort": 100
     },
     {
       "tmdb_id": 1591675,
@@ -2395,12 +2401,6 @@
       "tmdb_id": 1558568,
       "tmdb_type": "movie",
       "title": "团队万岁！",
-      "sort": 100
-    },
-    {
-      "tmdb_id": 1544847,
-      "tmdb_type": "movie",
-      "title": "初视罪犯",
       "sort": 100
     }
   ]
