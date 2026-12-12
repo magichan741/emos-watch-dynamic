@@ -1,7 +1,7 @@
 {
   "name": "最新日漫",
   "cover": "https://image.tmdb.org/t/p/w780/id15rr4VKQOrxBBBgMe7MfITzTT.jpg",
-  "updated_at": "2026-12-11 20:14:44",
+  "updated_at": "2026-12-12 09:42:29",
   "videos": [
     {
       "tmdb_id": 326247,
@@ -196,111 +196,111 @@
       "sort": 32
     },
     {
+      "tmdb_id": 338314,
+      "tmdb_type": "tv",
+      "title": "数码宝贝：由我们选出的最佳冒险",
+      "sort": 33
+    },
+    {
       "tmdb_id": 337299,
       "tmdb_type": "tv",
       "title": "ゆるゆる図鑑",
-      "sort": 33
+      "sort": 34
     },
     {
       "tmdb_id": 337290,
       "tmdb_type": "tv",
       "title": "小狸猫和小狐狸",
-      "sort": 34
+      "sort": 35
     },
     {
       "tmdb_id": 335194,
       "tmdb_type": "tv",
       "title": "魔法★探险家",
-      "sort": 35
+      "sort": 36
     },
     {
       "tmdb_id": 333622,
       "tmdb_type": "tv",
       "title": "借出去的魔力要用【分期还款】强制收回",
-      "sort": 36
+      "sort": 37
     },
     {
       "tmdb_id": 330505,
       "tmdb_type": "tv",
       "title": "大叔喜欢可爱小玩意",
-      "sort": 37
+      "sort": 38
     },
     {
       "tmdb_id": 320377,
       "tmdb_type": "tv",
       "title": "战车椅子",
-      "sort": 38
+      "sort": 39
     },
     {
       "tmdb_id": 315682,
       "tmdb_type": "tv",
       "title": "ポップパップポルターズ",
-      "sort": 39
+      "sort": 40
     },
     {
       "tmdb_id": 303060,
       "tmdb_type": "tv",
       "title": "弱气MAX的大小姐、居然接受了铁腕未婚夫的赌约",
-      "sort": 40
+      "sort": 41
     },
     {
       "tmdb_id": 283938,
       "tmdb_type": "tv",
       "title": "学生会也有洞！",
-      "sort": 41
+      "sort": 42
     },
     {
       "tmdb_id": 283692,
       "tmdb_type": "tv",
       "title": "一觉醒来就有了最强装备跟太空船，决定以自家独栋建筑为目标当佣兵自由过活",
-      "sort": 42
+      "sort": 43
     },
     {
       "tmdb_id": 337260,
       "tmdb_type": "tv",
       "title": "ふんばるず",
-      "sort": 43
+      "sort": 44
     },
     {
       "tmdb_id": 337195,
       "tmdb_type": "tv",
       "title": "しろたん",
-      "sort": 44
+      "sort": 45
     },
     {
       "tmdb_id": 324326,
       "tmdb_type": "tv",
       "title": "七叶树王国的七名骑士",
-      "sort": 45
+      "sort": 46
     },
     {
       "tmdb_id": 317259,
       "tmdb_type": "tv",
       "title": "至高之力",
-      "sort": 46
+      "sort": 47
     },
     {
       "tmdb_id": 308977,
       "tmdb_type": "tv",
       "title": "青蛙军曹☆",
-      "sort": 47
+      "sort": 48
     },
     {
       "tmdb_id": 301139,
       "tmdb_type": "tv",
       "title": "僵尸搜寻中",
-      "sort": 48
+      "sort": 49
     },
     {
       "tmdb_id": 285899,
       "tmdb_type": "tv",
       "title": "转生后的大圣女，极力隐瞒圣女的身份",
-      "sort": 49
-    },
-    {
-      "tmdb_id": 285710,
-      "tmdb_type": "tv",
-      "title": "幻想水浒传",
       "sort": 50
     }
   ]

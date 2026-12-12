@@ -1,72 +1,72 @@
 {
   "name": "TMDB 每日热门",
-  "cover": "https://image.tmdb.org/t/p/w780/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
-  "updated_at": "2026-12-11 20:14:44",
+  "cover": "https://image.tmdb.org/t/p/w780/vcnI9AjHLgLtSA6xPLoo0pMgDfl.jpg",
+  "updated_at": "2026-12-12 09:42:29",
   "videos": [
+    {
+      "tmdb_id": 1515392,
+      "tmdb_type": "movie",
+      "title": "超级倒霉日",
+      "sort": 1
+    },
     {
       "tmdb_id": 1003596,
       "tmdb_type": "movie",
       "title": "复仇者联盟5",
-      "sort": 1
+      "sort": 2
     },
     {
       "tmdb_id": 1170608,
       "tmdb_type": "movie",
       "title": "沙丘3",
-      "sort": 2
+      "sort": 3
     },
     {
       "tmdb_id": 256726,
       "tmdb_type": "tv",
       "title": "梦响年代",
-      "sort": 3
-    },
-    {
-      "tmdb_id": 1515392,
-      "tmdb_type": "movie",
-      "title": "超级倒霉日",
       "sort": 4
-    },
-    {
-      "tmdb_id": 1625106,
-      "tmdb_type": "movie",
-      "title": "冻土追击",
-      "sort": 5
-    },
-    {
-      "tmdb_id": 270596,
-      "tmdb_type": "tv",
-      "title": "头条背后：琼贝尼特·拉姆齐谋杀案",
-      "sort": 6
-    },
-    {
-      "tmdb_id": 1400940,
-      "tmdb_type": "movie",
-      "title": "泥面人",
-      "sort": 7
-    },
-    {
-      "tmdb_id": 1437511,
-      "tmdb_type": "movie",
-      "title": "如何干一票大的",
-      "sort": 8
-    },
-    {
-      "tmdb_id": 791523,
-      "tmdb_type": "movie",
-      "title": "荒野丛林",
-      "sort": 9
     },
     {
       "tmdb_id": 1623160,
       "tmdb_type": "movie",
       "title": "以他之名",
+      "sort": 5
+    },
+    {
+      "tmdb_id": 1625106,
+      "tmdb_type": "movie",
+      "title": "冻土追击",
+      "sort": 6
+    },
+    {
+      "tmdb_id": 259909,
+      "tmdb_type": "tv",
+      "title": "嗜血法医：杀魔复生",
+      "sort": 7
+    },
+    {
+      "tmdb_id": 791523,
+      "tmdb_type": "movie",
+      "title": "荒野丛林",
+      "sort": 8
+    },
+    {
+      "tmdb_id": 1437511,
+      "tmdb_type": "movie",
+      "title": "如何干一票大的",
+      "sort": 9
+    },
+    {
+      "tmdb_id": 1400940,
+      "tmdb_type": "movie",
+      "title": "泥面人",
       "sort": 10
     },
     {
-      "tmdb_id": 858035,
-      "tmdb_type": "movie",
-      "title": "克拉拉与太阳",
+      "tmdb_id": 270596,
+      "tmdb_type": "tv",
+      "title": "头条背后：琼贝尼特·拉姆齐谋杀案",
       "sort": 11
     },
     {
@@ -76,51 +76,51 @@
       "sort": 12
     },
     {
-      "tmdb_id": 1368337,
-      "tmdb_type": "movie",
-      "title": "奥德赛",
+      "tmdb_id": 103540,
+      "tmdb_type": "tv",
+      "title": "Percy Jackson and the Olympians",
       "sort": 13
     },
     {
-      "tmdb_id": 336108,
-      "tmdb_type": "tv",
-      "title": "骗世同盟",
+      "tmdb_id": 1368337,
+      "tmdb_type": "movie",
+      "title": "奥德赛",
       "sort": 14
     },
     {
-      "tmdb_id": 1401586,
+      "tmdb_id": 858035,
       "tmdb_type": "movie",
-      "title": "刺猬索尼克4",
+      "title": "克拉拉与太阳",
       "sort": 15
     },
     {
-      "tmdb_id": 259909,
+      "tmdb_id": 153312,
       "tmdb_type": "tv",
-      "title": "嗜血法医：杀魔复生",
+      "title": "塔尔萨之王",
       "sort": 16
     },
     {
-      "tmdb_id": 1248832,
+      "tmdb_id": 947502,
       "tmdb_type": "movie",
-      "title": "挖掘者",
+      "title": "青春浪起时",
       "sort": 17
     },
     {
-      "tmdb_id": 1458319,
+      "tmdb_id": 1389765,
       "tmdb_type": "movie",
-      "title": "新·驯龙高手2",
+      "title": "蝙蝠侠：骑士陨落 第二部",
       "sort": 18
     },
     {
-      "tmdb_id": 64840,
+      "tmdb_id": 117488,
       "tmdb_type": "tv",
-      "title": "信号",
+      "title": "黄蜂",
       "sort": 19
     },
     {
-      "tmdb_id": 338215,
+      "tmdb_id": 254630,
       "tmdb_type": "tv",
-      "title": "铁窗风暴",
+      "title": "12 12 12",
       "sort": 20
     }
   ]
