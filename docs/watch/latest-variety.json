@@ -1,7 +1,7 @@
 {
   "name": "最新热播综艺",
   "cover": "https://image.tmdb.org/t/p/w780/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
-  "updated_at": "2026-12-12 20:26:12",
+  "updated_at": "2026-12-13 08:19:33",
   "videos": [
     {
       "tmdb_id": 154770,
@@ -34,15 +34,15 @@
       "sort": 5
     },
     {
-      "tmdb_id": 131040,
-      "tmdb_type": "tv",
-      "title": "披荆斩棘",
-      "sort": 6
-    },
-    {
       "tmdb_id": 89861,
       "tmdb_type": "tv",
       "title": "密室大逃脱",
+      "sort": 6
+    },
+    {
+      "tmdb_id": 131040,
+      "tmdb_type": "tv",
+      "title": "披荆斩棘",
       "sort": 7
     },
     {
@@ -70,15 +70,15 @@
       "sort": 11
     },
     {
-      "tmdb_id": 126490,
-      "tmdb_type": "tv",
-      "title": "我家那闺女",
-      "sort": 12
-    },
-    {
       "tmdb_id": 338938,
       "tmdb_type": "tv",
       "title": "后会友期",
+      "sort": 12
+    },
+    {
+      "tmdb_id": 126490,
+      "tmdb_type": "tv",
+      "title": "我家那闺女",
       "sort": 13
     },
     {
@@ -136,22 +136,16 @@
       "sort": 22
     },
     {
-      "tmdb_id": 206367,
-      "tmdb_type": "tv",
-      "title": "这就是中国",
-      "sort": 23
-    },
-    {
-      "tmdb_id": 301355,
-      "tmdb_type": "tv",
-      "title": "偏爱之恋",
-      "sort": 24
-    },
-    {
       "tmdb_id": 331649,
       "tmdb_type": "tv",
       "title": "大哥小助理",
-      "sort": 25
+      "sort": 23
+    },
+    {
+      "tmdb_id": 206367,
+      "tmdb_type": "tv",
+      "title": "这就是中国",
+      "sort": 24
     }
   ]
 }

@@ -550,6 +550,15 @@
    "Apple TV"
   ]
  },
+ "258862": {
+  "genres": [
+   18,
+   10759
+  ],
+  "networks": [
+   "JTBC"
+  ]
+ },
  "258865": {
   "genres": [
    18,
@@ -741,6 +750,15 @@
   ],
   "networks": [
    "BBC One"
+  ]
+ },
+ "270596": {
+  "genres": [
+   18,
+   80
+  ],
+  "networks": [
+   "Netflix"
   ]
  },
  "270600": {
@@ -2793,6 +2811,14 @@
   "genres": [
    18,
    10759
+  ],
+  "networks": [
+   "Netflix"
+  ]
+ },
+ "312523": {
+  "genres": [
+   18
   ],
   "networks": [
    "Netflix"
