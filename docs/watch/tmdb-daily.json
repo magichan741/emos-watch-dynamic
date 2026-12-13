@@ -1,18 +1,18 @@
 {
   "name": "TMDB 每日热门",
-  "cover": "https://image.tmdb.org/t/p/w780/vcnI9AjHLgLtSA6xPLoo0pMgDfl.jpg",
-  "updated_at": "2026-12-13 08:19:33",
+  "cover": "https://image.tmdb.org/t/p/w780/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
+  "updated_at": "2026-12-13 18:12:03",
   "videos": [
-    {
-      "tmdb_id": 1515392,
-      "tmdb_type": "movie",
-      "title": "超级倒霉日",
-      "sort": 1
-    },
     {
       "tmdb_id": 1003596,
       "tmdb_type": "movie",
       "title": "复仇者联盟5",
+      "sort": 1
+    },
+    {
+      "tmdb_id": 1515392,
+      "tmdb_type": "movie",
+      "title": "超级倒霉日",
       "sort": 2
     },
     {
@@ -22,9 +22,9 @@
       "sort": 3
     },
     {
-      "tmdb_id": 791523,
+      "tmdb_id": 1170608,
       "tmdb_type": "movie",
-      "title": "天然林",
+      "title": "沙丘3",
       "sort": 4
     },
     {
@@ -34,15 +34,15 @@
       "sort": 5
     },
     {
-      "tmdb_id": 1170608,
+      "tmdb_id": 791523,
       "tmdb_type": "movie",
-      "title": "沙丘3",
+      "title": "荒野丛林",
       "sort": 6
     },
     {
-      "tmdb_id": 1625106,
+      "tmdb_id": 1437511,
       "tmdb_type": "movie",
-      "title": "冻土追击",
+      "title": "如何干一票大的",
       "sort": 7
     },
     {
@@ -52,9 +52,9 @@
       "sort": 8
     },
     {
-      "tmdb_id": 259909,
-      "tmdb_type": "tv",
-      "title": "嗜血法医：杀魔复生",
+      "tmdb_id": 969681,
+      "tmdb_type": "movie",
+      "title": "蜘蛛侠：崭新之日",
       "sort": 9
     },
     {
@@ -64,63 +64,63 @@
       "sort": 10
     },
     {
-      "tmdb_id": 1437511,
+      "tmdb_id": 1625106,
       "tmdb_type": "movie",
-      "title": "如何干一票大的",
+      "title": "冻土追击",
       "sort": 11
-    },
-    {
-      "tmdb_id": 103540,
-      "tmdb_type": "tv",
-      "title": "Percy Jackson and the Olympians",
-      "sort": 12
-    },
-    {
-      "tmdb_id": 1841136,
-      "tmdb_type": "movie",
-      "title": "the eternal sunshine tour",
-      "sort": 13
-    },
-    {
-      "tmdb_id": 153312,
-      "tmdb_type": "tv",
-      "title": "塔尔萨之王",
-      "sort": 14
-    },
-    {
-      "tmdb_id": 1584720,
-      "tmdb_type": "movie",
-      "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
-      "sort": 15
-    },
-    {
-      "tmdb_id": 1137888,
-      "tmdb_type": "movie",
-      "title": "丢失的圣诞礼物",
-      "sort": 16
-    },
-    {
-      "tmdb_id": 969681,
-      "tmdb_type": "movie",
-      "title": "蜘蛛侠：崭新之日",
-      "sort": 17
     },
     {
       "tmdb_id": 1368337,
       "tmdb_type": "movie",
       "title": "奥德赛",
+      "sort": 12
+    },
+    {
+      "tmdb_id": 259909,
+      "tmdb_type": "tv",
+      "title": "嗜血法医：杀魔复生",
+      "sort": 13
+    },
+    {
+      "tmdb_id": 1423191,
+      "tmdb_type": "movie",
+      "title": "生化危机：爆发夜",
+      "sort": 14
+    },
+    {
+      "tmdb_id": 1841136,
+      "tmdb_type": "movie",
+      "title": "永恒阳光巡回演唱会",
+      "sort": 15
+    },
+    {
+      "tmdb_id": 103540,
+      "tmdb_type": "tv",
+      "title": "Percy Jackson and the Olympians",
+      "sort": 16
+    },
+    {
+      "tmdb_id": 1137888,
+      "tmdb_type": "movie",
+      "title": "丢失的圣诞礼物",
+      "sort": 17
+    },
+    {
+      "tmdb_id": 64840,
+      "tmdb_type": "tv",
+      "title": "信号",
       "sort": 18
     },
     {
-      "tmdb_id": 220542,
-      "tmdb_type": "tv",
-      "title": "药屋少女的呢喃",
+      "tmdb_id": 1765072,
+      "tmdb_type": "movie",
+      "title": "一切如你所见",
       "sort": 19
     },
     {
-      "tmdb_id": 270596,
+      "tmdb_id": 153312,
       "tmdb_type": "tv",
-      "title": "头条背后：琼贝尼特·拉姆齐谋杀案",
+      "title": "塔尔萨之王",
       "sort": 20
     }
   ]
