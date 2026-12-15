@@ -648,6 +648,14 @@
    "Prime Video"
   ]
  },
+ "261315": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Youku"
+  ]
+ },
  "261676": {
   "genres": [
    80,
@@ -1458,6 +1466,15 @@
   ],
   "networks": [
    "HBO Max"
+  ]
+ },
+ "285625": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "CCTV-8",
+   "iQiyi"
   ]
  },
  "285739": {
@@ -3312,6 +3329,15 @@
   ],
   "networks": [
    "Netflix"
+  ]
+ },
+ "337372": {
+  "genres": [
+   10759,
+   80
+  ],
+  "networks": [
+   "Prime Video"
   ]
  },
  "337905": {

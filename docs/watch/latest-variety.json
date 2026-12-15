@@ -1,7 +1,7 @@
 {
   "name": "最新热播综艺",
   "cover": "https://image.tmdb.org/t/p/w780/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
-  "updated_at": "2026-12-15 13:24:06",
+  "updated_at": "2026-12-16 00:58:07",
   "videos": [
     {
       "tmdb_id": 154770,
@@ -16,33 +16,33 @@
       "sort": 2
     },
     {
-      "tmdb_id": 231620,
-      "tmdb_type": "tv",
-      "title": "现在就出发",
-      "sort": 3
-    },
-    {
       "tmdb_id": 201900,
       "tmdb_type": "tv",
       "title": "小姐不熙娣",
+      "sort": 3
+    },
+    {
+      "tmdb_id": 231620,
+      "tmdb_type": "tv",
+      "title": "现在就出发",
       "sort": 4
-    },
-    {
-      "tmdb_id": 89861,
-      "tmdb_type": "tv",
-      "title": "密室大逃脱",
-      "sort": 5
-    },
-    {
-      "tmdb_id": 223348,
-      "tmdb_type": "tv",
-      "title": "开讲啦",
-      "sort": 6
     },
     {
       "tmdb_id": 131040,
       "tmdb_type": "tv",
       "title": "披荆斩棘",
+      "sort": 5
+    },
+    {
+      "tmdb_id": 89861,
+      "tmdb_type": "tv",
+      "title": "密室大逃脱",
+      "sort": 6
+    },
+    {
+      "tmdb_id": 223348,
+      "tmdb_type": "tv",
+      "title": "开讲啦",
       "sort": 7
     },
     {
@@ -70,15 +70,15 @@
       "sort": 11
     },
     {
-      "tmdb_id": 126490,
-      "tmdb_type": "tv",
-      "title": "我家那闺女",
-      "sort": 12
-    },
-    {
       "tmdb_id": 338938,
       "tmdb_type": "tv",
       "title": "后会友期",
+      "sort": 12
+    },
+    {
+      "tmdb_id": 126490,
+      "tmdb_type": "tv",
+      "title": "我家那闺女",
       "sort": 13
     },
     {
@@ -100,33 +100,33 @@
       "sort": 16
     },
     {
-      "tmdb_id": 215280,
-      "tmdb_type": "tv",
-      "title": "南波万的聚会",
-      "sort": 17
-    },
-    {
       "tmdb_id": 207023,
       "tmdb_type": "tv",
       "title": "鲁健访谈",
+      "sort": 17
+    },
+    {
+      "tmdb_id": 215280,
+      "tmdb_type": "tv",
+      "title": "南波万的聚会",
       "sort": 18
-    },
-    {
-      "tmdb_id": 239038,
-      "tmdb_type": "tv",
-      "title": "爱的修学旅行",
-      "sort": 19
-    },
-    {
-      "tmdb_id": 301350,
-      "tmdb_type": "tv",
-      "title": "陈鲁豫·慢谈",
-      "sort": 20
     },
     {
       "tmdb_id": 94773,
       "tmdb_type": "tv",
       "title": "舞蹈新风暴",
+      "sort": 19
+    },
+    {
+      "tmdb_id": 239038,
+      "tmdb_type": "tv",
+      "title": "爱的修学旅行",
+      "sort": 20
+    },
+    {
+      "tmdb_id": 301350,
+      "tmdb_type": "tv",
+      "title": "陈鲁豫·慢谈",
       "sort": 21
     },
     {

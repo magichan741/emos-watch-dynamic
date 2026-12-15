@@ -497,6 +497,16 @@
   ],
   "runtime": []
  },
+ "256726": {
+  "episodes": 22,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Netflix"
+  ],
+  "runtime": []
+ },
  "257994": {
   "episodes": 6,
   "genres": [
@@ -1843,6 +1853,16 @@
    65
   ]
  },
+ "298008": {
+  "episodes": 8,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Netflix"
+  ],
+  "runtime": []
+ },
  "298168": {
   "episodes": 9,
   "genres": [
@@ -2391,6 +2411,19 @@
   ],
   "runtime": []
  },
+ "314784": {
+  "episodes": 16,
+  "genres": [
+   18,
+   35
+  ],
+  "networks": [
+   "Coupang Play"
+  ],
+  "runtime": [
+   40
+  ]
+ },
  "314939": {
   "episodes": 14,
   "genres": [
@@ -2622,6 +2655,19 @@
   ],
   "runtime": []
  },
+ "322570": {
+  "episodes": 10,
+  "genres": [
+   18,
+   9648
+  ],
+  "networks": [
+   "TBS"
+  ],
+  "runtime": [
+   44
+  ]
+ },
  "323411": {
   "episodes": 7,
   "genres": [
@@ -2681,6 +2727,17 @@
    24
   ]
  },
+ "332713": {
+  "episodes": 10,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Fuji TV",
+   "Kansai TV"
+  ],
+  "runtime": []
+ },
  "332839": {
   "episodes": 4,
   "genres": [
@@ -2723,6 +2780,19 @@
    "wavve"
   ],
   "runtime": []
+ },
+ "337372": {
+  "episodes": 8,
+  "genres": [
+   10759,
+   80
+  ],
+  "networks": [
+   "Prime Video"
+  ],
+  "runtime": [
+   120
+  ]
  },
  "338215": {
   "episodes": 6,
