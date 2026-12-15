@@ -1,84 +1,84 @@
 {
   "name": "最新日韩电视剧",
-  "cover": "https://image.tmdb.org/t/p/w780/cOz3VCKBQjyYuQZk4Yo8zHXWVL1.jpg",
-  "updated_at": "2026-12-14 18:56:37",
+  "cover": "https://image.tmdb.org/t/p/w780/4PoE7A8i7xHhriarDYtqHU1kokE.jpg",
+  "updated_at": "2026-12-15 13:24:06",
   "videos": [
-    {
-      "tmdb_id": 345686,
-      "tmdb_type": "tv",
-      "title": "태권보이",
-      "sort": 1
-    },
     {
       "tmdb_id": 344850,
       "tmdb_type": "tv",
       "title": "Xnterstellar Music Festival",
-      "sort": 2
+      "sort": 1
     },
     {
       "tmdb_id": 322884,
       "tmdb_type": "tv",
       "title": "各位老板，禁止办公室恋情",
-      "sort": 3
+      "sort": 2
     },
     {
       "tmdb_id": 345597,
       "tmdb_type": "tv",
       "title": "黒崎くんの言いなりになんてならない",
-      "sort": 4
+      "sort": 3
     },
     {
       "tmdb_id": 345541,
       "tmdb_type": "tv",
       "title": "SWEET STEADYのSWEETEST STORY",
-      "sort": 5
+      "sort": 4
     },
     {
       "tmdb_id": 345508,
       "tmdb_type": "tv",
       "title": "미스 & 미스터 불타는 금요일",
-      "sort": 6
+      "sort": 5
     },
     {
       "tmdb_id": 345401,
       "tmdb_type": "tv",
       "title": "MUSIC EXPO 2026 in TAIPEI ARENA",
-      "sort": 7
+      "sort": 6
     },
     {
       "tmdb_id": 256726,
       "tmdb_type": "tv",
       "title": "梦响年代",
-      "sort": 8
+      "sort": 7
     },
     {
       "tmdb_id": 340019,
       "tmdb_type": "tv",
       "title": "沉睡的公主和做梦的恶魔",
-      "sort": 9
+      "sort": 8
     },
     {
       "tmdb_id": 345110,
       "tmdb_type": "tv",
       "title": "天海祐希と友近が行く！初めての馬籠・妻籠ふたり旅",
-      "sort": 10
+      "sort": 9
     },
     {
       "tmdb_id": 345160,
       "tmdb_type": "tv",
       "title": "有罪、とAIは告げた",
-      "sort": 11
+      "sort": 10
     },
     {
       "tmdb_id": 341962,
       "tmdb_type": "tv",
       "title": "驯服我，让我做你唯一的女主角",
-      "sort": 12
+      "sort": 11
     },
     {
       "tmdb_id": 345097,
       "tmdb_type": "tv",
       "title": "두번째 시그널",
+      "sort": 12
+    },
+    {
+      "tmdb_id": 345787,
+      "tmdb_type": "tv",
+      "title": "더블 언박싱: K-헤리테크",
       "sort": 13
     },
     {

@@ -1,7 +1,7 @@
 {
   "name": "最新热播综艺",
   "cover": "https://image.tmdb.org/t/p/w780/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
-  "updated_at": "2026-12-14 18:56:37",
+  "updated_at": "2026-12-15 13:24:06",
   "videos": [
     {
       "tmdb_id": 154770,
@@ -16,15 +16,15 @@
       "sort": 2
     },
     {
-      "tmdb_id": 201900,
-      "tmdb_type": "tv",
-      "title": "小姐不熙娣",
-      "sort": 3
-    },
-    {
       "tmdb_id": 231620,
       "tmdb_type": "tv",
       "title": "现在就出发",
+      "sort": 3
+    },
+    {
+      "tmdb_id": 201900,
+      "tmdb_type": "tv",
+      "title": "小姐不熙娣",
       "sort": 4
     },
     {
@@ -70,15 +70,15 @@
       "sort": 11
     },
     {
-      "tmdb_id": 338938,
-      "tmdb_type": "tv",
-      "title": "后会友期",
-      "sort": 12
-    },
-    {
       "tmdb_id": 126490,
       "tmdb_type": "tv",
       "title": "我家那闺女",
+      "sort": 12
+    },
+    {
+      "tmdb_id": 338938,
+      "tmdb_type": "tv",
+      "title": "后会友期",
       "sort": 13
     },
     {
@@ -112,15 +112,15 @@
       "sort": 18
     },
     {
-      "tmdb_id": 301350,
-      "tmdb_type": "tv",
-      "title": "陈鲁豫·慢谈",
-      "sort": 19
-    },
-    {
       "tmdb_id": 239038,
       "tmdb_type": "tv",
       "title": "爱的修学旅行",
+      "sort": 19
+    },
+    {
+      "tmdb_id": 301350,
+      "tmdb_type": "tv",
+      "title": "陈鲁豫·慢谈",
       "sort": 20
     },
     {
@@ -130,15 +130,15 @@
       "sort": 21
     },
     {
-      "tmdb_id": 255818,
+      "tmdb_id": 331649,
       "tmdb_type": "tv",
-      "title": "此生要去的100个地方",
+      "title": "大哥小助理",
       "sort": 22
     },
     {
-      "tmdb_id": 206367,
+      "tmdb_id": 255818,
       "tmdb_type": "tv",
-      "title": "这就是中国",
+      "title": "此生要去的100个地方",
       "sort": 23
     }
   ]

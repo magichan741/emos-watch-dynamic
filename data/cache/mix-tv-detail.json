@@ -496,6 +496,14 @@
    "Prime Video"
   ]
  },
+ "256726": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Netflix"
+  ]
+ },
  "257519": {
   "genres": [
    18,
@@ -3277,6 +3285,15 @@
   ],
   "networks": [
    "Las Estrellas"
+  ]
+ },
+ "336108": {
+  "genres": [
+   18,
+   80
+  ],
+  "networks": [
+   "Netflix"
   ]
  },
  "336240": {
