@@ -1,7 +1,7 @@
 {
   "name": "最新热播综艺",
   "cover": "https://image.tmdb.org/t/p/w780/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
-  "updated_at": "2026-12-16 11:49:37",
+  "updated_at": "2026-12-16 18:16:10",
   "videos": [
     {
       "tmdb_id": 154770,
@@ -112,15 +112,15 @@
       "sort": 18
     },
     {
-      "tmdb_id": 239038,
-      "tmdb_type": "tv",
-      "title": "爱的修学旅行",
-      "sort": 19
-    },
-    {
       "tmdb_id": 301350,
       "tmdb_type": "tv",
       "title": "陈鲁豫·慢谈",
+      "sort": 19
+    },
+    {
+      "tmdb_id": 239038,
+      "tmdb_type": "tv",
+      "title": "爱的修学旅行",
       "sort": 20
     },
     {
