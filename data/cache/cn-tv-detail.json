@@ -647,6 +647,18 @@
   "runtime": [],
   "status": "Ended"
  },
+ "284200": {
+  "episodes": 40,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Tencent Video"
+  ],
+  "platform": "Tencent Video",
+  "runtime": [],
+  "status": "Returning Series"
+ },
  "285143": {
   "episodes": 32,
   "genres": [

@@ -1,12 +1,12 @@
 {
   "name": "最新剧集",
-  "cover": "https://image.tmdb.org/t/p/w780/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
-  "updated_at": "2026-12-16 00:58:07",
+  "cover": "https://image.tmdb.org/t/p/w780/A4Hc8XPc6c96OUzCpq5zCSauXTU.jpg",
+  "updated_at": "2026-12-16 11:49:37",
   "videos": [
     {
       "tmdb_id": 337372,
       "tmdb_type": "tv",
-      "title": "Eşref Tek",
+      "title": "埃什夫·泰克",
       "sort": 1
     },
     {
