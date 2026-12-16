@@ -1,7 +1,7 @@
 {
   "name": "最新电影",
   "cover": "https://image.tmdb.org/t/p/w780/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
-  "updated_at": "2026-12-16 18:16:10",
+  "updated_at": "2026-12-17 03:01:15",
   "videos": [
     {
       "tmdb_id": 1003596,
@@ -106,9 +106,9 @@
       "sort": 5
     },
     {
-      "tmdb_id": 1602653,
+      "tmdb_id": 1860352,
       "tmdb_type": "movie",
-      "title": "A Grand Biltmore Christmas",
+      "title": "Jagun Jagun 2 (War of Warriors)",
       "sort": 5
     },
     {
@@ -982,16 +982,10 @@
       "sort": 41
     },
     {
-      "tmdb_id": 1807995,
-      "tmdb_type": "movie",
-      "title": "Postcards for Christmas",
-      "sort": 41
-    },
-    {
       "tmdb_id": 1773368,
       "tmdb_type": "movie",
       "title": "A Danish Christmas",
-      "sort": 42
+      "sort": 41
     },
     {
       "tmdb_id": 1813355,
@@ -1015,7 +1009,7 @@
       "tmdb_id": 1789549,
       "tmdb_type": "movie",
       "title": "生日礼物",
-      "sort": 43
+      "sort": 42
     },
     {
       "tmdb_id": 1756307,
@@ -1039,7 +1033,7 @@
       "tmdb_id": 1496785,
       "tmdb_type": "movie",
       "title": "模范一家：AK47",
-      "sort": 44
+      "sort": 43
     },
     {
       "tmdb_id": 891621,
@@ -1063,7 +1057,7 @@
       "tmdb_id": 1678120,
       "tmdb_type": "movie",
       "title": "Un tranquillo funerale di famiglia",
-      "sort": 45
+      "sort": 44
     },
     {
       "tmdb_id": 1657630,
@@ -1087,7 +1081,7 @@
       "tmdb_id": 1506710,
       "tmdb_type": "movie",
       "title": "Dio ride",
-      "sort": 46
+      "sort": 45
     },
     {
       "tmdb_id": 1458300,
@@ -1111,7 +1105,7 @@
       "tmdb_id": 939541,
       "tmdb_type": "movie",
       "title": "圣诞邪邻",
-      "sort": 47
+      "sort": 46
     },
     {
       "tmdb_id": 1758886,
@@ -1135,7 +1129,7 @@
       "tmdb_id": 1468846,
       "tmdb_type": "movie",
       "title": "血潮",
-      "sort": 48
+      "sort": 47
     },
     {
       "tmdb_id": 1437925,
@@ -1159,7 +1153,7 @@
       "tmdb_id": 1773380,
       "tmdb_type": "movie",
       "title": "What If Christmas",
-      "sort": 49
+      "sort": 48
     },
     {
       "tmdb_id": 1773382,
@@ -1183,7 +1177,7 @@
       "tmdb_id": 1740967,
       "tmdb_type": "movie",
       "title": "Orijinal",
-      "sort": 50
+      "sort": 49
     },
     {
       "tmdb_id": 1689329,
@@ -1207,7 +1201,7 @@
       "tmdb_id": 1393398,
       "tmdb_type": "movie",
       "title": "三只凶猪",
-      "sort": 51
+      "sort": 50
     },
     {
       "tmdb_id": 1375156,
@@ -1231,7 +1225,7 @@
       "tmdb_id": 1777750,
       "tmdb_type": "movie",
       "title": "名侦探柯南：30号杀人事件",
-      "sort": 52
+      "sort": 51
     },
     {
       "tmdb_id": 1727734,
@@ -1255,7 +1249,7 @@
       "tmdb_id": 1406492,
       "tmdb_type": "movie",
       "title": "墨西哥传说：黑查罗的复仇",
-      "sort": 53
+      "sort": 52
     },
     {
       "tmdb_id": 791523,
@@ -1279,7 +1273,7 @@
       "tmdb_id": 1505487,
       "tmdb_type": "movie",
       "title": "游戏大玩咖",
-      "sort": 54
+      "sort": 53
     },
     {
       "tmdb_id": 1504972,
@@ -1303,6 +1297,12 @@
       "tmdb_id": 1418998,
       "tmdb_type": "movie",
       "title": "因果报应",
+      "sort": 54
+    },
+    {
+      "tmdb_id": 1376681,
+      "tmdb_type": "movie",
+      "title": "杀戮时刻",
       "sort": 55
     },
     {
@@ -1322,6 +1322,12 @@
       "tmdb_type": "movie",
       "title": "HOT WHEELS 竞速赛！霸王龙来袭",
       "sort": 55
+    },
+    {
+      "tmdb_id": 1795934,
+      "tmdb_type": "movie",
+      "title": "西奥·冯：我很好",
+      "sort": 56
     },
     {
       "tmdb_id": 1629356,
@@ -1345,7 +1351,7 @@
       "tmdb_id": 1176778,
       "tmdb_type": "movie",
       "title": "Juste après l'aube",
-      "sort": 56
+      "sort": 57
     },
     {
       "tmdb_id": 1771323,
@@ -1369,7 +1375,7 @@
       "tmdb_id": 1771844,
       "tmdb_type": "movie",
       "title": "Kate Berlant: Parmesan",
-      "sort": 57
+      "sort": 58
     },
     {
       "tmdb_id": 1765072,
@@ -1393,7 +1399,7 @@
       "tmdb_id": 1620918,
       "tmdb_type": "movie",
       "title": "诺姆·麦克唐纳：喜剧一生",
-      "sort": 58
+      "sort": 59
     },
     {
       "tmdb_id": 1596300,
@@ -1417,7 +1423,7 @@
       "tmdb_id": 1458099,
       "tmdb_type": "movie",
       "title": "纽约最后的扒手",
-      "sort": 59
+      "sort": 60
     },
     {
       "tmdb_id": 1452110,
@@ -1441,7 +1447,7 @@
       "tmdb_id": 1081010,
       "tmdb_type": "movie",
       "title": "正义打击：律政英雄尼卡姆",
-      "sort": 60
+      "sort": 61
     },
     {
       "tmdb_id": 1623256,
@@ -1465,7 +1471,7 @@
       "tmdb_id": 1389379,
       "tmdb_type": "movie",
       "title": "拉纳巴利",
-      "sort": 61
+      "sort": 62
     },
     {
       "tmdb_id": 1255833,
@@ -1489,7 +1495,7 @@
       "tmdb_id": 947493,
       "tmdb_type": "movie",
       "title": "钢铁男孩",
-      "sort": 62
+      "sort": 63
     },
     {
       "tmdb_id": 848700,
@@ -1513,7 +1519,7 @@
       "tmdb_id": 1282159,
       "tmdb_type": "movie",
       "title": "好孕同盟",
-      "sort": 63
+      "sort": 64
     },
     {
       "tmdb_id": 1226230,
@@ -1537,7 +1543,7 @@
       "tmdb_id": 1776531,
       "tmdb_type": "movie",
       "title": "小丑大恐慌",
-      "sort": 64
+      "sort": 65
     },
     {
       "tmdb_id": 1608590,
@@ -1555,12 +1561,6 @@
       "tmdb_id": 1794652,
       "tmdb_type": "movie",
       "title": "Raio-X Lula 3",
-      "sort": 65
-    },
-    {
-      "tmdb_id": 1790146,
-      "tmdb_type": "movie",
-      "title": "The Monster She Married",
       "sort": 65
     },
     {
@@ -2278,12 +2278,6 @@
       "sort": 95
     },
     {
-      "tmdb_id": 1263337,
-      "tmdb_type": "movie",
-      "title": "野兽之心",
-      "sort": 95
-    },
-    {
       "tmdb_id": 1032863,
       "tmdb_type": "movie",
       "title": "爱情假说",
@@ -2293,7 +2287,7 @@
       "tmdb_id": 1607127,
       "tmdb_type": "movie",
       "title": "一击3：最后一击",
-      "sort": 96
+      "sort": 95
     },
     {
       "tmdb_id": 1620080,
@@ -2317,7 +2311,7 @@
       "tmdb_id": 1760576,
       "tmdb_type": "movie",
       "title": "扎基尔·汗：亦父亦友",
-      "sort": 97
+      "sort": 96
     },
     {
       "tmdb_id": 1715598,
@@ -2341,7 +2335,7 @@
       "tmdb_id": 1596296,
       "tmdb_type": "movie",
       "title": "混凝土简史",
-      "sort": 98
+      "sort": 97
     },
     {
       "tmdb_id": 1579941,
@@ -2365,7 +2359,7 @@
       "tmdb_id": 1451944,
       "tmdb_type": "movie",
       "title": "爱欲四部曲3",
-      "sort": 99
+      "sort": 98
     },
     {
       "tmdb_id": 1422822,
@@ -2389,7 +2383,7 @@
       "tmdb_id": 890216,
       "tmdb_type": "movie",
       "title": "Pacífico",
-      "sort": 100
+      "sort": 99
     },
     {
       "tmdb_id": 1764166,
@@ -2401,6 +2395,12 @@
       "tmdb_id": 1760194,
       "tmdb_type": "movie",
       "title": "Optimus Prime Awakening",
+      "sort": 100
+    },
+    {
+      "tmdb_id": 1723662,
+      "tmdb_type": "movie",
+      "title": "Dov’è la fiesta?",
       "sort": 100
     }
   ]
