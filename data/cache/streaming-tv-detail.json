@@ -224,6 +224,17 @@
   ],
   "runtime": []
  },
+ "238458": {
+  "episodes": 8,
+  "genres": [
+   10759,
+   18
+  ],
+  "networks": [
+   "Netflix"
+  ],
+  "runtime": []
+ },
  "239618": {
   "episodes": 8,
   "genres": [
@@ -746,6 +757,24 @@
   "runtime": [
    50,
    60
+  ]
+ },
+ "272432": {
+  "episodes": 24,
+  "genres": [
+   18,
+   9648,
+   80,
+   35
+  ],
+  "networks": [
+   "Jiangsu Television",
+   "Dragon Television",
+   "iQiyi",
+   "Migu Video"
+  ],
+  "runtime": [
+   45
   ]
  },
  "273160": {
@@ -1852,6 +1881,18 @@
   "runtime": [
    65
   ]
+ },
+ "297712": {
+  "episodes": 12,
+  "genres": [
+   10759,
+   35,
+   18
+  ],
+  "networks": [
+   "MBC"
+  ],
+  "runtime": []
  },
  "298008": {
   "episodes": 8,
