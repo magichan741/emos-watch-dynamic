@@ -1,7 +1,7 @@
 {
   "name": "最新热播综艺",
   "cover": "https://image.tmdb.org/t/p/w780/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
-  "updated_at": "2026-12-17 23:15:03",
+  "updated_at": "2026-12-18 10:37:54",
   "videos": [
     {
       "tmdb_id": 154770,
@@ -28,21 +28,21 @@
       "sort": 4
     },
     {
+      "tmdb_id": 223348,
+      "tmdb_type": "tv",
+      "title": "开讲啦",
+      "sort": 5
+    },
+    {
       "tmdb_id": 89861,
       "tmdb_type": "tv",
       "title": "密室大逃脱",
-      "sort": 5
+      "sort": 6
     },
     {
       "tmdb_id": 131040,
       "tmdb_type": "tv",
       "title": "披荆斩棘",
-      "sort": 6
-    },
-    {
-      "tmdb_id": 223348,
-      "tmdb_type": "tv",
-      "title": "开讲啦",
       "sort": 7
     },
     {
