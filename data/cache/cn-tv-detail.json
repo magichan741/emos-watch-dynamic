@@ -594,6 +594,20 @@
   ],
   "status": "Ended"
  },
+ "279405": {
+  "episodes": 30,
+  "genres": [
+   18,
+   9648
+  ],
+  "networks": [
+   "CCTV-8",
+   "iQiyi"
+  ],
+  "platform": "CCTV-8",
+  "runtime": [],
+  "status": "Returning Series"
+ },
  "279923": {
   "episodes": 18,
   "genres": [
@@ -1582,6 +1596,18 @@
   "runtime": [],
   "status": "Ended"
  },
+ "335024": {
+  "episodes": 16,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "iQiyi"
+  ],
+  "platform": "iQiyi",
+  "runtime": [],
+  "status": "Ended"
+ },
  "335339": {
   "episodes": 15,
   "genres": [
@@ -1624,6 +1650,18 @@
    16
   ],
   "status": "Ended"
+ },
+ "338118": {
+  "episodes": 12,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "GagaOOLala"
+  ],
+  "platform": "GagaOOLala",
+  "runtime": [],
+  "status": "Returning Series"
  },
  "340658": {
   "episodes": 12,
