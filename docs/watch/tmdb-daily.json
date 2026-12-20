@@ -1,7 +1,7 @@
 {
   "name": "TMDB 每日热门",
   "cover": "https://image.tmdb.org/t/p/w780/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
-  "updated_at": "2026-12-19 22:24:44",
+  "updated_at": "2026-12-20 10:13:48",
   "videos": [
     {
       "tmdb_id": 1003596,
@@ -10,27 +10,27 @@
       "sort": 1
     },
     {
-      "tmdb_id": 940009,
-      "tmdb_type": "movie",
-      "title": "雷·古恩：黑暗星城",
-      "sort": 2
-    },
-    {
       "tmdb_id": 1170608,
       "tmdb_type": "movie",
       "title": "沙丘3",
-      "sort": 3
+      "sort": 2
     },
     {
-      "tmdb_id": 296244,
-      "tmdb_type": "tv",
-      "title": "弗里斯科之王",
-      "sort": 4
+      "tmdb_id": 940009,
+      "tmdb_type": "movie",
+      "title": "雷·古恩：黑暗星城",
+      "sort": 3
     },
     {
       "tmdb_id": 969681,
       "tmdb_type": "movie",
       "title": "蜘蛛侠：崭新之日",
+      "sort": 4
+    },
+    {
+      "tmdb_id": 296244,
+      "tmdb_type": "tv",
+      "title": "弗里斯科之王",
       "sort": 5
     },
     {
@@ -40,87 +40,87 @@
       "sort": 6
     },
     {
-      "tmdb_id": 1619544,
-      "tmdb_type": "movie",
-      "title": "生日不快乐",
-      "sort": 7
-    },
-    {
       "tmdb_id": 259909,
       "tmdb_type": "tv",
       "title": "嗜血法医：杀魔复生",
-      "sort": 8
+      "sort": 7
     },
     {
       "tmdb_id": 1286656,
       "tmdb_type": "movie",
       "title": "我演洛奇",
-      "sort": 9
-    },
-    {
-      "tmdb_id": 1870711,
-      "tmdb_type": "movie",
-      "title": "复仇者联盟5：全球首映礼",
-      "sort": 10
-    },
-    {
-      "tmdb_id": 1417487,
-      "tmdb_type": "movie",
-      "title": "瞒天劫2",
-      "sort": 11
+      "sort": 8
     },
     {
       "tmdb_id": 1368337,
       "tmdb_type": "movie",
       "title": "奥德赛",
-      "sort": 12
-    },
-    {
-      "tmdb_id": 1381273,
-      "tmdb_type": "movie",
-      "title": "纸老虎",
-      "sort": 13
-    },
-    {
-      "tmdb_id": 656908,
-      "tmdb_type": "movie",
-      "title": "罗摩衍那：王子传奇",
-      "sort": 14
-    },
-    {
-      "tmdb_id": 1623160,
-      "tmdb_type": "movie",
-      "title": "以他之名",
-      "sort": 15
+      "sort": 9
     },
     {
       "tmdb_id": 1117898,
       "tmdb_type": "movie",
       "title": "戴帽子的猫",
-      "sort": 16
+      "sort": 10
     },
     {
-      "tmdb_id": 256726,
-      "tmdb_type": "tv",
-      "title": "梦响年代",
-      "sort": 17
-    },
-    {
-      "tmdb_id": 1423191,
+      "tmdb_id": 1381273,
       "tmdb_type": "movie",
-      "title": "生化危机：爆发夜",
-      "sort": 18
+      "title": "纸老虎",
+      "sort": 11
+    },
+    {
+      "tmdb_id": 1619544,
+      "tmdb_type": "movie",
+      "title": "生日不快乐",
+      "sort": 12
+    },
+    {
+      "tmdb_id": 1417487,
+      "tmdb_type": "movie",
+      "title": "瞒天劫2",
+      "sort": 13
+    },
+    {
+      "tmdb_id": 1623160,
+      "tmdb_type": "movie",
+      "title": "以他人之名",
+      "sort": 14
+    },
+    {
+      "tmdb_id": 791523,
+      "tmdb_type": "movie",
+      "title": "荒野丛林",
+      "sort": 15
     },
     {
       "tmdb_id": 1400940,
       "tmdb_type": "movie",
       "title": "泥面人",
+      "sort": 16
+    },
+    {
+      "tmdb_id": 1213643,
+      "tmdb_type": "movie",
+      "title": "刺杀卡斯特罗",
+      "sort": 17
+    },
+    {
+      "tmdb_id": 656908,
+      "tmdb_type": "movie",
+      "title": "罗摩衍那：传奇崛起",
+      "sort": 18
+    },
+    {
+      "tmdb_id": 220542,
+      "tmdb_type": "tv",
+      "title": "药屋少女的呢喃",
       "sort": 19
     },
     {
-      "tmdb_id": 236356,
-      "tmdb_type": "tv",
-      "title": "家族计划",
+      "tmdb_id": 1423191,
+      "tmdb_type": "movie",
+      "title": "生化危机：爆发夜",
       "sort": 20
     }
   ]
