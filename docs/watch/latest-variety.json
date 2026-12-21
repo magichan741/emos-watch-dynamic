@@ -1,7 +1,7 @@
 {
   "name": "最新热播综艺",
   "cover": "https://image.tmdb.org/t/p/w780/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
-  "updated_at": "2026-12-21 10:30:48",
+  "updated_at": "2026-12-22 02:00:18",
   "videos": [
     {
       "tmdb_id": 154770,
@@ -46,9 +46,9 @@
       "sort": 7
     },
     {
-      "tmdb_id": 121876,
+      "tmdb_id": 338938,
       "tmdb_type": "tv",
-      "title": "花儿与少年",
+      "title": "后会友期",
       "sort": 8
     },
     {
@@ -58,15 +58,15 @@
       "sort": 9
     },
     {
-      "tmdb_id": 106621,
+      "tmdb_id": 121876,
       "tmdb_type": "tv",
-      "title": "令人心动的offer",
+      "title": "花儿与少年",
       "sort": 10
     },
     {
-      "tmdb_id": 338938,
+      "tmdb_id": 106621,
       "tmdb_type": "tv",
-      "title": "后会友期",
+      "title": "令人心动的offer",
       "sort": 11
     },
     {

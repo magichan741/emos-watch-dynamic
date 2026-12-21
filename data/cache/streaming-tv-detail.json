@@ -156,6 +156,18 @@
   ],
   "runtime": []
  },
+ "224827": {
+  "episodes": 6,
+  "genres": [
+   18,
+   9648,
+   80
+  ],
+  "networks": [
+   "Netflix"
+  ],
+  "runtime": []
+ },
  "224941": {
   "episodes": 8,
   "genres": [
@@ -1226,6 +1238,16 @@
   ],
   "runtime": []
  },
+ "283220": {
+  "episodes": 8,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Netflix"
+  ],
+  "runtime": []
+ },
  "283297": {
   "episodes": 8,
   "genres": [
@@ -1577,6 +1599,16 @@
   ],
   "runtime": []
  },
+ "289271": {
+  "episodes": 24,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Youku"
+  ],
+  "runtime": []
+ },
  "289423": {
   "episodes": 10,
   "genres": [
@@ -1855,6 +1887,18 @@
   ],
   "networks": [
    "SBS"
+  ],
+  "runtime": []
+ },
+ "296244": {
+  "episodes": 8,
+  "genres": [
+   80,
+   18,
+   35
+  ],
+  "networks": [
+   "Paramount+"
   ],
   "runtime": []
  },
