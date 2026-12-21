@@ -1,7 +1,7 @@
 {
   "name": "最新热播综艺",
   "cover": "https://image.tmdb.org/t/p/w780/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
-  "updated_at": "2026-12-20 22:41:29",
+  "updated_at": "2026-12-21 10:30:48",
   "videos": [
     {
       "tmdb_id": 154770,
@@ -118,10 +118,16 @@
       "sort": 19
     },
     {
+      "tmdb_id": 255818,
+      "tmdb_type": "tv",
+      "title": "此生要去的100个地方",
+      "sort": 20
+    },
+    {
       "tmdb_id": 301350,
       "tmdb_type": "tv",
       "title": "陈鲁豫·慢谈",
-      "sort": 20
+      "sort": 21
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "最新剧集",
   "cover": "https://image.tmdb.org/t/p/w780/A4Hc8XPc6c96OUzCpq5zCSauXTU.jpg",
-  "updated_at": "2026-12-20 22:41:29",
+  "updated_at": "2026-12-21 10:30:48",
   "videos": [
     {
       "tmdb_id": 337372,
@@ -184,27 +184,27 @@
       "sort": 30
     },
     {
-      "tmdb_id": 300451,
-      "tmdb_type": "tv",
-      "title": "疾风劲草",
-      "sort": 31
-    },
-    {
       "tmdb_id": 343253,
       "tmdb_type": "tv",
       "title": "TIMBERLAKE",
-      "sort": 32
+      "sort": 31
     },
     {
       "tmdb_id": 287296,
       "tmdb_type": "tv",
       "title": "秘蜜",
-      "sort": 33
+      "sort": 32
     },
     {
       "tmdb_id": 233732,
       "tmdb_type": "tv",
       "title": "相爱的重量",
+      "sort": 33
+    },
+    {
+      "tmdb_id": 300451,
+      "tmdb_type": "tv",
+      "title": "疾风劲草",
       "sort": 34
     },
     {
