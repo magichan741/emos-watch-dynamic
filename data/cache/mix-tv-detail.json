@@ -91,6 +91,16 @@
    "Peacock"
   ]
  },
+ "213703": {
+  "genres": [
+   18,
+   10759,
+   10765
+  ],
+  "networks": [
+   "Netflix"
+  ]
+ },
  "220102": {
   "genres": [
    18,
@@ -1280,6 +1290,14 @@
    "iQiyi"
   ]
  },
+ "282696": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "HBO Max"
+  ]
+ },
  "282810": {
   "genres": [
    80,
@@ -1993,6 +2011,17 @@
   ],
   "networks": [
    "BBC One"
+  ]
+ },
+ "292107": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Shortime",
+   "Vigloo",
+   "Lezhin Snack",
+   "SoonShot"
   ]
  },
  "292108": {
