@@ -1,7 +1,7 @@
 {
   "name": "最新热播综艺",
   "cover": "https://image.tmdb.org/t/p/w780/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
-  "updated_at": "2026-12-22 02:00:18",
+  "updated_at": "2026-12-22 12:04:52",
   "videos": [
     {
       "tmdb_id": 154770,
@@ -28,15 +28,15 @@
       "sort": 4
     },
     {
-      "tmdb_id": 89861,
-      "tmdb_type": "tv",
-      "title": "密室大逃脱",
-      "sort": 5
-    },
-    {
       "tmdb_id": 131040,
       "tmdb_type": "tv",
       "title": "披荆斩棘",
+      "sort": 5
+    },
+    {
+      "tmdb_id": 89861,
+      "tmdb_type": "tv",
+      "title": "密室大逃脱",
       "sort": 6
     },
     {
@@ -128,6 +128,12 @@
       "tmdb_type": "tv",
       "title": "陈鲁豫·慢谈",
       "sort": 21
+    },
+    {
+      "tmdb_id": 301355,
+      "tmdb_type": "tv",
+      "title": "偏爱之恋",
+      "sort": 22
     }
   ]
 }
