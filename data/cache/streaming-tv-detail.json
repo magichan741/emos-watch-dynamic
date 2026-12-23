@@ -594,6 +594,16 @@
   ],
   "runtime": []
  },
+ "259702": {
+  "episodes": 8,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Prime Video"
+  ],
+  "runtime": []
+ },
  "259731": {
   "episodes": 6,
   "genres": [
@@ -1878,6 +1888,17 @@
   ],
   "runtime": []
  },
+ "296140": {
+  "episodes": 12,
+  "genres": [
+   35,
+   18
+  ],
+  "networks": [
+   "tvN"
+  ],
+  "runtime": []
+ },
  "296206": {
   "episodes": 10,
   "genres": [
@@ -2446,6 +2467,18 @@
   ],
   "networks": [
    "Netflix"
+  ],
+  "runtime": []
+ },
+ "310800": {
+  "episodes": 12,
+  "genres": [
+   18,
+   80,
+   9648
+  ],
+  "networks": [
+   "tvN"
   ],
   "runtime": []
  },

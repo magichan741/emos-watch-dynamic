@@ -101,6 +101,15 @@
    "Netflix"
   ]
  },
+ "217838": {
+  "genres": [
+   18,
+   10765
+  ],
+  "networks": [
+   "Workpoint TV"
+  ]
+ },
  "220102": {
   "genres": [
    18,
@@ -2969,6 +2978,14 @@
    "Netflix"
   ]
  },
+ "312583": {
+  "genres": [
+   35
+  ],
+  "networks": [
+   "ONE 31"
+  ]
+ },
  "312693": {
   "genres": [
    35,
@@ -2986,6 +3003,14 @@
   ],
   "networks": [
    "Prime Video"
+  ]
+ },
+ "313101": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Netflix"
   ]
  },
  "313630": {
@@ -3369,6 +3394,16 @@
   ],
   "networks": [
    "Mega"
+  ]
+ },
+ "331480": {
+  "genres": [
+   80,
+   18
+  ],
+  "networks": [
+   "Paramount+",
+   "Paramount+"
   ]
  },
  "332261": {
