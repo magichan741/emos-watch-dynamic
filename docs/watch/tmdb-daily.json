@@ -1,7 +1,7 @@
 {
   "name": "TMDB 每日热门",
   "cover": "https://image.tmdb.org/t/p/w780/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
-  "updated_at": "2026-12-22 23:59:22",
+  "updated_at": "2026-12-23 11:32:41",
   "videos": [
     {
       "tmdb_id": 1003596,
@@ -16,21 +16,21 @@
       "sort": 2
     },
     {
-      "tmdb_id": 940009,
-      "tmdb_type": "movie",
-      "title": "雷·古恩：黑暗星城",
-      "sort": 3
-    },
-    {
       "tmdb_id": 337372,
       "tmdb_type": "tv",
       "title": "埃什夫·泰克",
+      "sort": 3
+    },
+    {
+      "tmdb_id": 940009,
+      "tmdb_type": "movie",
+      "title": "雷·古恩：黑暗星城",
       "sort": 4
     },
     {
-      "tmdb_id": 1117898,
+      "tmdb_id": 1585239,
       "tmdb_type": "movie",
-      "title": "戴帽子的猫",
+      "title": "夜店小子",
       "sort": 5
     },
     {
@@ -40,15 +40,15 @@
       "sort": 6
     },
     {
-      "tmdb_id": 1585239,
-      "tmdb_type": "movie",
-      "title": "夜店小子",
-      "sort": 7
-    },
-    {
       "tmdb_id": 1177369,
       "tmdb_type": "movie",
       "title": "塞尔达传说",
+      "sort": 7
+    },
+    {
+      "tmdb_id": 1117898,
+      "tmdb_type": "movie",
+      "title": "戴帽子的猫",
       "sort": 8
     },
     {
@@ -58,45 +58,45 @@
       "sort": 9
     },
     {
-      "tmdb_id": 224377,
-      "tmdb_type": "tv",
-      "title": "哈利·波特",
-      "sort": 10
-    },
-    {
-      "tmdb_id": 64840,
-      "tmdb_type": "tv",
-      "title": "信号",
-      "sort": 11
-    },
-    {
       "tmdb_id": 1260649,
       "tmdb_type": "movie",
       "title": "勇敢者游戏3：失控世界",
-      "sort": 12
+      "sort": 10
     },
     {
-      "tmdb_id": 1286656,
-      "tmdb_type": "movie",
-      "title": "我演洛奇",
-      "sort": 13
-    },
-    {
-      "tmdb_id": 1623160,
-      "tmdb_type": "movie",
-      "title": "以他之名",
-      "sort": 14
+      "tmdb_id": 224377,
+      "tmdb_type": "tv",
+      "title": "哈利·波特",
+      "sort": 11
     },
     {
       "tmdb_id": 1300926,
       "tmdb_type": "movie",
       "title": "愤怒的小鸟3",
+      "sort": 12
+    },
+    {
+      "tmdb_id": 791523,
+      "tmdb_type": "movie",
+      "title": "荒野丛林",
+      "sort": 13
+    },
+    {
+      "tmdb_id": 64840,
+      "tmdb_type": "tv",
+      "title": "信号",
+      "sort": 14
+    },
+    {
+      "tmdb_id": 1421903,
+      "tmdb_type": "movie",
+      "title": "狼人魔咒",
       "sort": 15
     },
     {
-      "tmdb_id": 1567605,
+      "tmdb_id": 1286656,
       "tmdb_type": "movie",
-      "title": "寒夜怪谈",
+      "title": "我演洛奇",
       "sort": 16
     },
     {
@@ -106,21 +106,21 @@
       "sort": 17
     },
     {
-      "tmdb_id": 791523,
+      "tmdb_id": 1339713,
       "tmdb_type": "movie",
-      "title": "荒野丛林",
+      "title": "痴迷",
       "sort": 18
     },
     {
-      "tmdb_id": 296244,
-      "tmdb_type": "tv",
-      "title": "弗里斯科之王",
+      "tmdb_id": 1567605,
+      "tmdb_type": "movie",
+      "title": "寒夜怪谈",
       "sort": 19
     },
     {
-      "tmdb_id": 153312,
-      "tmdb_type": "tv",
-      "title": "塔尔萨之王",
+      "tmdb_id": 1623160,
+      "tmdb_type": "movie",
+      "title": "以他人之名",
       "sort": 20
     }
   ]
