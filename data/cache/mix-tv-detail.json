@@ -569,6 +569,14 @@
    "AMC"
   ]
  },
+ "258063": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Netflix"
+  ]
+ },
  "258165": {
   "genres": [
    18
@@ -2524,6 +2532,16 @@
    "ENA"
   ]
  },
+ "301418": {
+  "genres": [
+   80,
+   35,
+   18
+  ],
+  "networks": [
+   "Coupang Play"
+  ]
+ },
  "301507": {
   "genres": [
    18
@@ -2779,6 +2797,15 @@
    "Las Estrellas"
   ]
  },
+ "307432": {
+  "genres": [
+   18,
+   35
+  ],
+  "networks": [
+   "GMMTV"
+  ]
+ },
  "307478": {
   "genres": [
    80,
@@ -2986,6 +3013,14 @@
    "Netflix"
   ]
  },
+ "312573": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "ONE 31"
+  ]
+ },
  "312583": {
   "genres": [
    35
@@ -3126,6 +3161,15 @@
    "Latina Televisión"
   ]
  },
+ "316540": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Viki",
+   "GagaOOLala"
+  ]
+ },
  "316702": {
   "genres": [
    18
@@ -3149,6 +3193,14 @@
   "networks": [
    "Prime Video",
    "Fandango"
+  ]
+ },
+ "317056": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "GagaOOLala"
   ]
  },
  "317326": {

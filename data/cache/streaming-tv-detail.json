@@ -1834,6 +1834,19 @@
   ],
   "runtime": []
  },
+ "294095": {
+  "episodes": 14,
+  "genres": [
+   18,
+   10759,
+   9648,
+   80
+  ],
+  "networks": [
+   "MBC"
+  ],
+  "runtime": []
+ },
  "294607": {
   "episodes": 7,
   "genres": [
@@ -1843,6 +1856,17 @@
   ],
   "networks": [
    "Netflix"
+  ],
+  "runtime": []
+ },
+ "294990": {
+  "episodes": 30,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "iQiyi",
+   "Youku"
   ],
   "runtime": []
  },
@@ -2755,6 +2779,16 @@
    35,
    80,
    10759
+  ],
+  "networks": [
+   "Netflix"
+  ],
+  "runtime": []
+ },
+ "320760": {
+  "episodes": 8,
+  "genres": [
+   18
   ],
   "networks": [
    "Netflix"
