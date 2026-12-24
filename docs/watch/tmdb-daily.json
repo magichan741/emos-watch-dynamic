@@ -1,7 +1,7 @@
 {
   "name": "TMDB 每日热门",
   "cover": "https://image.tmdb.org/t/p/w780/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
-  "updated_at": "2026-12-23 23:53:51",
+  "updated_at": "2026-12-24 11:37:43",
   "videos": [
     {
       "tmdb_id": 1003596,
@@ -12,7 +12,7 @@
     {
       "tmdb_id": 1457866,
       "tmdb_type": "movie",
-      "title": "后来，有个克里夫",
+      "title": "克里夫·布斯的惊险再冒险",
       "sort": 2
     },
     {
@@ -24,13 +24,13 @@
     {
       "tmdb_id": 1585239,
       "tmdb_type": "movie",
-      "title": "夜·小子",
+      "title": "夜店小子",
       "sort": 4
     },
     {
-      "tmdb_id": 337372,
-      "tmdb_type": "tv",
-      "title": "埃什夫·泰克",
+      "tmdb_id": 969681,
+      "tmdb_type": "movie",
+      "title": "蜘蛛侠：崭新之日",
       "sort": 5
     },
     {
@@ -40,21 +40,21 @@
       "sort": 6
     },
     {
-      "tmdb_id": 969681,
+      "tmdb_id": 1620334,
       "tmdb_type": "movie",
-      "title": "蜘蛛侠：崭新之日",
+      "title": "复仇大计",
       "sort": 7
-    },
-    {
-      "tmdb_id": 1177369,
-      "tmdb_type": "movie",
-      "title": "塞尔达传说",
-      "sort": 8
     },
     {
       "tmdb_id": 1368337,
       "tmdb_type": "movie",
       "title": "奥德赛",
+      "sort": 8
+    },
+    {
+      "tmdb_id": 337372,
+      "tmdb_type": "tv",
+      "title": "埃什夫·泰克",
       "sort": 9
     },
     {
@@ -64,15 +64,15 @@
       "sort": 10
     },
     {
-      "tmdb_id": 1620334,
-      "tmdb_type": "movie",
-      "title": "复仇大计",
-      "sort": 11
-    },
-    {
       "tmdb_id": 254630,
       "tmdb_type": "tv",
       "title": "12 12 12",
+      "sort": 11
+    },
+    {
+      "tmdb_id": 1177369,
+      "tmdb_type": "movie",
+      "title": "塞尔达传说",
       "sort": 12
     },
     {
@@ -82,15 +82,15 @@
       "sort": 13
     },
     {
-      "tmdb_id": 1260649,
-      "tmdb_type": "movie",
-      "title": "勇敢者游戏3：失控世界",
-      "sort": 14
-    },
-    {
       "tmdb_id": 1300926,
       "tmdb_type": "movie",
       "title": "愤怒的小鸟3",
+      "sort": 14
+    },
+    {
+      "tmdb_id": 292741,
+      "tmdb_type": "tv",
+      "title": "夜行杀机",
       "sort": 15
     },
     {
@@ -100,9 +100,9 @@
       "sort": 16
     },
     {
-      "tmdb_id": 1286656,
+      "tmdb_id": 1260649,
       "tmdb_type": "movie",
-      "title": "我演洛奇",
+      "title": "勇敢者游戏3：失控世界",
       "sort": 17
     },
     {
@@ -112,15 +112,15 @@
       "sort": 18
     },
     {
-      "tmdb_id": 292741,
+      "tmdb_id": 259909,
       "tmdb_type": "tv",
-      "title": "夜行杀机",
+      "title": "嗜血法医：杀魔复生",
       "sort": 19
     },
     {
-      "tmdb_id": 1540936,
-      "tmdb_type": "movie",
-      "title": "Anything but Ghosts",
+      "tmdb_id": 342075,
+      "tmdb_type": "tv",
+      "title": "扭曲仙境：荒原之爪篇",
       "sort": 20
     }
   ]
