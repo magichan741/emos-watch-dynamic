@@ -235,6 +235,17 @@
   ],
   "runtime": []
  },
+ "233833": {
+  "episodes": 12,
+  "genres": [
+   9648,
+   18
+  ],
+  "networks": [
+   "MBC"
+  ],
+  "runtime": []
+ },
  "235685": {
   "episodes": 7,
   "genres": [
@@ -417,6 +428,16 @@
   ],
   "runtime": []
  },
+ "251600": {
+  "episodes": 33,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Youku"
+  ],
+  "runtime": []
+ },
  "252107": {
   "episodes": 8,
   "genres": [
@@ -548,6 +569,16 @@
   ],
   "networks": [
    "BBC One"
+  ],
+  "runtime": []
+ },
+ "258063": {
+  "episodes": 8,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Netflix"
   ],
   "runtime": []
  },
@@ -765,6 +796,17 @@
   ],
   "runtime": []
  },
+ "271016": {
+  "episodes": 30,
+  "genres": [
+   18,
+   10759
+  ],
+  "networks": [
+   "Youku"
+  ],
+  "runtime": []
+ },
  "271338": {
   "episodes": 8,
   "genres": [
@@ -809,6 +851,18 @@
   "runtime": [
    45
   ]
+ },
+ "272715": {
+  "episodes": 40,
+  "genres": [
+   18,
+   10765
+  ],
+  "networks": [
+   "iQiyi",
+   "Tencent Video"
+  ],
+  "runtime": []
  },
  "273160": {
   "episodes": 11,
@@ -917,6 +971,16 @@
   "runtime": [
    70
   ]
+ },
+ "276472": {
+  "episodes": 10,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "JTBC"
+  ],
+  "runtime": []
  },
  "277439": {
   "episodes": 10,
@@ -1463,6 +1527,17 @@
   ],
   "runtime": []
  },
+ "287011": {
+  "episodes": 12,
+  "genres": [
+   35,
+   18
+  ],
+  "networks": [
+   "SBS"
+  ],
+  "runtime": []
+ },
  "287238": {
   "episodes": 8,
   "genres": [
@@ -1609,6 +1684,16 @@
   ],
   "runtime": []
  },
+ "289116": {
+  "episodes": 28,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "iQiyi"
+  ],
+  "runtime": []
+ },
  "289139": {
   "episodes": 33,
   "genres": [
@@ -1675,6 +1760,17 @@
   "runtime": [
    43
   ]
+ },
+ "289763": {
+  "episodes": 12,
+  "genres": [
+   35,
+   18
+  ],
+  "networks": [
+   "tvN"
+  ],
+  "runtime": []
  },
  "290826": {
   "episodes": 10,
@@ -1773,6 +1869,18 @@
   ],
   "networks": [
    "Netflix"
+  ],
+  "runtime": []
+ },
+ "292121": {
+  "episodes": 12,
+  "genres": [
+   80,
+   9648,
+   18
+  ],
+  "networks": [
+   "ENA"
   ],
   "runtime": []
  },
@@ -2149,6 +2257,18 @@
   ],
   "runtime": []
  },
+ "300529": {
+  "episodes": 9,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Netflix"
+  ],
+  "runtime": [
+   55
+  ]
+ },
  "300727": {
   "episodes": 12,
   "genres": [
@@ -2242,6 +2362,16 @@
   ],
   "runtime": []
  },
+ "302162": {
+  "episodes": 2,
+  "genres": [
+   10759
+  ],
+  "networks": [
+   "TBS"
+  ],
+  "runtime": []
+ },
  "303044": {
   "episodes": 6,
   "genres": [
@@ -2297,6 +2427,20 @@
    "tvN"
   ],
   "runtime": []
+ },
+ "304194": {
+  "episodes": 10,
+  "genres": [
+   9648,
+   80,
+   18
+  ],
+  "networks": [
+   "TBS"
+  ],
+  "runtime": [
+   54
+  ]
  },
  "304452": {
   "episodes": 40,

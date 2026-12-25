@@ -1,7 +1,7 @@
 {
   "name": "最新电影",
   "cover": "https://image.tmdb.org/t/p/w780/2rnCOUzwymilUMstsBOPsGCL1rR.jpg",
-  "updated_at": "2026-12-25 11:19:09",
+  "updated_at": "2026-12-25 23:51:50",
   "videos": [
     {
       "tmdb_id": 1421903,
@@ -444,7 +444,7 @@
     {
       "tmdb_id": 1179380,
       "tmdb_type": "movie",
-      "title": "കോസ്മിക് സാംസൺ",
+      "title": "宇宙参孙",
       "sort": 19
     },
     {
@@ -460,6 +460,12 @@
       "sort": 20
     },
     {
+      "tmdb_id": 1773322,
+      "tmdb_type": "movie",
+      "title": "Christmas Delivered",
+      "sort": 20
+    },
+    {
       "tmdb_id": 1767284,
       "tmdb_type": "movie",
       "title": "天蝎",
@@ -470,18 +476,6 @@
       "tmdb_type": "movie",
       "title": "安德鲁·劳埃德·韦伯「星光快车」舞台现场版",
       "sort": 20
-    },
-    {
-      "tmdb_id": 1726926,
-      "tmdb_type": "movie",
-      "title": "洛伦佐：乔万诺迪的非凡冒险",
-      "sort": 20
-    },
-    {
-      "tmdb_id": 1723884,
-      "tmdb_type": "movie",
-      "title": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
-      "sort": 21
     },
     {
       "tmdb_id": 1715686,
@@ -505,7 +499,7 @@
       "tmdb_id": 1329664,
       "tmdb_type": "movie",
       "title": "È andata così",
-      "sort": 22
+      "sort": 21
     },
     {
       "tmdb_id": 1786829,
@@ -529,7 +523,7 @@
       "tmdb_id": 1538497,
       "tmdb_type": "movie",
       "title": "魔法秘境",
-      "sort": 23
+      "sort": 22
     },
     {
       "tmdb_id": 1461490,
@@ -553,7 +547,7 @@
       "tmdb_id": 1306291,
       "tmdb_type": "movie",
       "title": "Demain, je tombe amoureux",
-      "sort": 24
+      "sort": 23
     },
     {
       "tmdb_id": 1876373,
@@ -577,7 +571,7 @@
       "tmdb_id": 1764131,
       "tmdb_type": "movie",
       "title": "The Buffalo Miracle",
-      "sort": 25
+      "sort": 24
     },
     {
       "tmdb_id": 1599329,
@@ -601,7 +595,7 @@
       "tmdb_id": 1829270,
       "tmdb_type": "movie",
       "title": "琪亚拉·法拉格尼：正面迎击",
-      "sort": 26
+      "sort": 25
     },
     {
       "tmdb_id": 1729904,
@@ -625,7 +619,7 @@
       "tmdb_id": 1084728,
       "tmdb_type": "movie",
       "title": "高卢英雄：努比亚王国",
-      "sort": 27
+      "sort": 26
     },
     {
       "tmdb_id": 1773330,
@@ -649,7 +643,7 @@
       "tmdb_id": 1680033,
       "tmdb_type": "movie",
       "title": "அப்பா குட்டி",
-      "sort": 28
+      "sort": 27
     },
     {
       "tmdb_id": 1599230,
@@ -673,7 +667,7 @@
       "tmdb_id": 1287520,
       "tmdb_type": "movie",
       "title": "1963年11月",
-      "sort": 29
+      "sort": 28
     },
     {
       "tmdb_id": 1632188,
@@ -697,7 +691,7 @@
       "tmdb_id": 1185542,
       "tmdb_type": "movie",
       "title": "心爱之人",
-      "sort": 30
+      "sort": 29
     },
     {
       "tmdb_id": 1613021,
@@ -721,7 +715,7 @@
       "tmdb_id": 1502759,
       "tmdb_type": "movie",
       "title": "核战阴云",
-      "sort": 31
+      "sort": 30
     },
     {
       "tmdb_id": 1458249,
@@ -745,7 +739,7 @@
       "tmdb_id": 1801870,
       "tmdb_type": "movie",
       "title": "Second Chance Holiday",
-      "sort": 32
+      "sort": 31
     },
     {
       "tmdb_id": 1791730,
@@ -769,7 +763,7 @@
       "tmdb_id": 1823907,
       "tmdb_type": "movie",
       "title": "拉塞尔·布兰德：公开的秘密",
-      "sort": 33
+      "sort": 32
     },
     {
       "tmdb_id": 1773350,
@@ -793,7 +787,7 @@
       "tmdb_id": 1506401,
       "tmdb_type": "movie",
       "title": "逝去的孩子",
-      "sort": 34
+      "sort": 33
     },
     {
       "tmdb_id": 1381273,
@@ -823,7 +817,7 @@
       "tmdb_id": 1757174,
       "tmdb_type": "movie",
       "title": "交换身份过圣诞",
-      "sort": 35
+      "sort": 34
     },
     {
       "tmdb_id": 1733518,
@@ -847,7 +841,7 @@
       "tmdb_id": 1544126,
       "tmdb_type": "movie",
       "title": "Il rumore delle cose nuove",
-      "sort": 36
+      "sort": 35
     },
     {
       "tmdb_id": 1518204,
@@ -871,7 +865,7 @@
       "tmdb_id": 1772726,
       "tmdb_type": "movie",
       "title": "忏悔",
-      "sort": 37
+      "sort": 36
     },
     {
       "tmdb_id": 1664682,
@@ -895,7 +889,7 @@
       "tmdb_id": 1611767,
       "tmdb_type": "movie",
       "title": "风雪同舟",
-      "sort": 38
+      "sort": 37
     },
     {
       "tmdb_id": 1567605,
@@ -919,7 +913,7 @@
       "tmdb_id": 1387504,
       "tmdb_type": "movie",
       "title": "Les Yeux Verts",
-      "sort": 39
+      "sort": 38
     },
     {
       "tmdb_id": 1379486,
@@ -943,7 +937,7 @@
       "tmdb_id": 1049439,
       "tmdb_type": "movie",
       "title": "浮金岁月",
-      "sort": 40
+      "sort": 39
     },
     {
       "tmdb_id": 1820172,
@@ -967,7 +961,7 @@
       "tmdb_id": 1814100,
       "tmdb_type": "movie",
       "title": "Craig Simons Is James Acaster",
-      "sort": 41
+      "sort": 40
     },
     {
       "tmdb_id": 1773353,
@@ -991,7 +985,7 @@
       "tmdb_id": 1794569,
       "tmdb_type": "movie",
       "title": "无人守护：枕边杀局",
-      "sort": 42
+      "sort": 41
     },
     {
       "tmdb_id": 1666787,
@@ -1015,7 +1009,7 @@
       "tmdb_id": 1286656,
       "tmdb_type": "movie",
       "title": "我演洛奇",
-      "sort": 43
+      "sort": 42
     },
     {
       "tmdb_id": 1241478,
@@ -1039,7 +1033,7 @@
       "tmdb_id": 1780060,
       "tmdb_type": "movie",
       "title": "唯有白雪懂你",
-      "sort": 44
+      "sort": 43
     },
     {
       "tmdb_id": 1697911,
@@ -1063,7 +1057,7 @@
       "tmdb_id": 1583853,
       "tmdb_type": "movie",
       "title": "Se domani non torno",
-      "sort": 45
+      "sort": 44
     },
     {
       "tmdb_id": 1570467,
@@ -1087,7 +1081,7 @@
       "tmdb_id": 1307474,
       "tmdb_type": "movie",
       "title": "以我儿之名",
-      "sort": 46
+      "sort": 45
     },
     {
       "tmdb_id": 656908,
@@ -1111,7 +1105,7 @@
       "tmdb_id": 1649403,
       "tmdb_type": "movie",
       "title": "乔治·迈克尔：信念巡回演唱会",
-      "sort": 47
+      "sort": 46
     },
     {
       "tmdb_id": 1642568,
@@ -1135,7 +1129,7 @@
       "tmdb_id": 1570488,
       "tmdb_type": "movie",
       "title": "狗狗的完美圣诞节",
-      "sort": 48
+      "sort": 47
     },
     {
       "tmdb_id": 1562642,
@@ -1159,7 +1153,7 @@
       "tmdb_id": 1804941,
       "tmdb_type": "movie",
       "title": "迈克·泰森：迈克归来",
-      "sort": 49
+      "sort": 48
     },
     {
       "tmdb_id": 1792170,
@@ -1183,7 +1177,7 @@
       "tmdb_id": 1796880,
       "tmdb_type": "movie",
       "title": "The Holiday Spark",
-      "sort": 50
+      "sort": 49
     },
     {
       "tmdb_id": 1807995,
@@ -1207,7 +1201,7 @@
       "tmdb_id": 1813355,
       "tmdb_type": "movie",
       "title": "小丑回魂：德里故事",
-      "sort": 51
+      "sort": 50
     },
     {
       "tmdb_id": 1773374,
@@ -1231,7 +1225,7 @@
       "tmdb_id": 1789549,
       "tmdb_type": "movie",
       "title": "生日礼物",
-      "sort": 52
+      "sort": 51
     },
     {
       "tmdb_id": 1773378,
@@ -1255,7 +1249,7 @@
       "tmdb_id": 1571955,
       "tmdb_type": "movie",
       "title": "失控撞劫",
-      "sort": 53
+      "sort": 52
     },
     {
       "tmdb_id": 1532997,
@@ -1279,7 +1273,7 @@
       "tmdb_id": 1796104,
       "tmdb_type": "movie",
       "title": "欧米伽：怪兽岛",
-      "sort": 54
+      "sort": 53
     },
     {
       "tmdb_id": 1704895,
@@ -1303,7 +1297,7 @@
       "tmdb_id": 1657630,
       "tmdb_type": "movie",
       "title": "邪灵苏醒",
-      "sort": 55
+      "sort": 54
     },
     {
       "tmdb_id": 1603262,
@@ -1327,7 +1321,7 @@
       "tmdb_id": 1458300,
       "tmdb_type": "movie",
       "title": "蚊子杯：最后一役",
-      "sort": 56
+      "sort": 55
     },
     {
       "tmdb_id": 1427540,
@@ -1351,7 +1345,7 @@
       "tmdb_id": 1758886,
       "tmdb_type": "movie",
       "title": "Papa où t'es ?",
-      "sort": 57
+      "sort": 56
     },
     {
       "tmdb_id": 1544163,
@@ -1375,7 +1369,7 @@
       "tmdb_id": 1437925,
       "tmdb_type": "movie",
       "title": "穆兰",
-      "sort": 58
+      "sort": 57
     },
     {
       "tmdb_id": 1430841,
@@ -1399,7 +1393,7 @@
       "tmdb_id": 1773382,
       "tmdb_type": "movie",
       "title": "Forgotten Holiday",
-      "sort": 59
+      "sort": 58
     },
     {
       "tmdb_id": 1780005,
@@ -1423,7 +1417,7 @@
       "tmdb_id": 1740967,
       "tmdb_type": "movie",
       "title": "ഒറിജിനൽ",
-      "sort": 60
+      "sort": 59
     },
     {
       "tmdb_id": 1689329,
@@ -1447,7 +1441,7 @@
       "tmdb_id": 1453407,
       "tmdb_type": "movie",
       "title": "失控长夜",
-      "sort": 61
+      "sort": 60
     },
     {
       "tmdb_id": 1393398,
@@ -1471,7 +1465,7 @@
       "tmdb_id": 1084409,
       "tmdb_type": "movie",
       "title": "天才谋杀法",
-      "sort": 62
+      "sort": 61
     },
     {
       "tmdb_id": 1777750,
@@ -1495,7 +1489,7 @@
       "tmdb_id": 1525072,
       "tmdb_type": "movie",
       "title": "完美假期",
-      "sort": 63
+      "sort": 62
     },
     {
       "tmdb_id": 1406492,
@@ -1519,7 +1513,7 @@
       "tmdb_id": 1584855,
       "tmdb_type": "movie",
       "title": "失乐园",
-      "sort": 64
+      "sort": 63
     },
     {
       "tmdb_id": 1505487,
@@ -1543,7 +1537,7 @@
       "tmdb_id": 1437981,
       "tmdb_type": "movie",
       "title": "懦夫",
-      "sort": 65
+      "sort": 64
     },
     {
       "tmdb_id": 1418998,
@@ -1567,7 +1561,7 @@
       "tmdb_id": 1154730,
       "tmdb_type": "movie",
       "title": "行走之人",
-      "sort": 66
+      "sort": 65
     },
     {
       "tmdb_id": 858035,
@@ -1591,7 +1585,7 @@
       "tmdb_id": 1629356,
       "tmdb_type": "movie",
       "title": "Capturing Bigfoot",
-      "sort": 67
+      "sort": 66
     },
     {
       "tmdb_id": 1400940,
@@ -1621,7 +1615,7 @@
       "tmdb_id": 1771323,
       "tmdb_type": "movie",
       "title": "狠狠骗我",
-      "sort": 68
+      "sort": 67
     },
     {
       "tmdb_id": 1729134,
@@ -1645,7 +1639,7 @@
       "tmdb_id": 1765072,
       "tmdb_type": "movie",
       "title": "一切如你所见",
-      "sort": 69
+      "sort": 68
     },
     {
       "tmdb_id": 1760638,
@@ -1668,8 +1662,8 @@
     {
       "tmdb_id": 1654581,
       "tmdb_type": "movie",
-      "title": "नय्यी नवेल्ली",
-      "sort": 70
+      "title": "家有妖妻",
+      "sort": 69
     },
     {
       "tmdb_id": 1620918,
@@ -1693,7 +1687,7 @@
       "tmdb_id": 1536343,
       "tmdb_type": "movie",
       "title": "Impossible",
-      "sort": 71
+      "sort": 70
     },
     {
       "tmdb_id": 1487852,
@@ -1717,7 +1711,7 @@
       "tmdb_id": 1249202,
       "tmdb_type": "movie",
       "title": "相信我，我是医生",
-      "sort": 72
+      "sort": 71
     },
     {
       "tmdb_id": 1125627,
@@ -1741,7 +1735,7 @@
       "tmdb_id": 1477572,
       "tmdb_type": "movie",
       "title": "客乡",
-      "sort": 73
+      "sort": 72
     },
     {
       "tmdb_id": 1438966,
@@ -1765,7 +1759,7 @@
       "tmdb_id": 1241803,
       "tmdb_type": "movie",
       "title": "悲惨世界",
-      "sort": 74
+      "sort": 73
     },
     {
       "tmdb_id": 1234139,
@@ -1789,7 +1783,7 @@
       "tmdb_id": 1783629,
       "tmdb_type": "movie",
       "title": "迈克尔·彻：爆笑明尼苏达",
-      "sort": 75
+      "sort": 74
     },
     {
       "tmdb_id": 1727317,
@@ -1813,7 +1807,7 @@
       "tmdb_id": 1153576,
       "tmdb_type": "movie",
       "title": "街头霸王",
-      "sort": 76
+      "sort": 75
     },
     {
       "tmdb_id": 1790935,
@@ -1837,7 +1831,7 @@
       "tmdb_id": 1798852,
       "tmdb_type": "movie",
       "title": "Angelo Pintus in Nabana",
-      "sort": 77
+      "sort": 76
     },
     {
       "tmdb_id": 1794652,
@@ -1861,7 +1855,7 @@
       "tmdb_id": 1545690,
       "tmdb_type": "movie",
       "title": "WWE Money in the Bank 2026",
-      "sort": 78
+      "sort": 77
     },
     {
       "tmdb_id": 1792591,
@@ -1885,7 +1879,7 @@
       "tmdb_id": 1596285,
       "tmdb_type": "movie",
       "title": "Cilvaringz：武当帮门徒",
-      "sort": 79
+      "sort": 78
     },
     {
       "tmdb_id": 1507696,
@@ -1909,7 +1903,7 @@
       "tmdb_id": 1389172,
       "tmdb_type": "movie",
       "title": "现场播暴",
-      "sort": 80
+      "sort": 79
     },
     {
       "tmdb_id": 1381221,
@@ -1933,7 +1927,7 @@
       "tmdb_id": 1236045,
       "tmdb_type": "movie",
       "title": "人性本兽",
-      "sort": 81
+      "sort": 80
     },
     {
       "tmdb_id": 1096228,
@@ -1957,6 +1951,12 @@
       "tmdb_id": 1764210,
       "tmdb_type": "movie",
       "title": "De Tatta's: Daan",
+      "sort": 81
+    },
+    {
+      "tmdb_id": 1748411,
+      "tmdb_type": "movie",
+      "title": "Wen er maar aan",
       "sort": 82
     },
     {

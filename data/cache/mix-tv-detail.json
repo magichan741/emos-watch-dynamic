@@ -54,6 +54,15 @@
    "iQiyi"
   ]
  },
+ "206494": {
+  "genres": [
+   9648,
+   80
+  ],
+  "networks": [
+   "Netflix"
+  ]
+ },
  "206828": {
   "genres": [
    18,
@@ -332,6 +341,15 @@
   ],
   "networks": [
    "Netflix"
+  ]
+ },
+ "244189": {
+  "genres": [
+   18,
+   10765
+  ],
+  "networks": [
+   "LINE TV"
   ]
  },
  "244244": {
@@ -710,6 +728,15 @@
    "Youku"
   ]
  },
+ "261675": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "CCTV-1",
+   "Tencent Video"
+  ]
+ },
  "261676": {
   "genres": [
    80,
@@ -1037,6 +1064,15 @@
  "278158": {
   "genres": [
    18
+  ],
+  "networks": [
+   "GMM 25"
+  ]
+ },
+ "278164": {
+  "genres": [
+   18,
+   35
   ],
   "networks": [
    "GMM 25"
@@ -1424,6 +1460,15 @@
    "Mango TV"
   ]
  },
+ "284000": {
+  "genres": [
+   9648,
+   18
+  ],
+  "networks": [
+   "wavve"
+  ]
+ },
  "284110": {
   "genres": [
    18
@@ -1719,6 +1764,16 @@
    "JTBC"
   ]
  },
+ "287346": {
+  "genres": [
+   9648,
+   80,
+   18
+  ],
+  "networks": [
+   "ENA"
+  ]
+ },
  "287450": {
   "genres": [
    18,
@@ -1909,6 +1964,16 @@
   ],
   "networks": [
    "CBS"
+  ]
+ },
+ "289690": {
+  "genres": [
+   35,
+   10765
+  ],
+  "networks": [
+   "Lifetime",
+   "U+ Mobile TV"
   ]
  },
  "289729": {
@@ -2568,6 +2633,19 @@
    "MGM+"
   ]
  },
+ "301885": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "TV Tokyo",
+   "TV Aichi",
+   "TVQ",
+   "TV Osaka",
+   "TVh",
+   "TSC"
+  ]
+ },
  "301886": {
   "genres": [
    10765,
@@ -2610,6 +2688,15 @@
   ],
   "networks": [
    "Prime Video"
+  ]
+ },
+ "303084": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Viki",
+   "GagaOOLala"
   ]
  },
  "303143": {
@@ -2833,6 +2920,24 @@
    "Netflix"
   ]
  },
+ "307624": {
+  "genres": [
+   18,
+   80,
+   10759
+  ],
+  "networks": [
+   "GagaOOLala"
+  ]
+ },
+ "307677": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Fuji TV"
+  ]
+ },
  "307853": {
   "genres": [
    18
@@ -2917,6 +3022,15 @@
    "Netflix"
   ]
  },
+ "310024": {
+  "genres": [
+   80,
+   18
+  ],
+  "networks": [
+   "Disney+"
+  ]
+ },
  "310070": {
   "genres": [
    18
@@ -2952,6 +3066,14 @@
    "tvN"
   ]
  },
+ "310818": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "iQiyi"
+  ]
+ },
  "310935": {
   "genres": [
    18,
@@ -2970,6 +3092,15 @@
    "RCN"
   ]
  },
+ "311025": {
+  "genres": [
+   10765,
+   18
+  ],
+  "networks": [
+   "Youku"
+  ]
+ },
  "311648": {
   "genres": [
    18,
@@ -2986,6 +3117,15 @@
   ],
   "networks": [
    "Sky Atlantic"
+  ]
+ },
+ "311871": {
+  "genres": [
+   9648,
+   80
+  ],
+  "networks": [
+   "TBS"
   ]
  },
  "312006": {
@@ -3092,12 +3232,28 @@
    "Crave"
   ]
  },
+ "314402": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Channel 3"
+  ]
+ },
  "314501": {
   "genres": [
    18
   ],
   "networks": [
    "Telemundo"
+  ]
+ },
+ "314644": {
+  "genres": [
+   9648
+  ],
+  "networks": [
+   "Nippon TV"
   ]
  },
  "314784": {
@@ -3141,6 +3297,14 @@
    10766
   ],
   "networks": []
+ },
+ "315494": {
+  "genres": [
+   9648
+  ],
+  "networks": [
+   "tv asahi"
+  ]
  },
  "316197": {
   "genres": [

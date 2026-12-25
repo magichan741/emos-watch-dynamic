@@ -1,12 +1,12 @@
 {
   "name": "最新日漫",
   "cover": "https://image.tmdb.org/t/p/w780/spCJeW1IVXWZZrTGi7k3a2Of1Jj.jpg",
-  "updated_at": "2026-12-25 11:19:09",
+  "updated_at": "2026-12-25 23:51:50",
   "videos": [
     {
       "tmdb_id": 346893,
       "tmdb_type": "tv",
-      "title": "GROTESQQQUE -グロテスク-",
+      "title": "怪诞空间",
       "sort": 1
     },
     {
@@ -54,7 +54,7 @@
     {
       "tmdb_id": 344876,
       "tmdb_type": "tv",
-      "title": "総集編 薬屋のひとりごと",
+      "title": "药屋少女的呢喃：总集编",
       "sort": 9
     },
     {

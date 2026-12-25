@@ -1405,6 +1405,19 @@
   ],
   "status": "Ended"
  },
+ "321231": {
+  "episodes": 12,
+  "genres": [
+   35,
+   18
+  ],
+  "networks": [
+   "GagaOOLala"
+  ],
+  "platform": "GagaOOLala",
+  "runtime": [],
+  "status": "Ended"
+ },
  "32231": {
   "episodes": 217,
   "genres": [
@@ -1688,6 +1701,19 @@
   "platform": "Viki",
   "runtime": [],
   "status": "Returning Series"
+ },
+ "342135": {
+  "episodes": 12,
+  "genres": [
+   18,
+   10765
+  ],
+  "networks": [
+   "GagaOOLala"
+  ],
+  "platform": "GagaOOLala",
+  "runtime": [],
+  "status": "Ended"
  },
  "37681": {
   "episodes": 81,
