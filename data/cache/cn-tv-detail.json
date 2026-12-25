@@ -311,6 +311,19 @@
   ],
   "status": "Ended"
  },
+ "233970": {
+  "episodes": 36,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "CCTV-8",
+   "iQiyi"
+  ],
+  "platform": "CCTV-8",
+  "runtime": [],
+  "status": "Returning Series"
+ },
  "235351": {
   "episodes": 60,
   "genres": [
