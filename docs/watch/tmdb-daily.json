@@ -1,7 +1,7 @@
 {
   "name": "TMDB 每日热门",
   "cover": "https://image.tmdb.org/t/p/w780/dqPKf8Ox9YGaeDIo7M9CKDbpQ1L.jpg",
-  "updated_at": "2026-12-26 11:16:37",
+  "updated_at": "2026-12-26 23:00:27",
   "videos": [
     {
       "tmdb_id": 224377,
@@ -22,9 +22,9 @@
       "sort": 3
     },
     {
-      "tmdb_id": 1457866,
+      "tmdb_id": 1562642,
       "tmdb_type": "movie",
-      "title": "克里夫·布斯的惊险再冒险",
+      "title": "鬼影战士",
       "sort": 4
     },
     {
@@ -34,21 +34,21 @@
       "sort": 5
     },
     {
-      "tmdb_id": 1145110,
+      "tmdb_id": 1457866,
       "tmdb_type": "movie",
-      "title": "国王",
+      "title": "克里夫·布斯的惊险再冒险",
       "sort": 6
-    },
-    {
-      "tmdb_id": 969681,
-      "tmdb_type": "movie",
-      "title": "蜘蛛侠：崭新之日",
-      "sort": 7
     },
     {
       "tmdb_id": 1368337,
       "tmdb_type": "movie",
       "title": "奥德赛",
+      "sort": 7
+    },
+    {
+      "tmdb_id": 1145110,
+      "tmdb_type": "movie",
+      "title": "国王",
       "sort": 8
     },
     {
@@ -58,69 +58,69 @@
       "sort": 9
     },
     {
-      "tmdb_id": 940009,
+      "tmdb_id": 969681,
       "tmdb_type": "movie",
-      "title": "雷·古恩：黑暗星城",
+      "title": "蜘蛛侠：崭新之日",
       "sort": 10
     },
     {
-      "tmdb_id": 1562642,
+      "tmdb_id": 940009,
       "tmdb_type": "movie",
-      "title": "鬼影战士",
+      "title": "雷·古恩：黑暗星城",
       "sort": 11
-    },
-    {
-      "tmdb_id": 1421903,
-      "tmdb_type": "movie",
-      "title": "狼人魔咒",
-      "sort": 12
-    },
-    {
-      "tmdb_id": 82596,
-      "tmdb_type": "tv",
-      "title": "艾米丽在巴黎",
-      "sort": 13
-    },
-    {
-      "tmdb_id": 1313587,
-      "tmdb_type": "movie",
-      "title": "GROTESQQQUE -怪异-",
-      "sort": 14
     },
     {
       "tmdb_id": 302986,
       "tmdb_type": "tv",
       "title": "重返你的球场",
-      "sort": 15
-    },
-    {
-      "tmdb_id": 1585239,
-      "tmdb_type": "movie",
-      "title": "夜店小子",
-      "sort": 16
-    },
-    {
-      "tmdb_id": 1260649,
-      "tmdb_type": "movie",
-      "title": "勇敢者游戏3：失控世界",
-      "sort": 17
+      "sort": 12
     },
     {
       "tmdb_id": 256726,
       "tmdb_type": "tv",
       "title": "梦响年代",
-      "sort": 18
+      "sort": 13
     },
     {
-      "tmdb_id": 791523,
+      "tmdb_id": 1260649,
       "tmdb_type": "movie",
-      "title": "荒野丛林",
-      "sort": 19
+      "title": "勇敢者游戏3：失控世界",
+      "sort": 14
+    },
+    {
+      "tmdb_id": 1421903,
+      "tmdb_type": "movie",
+      "title": "狼人魔咒",
+      "sort": 15
     },
     {
       "tmdb_id": 296244,
       "tmdb_type": "tv",
       "title": "弗里斯科之王",
+      "sort": 16
+    },
+    {
+      "tmdb_id": 82596,
+      "tmdb_type": "tv",
+      "title": "艾米丽在巴黎",
+      "sort": 17
+    },
+    {
+      "tmdb_id": 1313587,
+      "tmdb_type": "movie",
+      "title": "GROTESQQQUE -怪异-",
+      "sort": 18
+    },
+    {
+      "tmdb_id": 1585239,
+      "tmdb_type": "movie",
+      "title": "夜店小子",
+      "sort": 19
+    },
+    {
+      "tmdb_id": 1322273,
+      "tmdb_type": "movie",
+      "title": "苍穹之星",
       "sort": 20
     }
   ]
