@@ -1,7 +1,7 @@
 {
   "name": "最新剧集",
   "cover": "https://image.tmdb.org/t/p/w780/A4Hc8XPc6c96OUzCpq5zCSauXTU.jpg",
-  "updated_at": "2026-12-25 23:51:50",
+  "updated_at": "2026-12-26 11:16:37",
   "videos": [
     {
       "tmdb_id": 337372,
@@ -10,27 +10,27 @@
       "sort": 1
     },
     {
+      "tmdb_id": 224377,
+      "tmdb_type": "tv",
+      "title": "哈利·波特",
+      "sort": 2
+    },
+    {
       "tmdb_id": 310818,
       "tmdb_type": "tv",
       "title": "云初令",
-      "sort": 2
+      "sort": 3
     },
     {
       "tmdb_id": 296244,
       "tmdb_type": "tv",
       "title": "弗里斯科之王",
-      "sort": 3
+      "sort": 4
     },
     {
       "tmdb_id": 256726,
       "tmdb_type": "tv",
       "title": "梦响年代",
-      "sort": 4
-    },
-    {
-      "tmdb_id": 224377,
-      "tmdb_type": "tv",
-      "title": "哈利·波特",
       "sort": 5
     },
     {
@@ -46,21 +46,21 @@
       "sort": 7
     },
     {
+      "tmdb_id": 284200,
+      "tmdb_type": "tv",
+      "title": "新聊斋",
+      "sort": 8
+    },
+    {
       "tmdb_id": 336108,
       "tmdb_type": "tv",
       "title": "骗世同盟",
-      "sort": 8
+      "sort": 9
     },
     {
       "tmdb_id": 258862,
       "tmdb_type": "tv",
       "title": "神之珠",
-      "sort": 9
-    },
-    {
-      "tmdb_id": 284200,
-      "tmdb_type": "tv",
-      "title": "新聊斋",
       "sort": 10
     },
     {
