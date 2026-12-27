@@ -1,7 +1,7 @@
 {
   "name": "最新热播综艺",
   "cover": "https://image.tmdb.org/t/p/w780/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
-  "updated_at": "2026-12-26 11:16:37",
+  "updated_at": "2026-12-27 10:45:05",
   "videos": [
     {
       "tmdb_id": 154770,
@@ -10,45 +10,45 @@
       "sort": 1
     },
     {
-      "tmdb_id": 201900,
-      "tmdb_type": "tv",
-      "title": "小姐不熙娣",
-      "sort": 2
-    },
-    {
       "tmdb_id": 231620,
       "tmdb_type": "tv",
       "title": "现在就出发",
-      "sort": 3
+      "sort": 2
     },
     {
-      "tmdb_id": 137726,
+      "tmdb_id": 201900,
       "tmdb_type": "tv",
-      "title": "毛雪汪",
-      "sort": 4
+      "title": "小姐不熙娣",
+      "sort": 3
     },
     {
       "tmdb_id": 89861,
       "tmdb_type": "tv",
       "title": "密室大逃脱",
-      "sort": 5
+      "sort": 4
     },
     {
-      "tmdb_id": 131040,
+      "tmdb_id": 137726,
       "tmdb_type": "tv",
-      "title": "披荆斩棘",
-      "sort": 6
+      "title": "毛雪汪",
+      "sort": 5
     },
     {
       "tmdb_id": 338938,
       "tmdb_type": "tv",
       "title": "后会友期",
-      "sort": 7
+      "sort": 6
     },
     {
       "tmdb_id": 103147,
       "tmdb_type": "tv",
       "title": "心动的信号",
+      "sort": 7
+    },
+    {
+      "tmdb_id": 131040,
+      "tmdb_type": "tv",
+      "title": "披荆斩棘",
       "sort": 8
     },
     {
@@ -100,22 +100,28 @@
       "sort": 16
     },
     {
-      "tmdb_id": 331649,
-      "tmdb_type": "tv",
-      "title": "大哥小助理",
-      "sort": 17
-    },
-    {
       "tmdb_id": 301350,
       "tmdb_type": "tv",
       "title": "陈鲁豫·慢谈",
-      "sort": 18
+      "sort": 17
     },
     {
       "tmdb_id": 94773,
       "tmdb_type": "tv",
       "title": "舞蹈新风暴",
+      "sort": 18
+    },
+    {
+      "tmdb_id": 331649,
+      "tmdb_type": "tv",
+      "title": "大哥小助理",
       "sort": 19
+    },
+    {
+      "tmdb_id": 206367,
+      "tmdb_type": "tv",
+      "title": "这就是中国",
+      "sort": 20
     }
   ]
 }

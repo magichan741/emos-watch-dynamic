@@ -99,6 +99,20 @@
   ],
   "runtime": []
  },
+ "213703": {
+  "episodes": 8,
+  "genres": [
+   18,
+   10759,
+   10765
+  ],
+  "networks": [
+   "Netflix"
+  ],
+  "runtime": [
+   45
+  ]
+ },
  "220102": {
   "episodes": 8,
   "genres": [
@@ -312,6 +326,17 @@
   ],
   "networks": [
    "Prime Video"
+  ],
+  "runtime": []
+ },
+ "241860": {
+  "episodes": 10,
+  "genres": [
+   9648,
+   18
+  ],
+  "networks": [
+   "ENA"
   ],
   "runtime": []
  },
@@ -993,6 +1018,20 @@
   ],
   "runtime": []
  },
+ "278113": {
+  "episodes": 10,
+  "genres": [
+   18,
+   80,
+   9648
+  ],
+  "networks": [
+   "Disney+"
+  ],
+  "runtime": [
+   63
+  ]
+ },
  "278127": {
   "episodes": 34,
   "genres": [
@@ -1506,6 +1545,19 @@
   ],
   "runtime": []
  },
+ "286360": {
+  "episodes": 6,
+  "genres": [
+   9648,
+   18
+  ],
+  "networks": [
+   "Netflix"
+  ],
+  "runtime": [
+   63
+  ]
+ },
  "286506": {
   "episodes": 36,
   "genres": [
@@ -1769,6 +1821,18 @@
   ],
   "networks": [
    "tvN"
+  ],
+  "runtime": []
+ },
+ "290193": {
+  "episodes": 10,
+  "genres": [
+   80,
+   18,
+   9648
+  ],
+  "networks": [
+   "Netflix"
   ],
   "runtime": []
  },
@@ -2406,6 +2470,19 @@
   ],
   "runtime": []
  },
+ "303405": {
+  "episodes": 10,
+  "genres": [
+   80,
+   18
+  ],
+  "networks": [
+   "Netflix"
+  ],
+  "runtime": [
+   40
+  ]
+ },
  "303630": {
   "episodes": 11,
   "genres": [
@@ -2983,6 +3060,20 @@
    "NBC"
   ],
   "runtime": []
+ },
+ "322055": {
+  "episodes": 10,
+  "genres": [
+   9648,
+   80,
+   18
+  ],
+  "networks": [
+   "wavve"
+  ],
+  "runtime": [
+   30
+  ]
  },
  "322430": {
   "episodes": 22,
