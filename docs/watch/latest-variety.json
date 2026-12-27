@@ -1,7 +1,7 @@
 {
   "name": "最新热播综艺",
   "cover": "https://image.tmdb.org/t/p/w780/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
-  "updated_at": "2026-12-27 10:45:05",
+  "updated_at": "2026-12-27 23:29:12",
   "videos": [
     {
       "tmdb_id": 154770,
@@ -16,27 +16,27 @@
       "sort": 2
     },
     {
-      "tmdb_id": 201900,
-      "tmdb_type": "tv",
-      "title": "小姐不熙娣",
-      "sort": 3
-    },
-    {
       "tmdb_id": 89861,
       "tmdb_type": "tv",
       "title": "密室大逃脱",
-      "sort": 4
+      "sort": 3
     },
     {
-      "tmdb_id": 137726,
+      "tmdb_id": 201900,
       "tmdb_type": "tv",
-      "title": "毛雪汪",
-      "sort": 5
+      "title": "小姐不熙娣",
+      "sort": 4
     },
     {
       "tmdb_id": 338938,
       "tmdb_type": "tv",
       "title": "后会友期",
+      "sort": 5
+    },
+    {
+      "tmdb_id": 137726,
+      "tmdb_type": "tv",
+      "title": "毛雪汪",
       "sort": 6
     },
     {
@@ -46,15 +46,15 @@
       "sort": 7
     },
     {
-      "tmdb_id": 131040,
-      "tmdb_type": "tv",
-      "title": "披荆斩棘",
-      "sort": 8
-    },
-    {
       "tmdb_id": 121876,
       "tmdb_type": "tv",
       "title": "花儿与少年",
+      "sort": 8
+    },
+    {
+      "tmdb_id": 131040,
+      "tmdb_type": "tv",
+      "title": "披荆斩棘",
       "sort": 9
     },
     {
@@ -100,9 +100,9 @@
       "sort": 16
     },
     {
-      "tmdb_id": 301350,
+      "tmdb_id": 206367,
       "tmdb_type": "tv",
-      "title": "陈鲁豫·慢谈",
+      "title": "这就是中国",
       "sort": 17
     },
     {
@@ -112,16 +112,22 @@
       "sort": 18
     },
     {
-      "tmdb_id": 331649,
+      "tmdb_id": 301350,
       "tmdb_type": "tv",
-      "title": "大哥小助理",
+      "title": "陈鲁豫·慢谈",
       "sort": 19
     },
     {
-      "tmdb_id": 206367,
+      "tmdb_id": 331649,
       "tmdb_type": "tv",
-      "title": "这就是中国",
+      "title": "大哥小助理",
       "sort": 20
+    },
+    {
+      "tmdb_id": 248930,
+      "tmdb_type": "tv",
+      "title": "文明之旅",
+      "sort": 21
     }
   ]
 }

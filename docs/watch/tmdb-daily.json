@@ -1,7 +1,7 @@
 {
   "name": "TMDB 每日热门",
-  "cover": "https://image.tmdb.org/t/p/w780/dqPKf8Ox9YGaeDIo7M9CKDbpQ1L.jpg",
-  "updated_at": "2026-12-27 10:45:05",
+  "cover": "https://image.tmdb.org/t/p/w780/6TQxezv7QO20SAjIam9eqFRs6Fs.jpg",
+  "updated_at": "2026-12-27 23:29:12",
   "videos": [
     {
       "tmdb_id": 224377,
@@ -34,33 +34,33 @@
       "sort": 5
     },
     {
-      "tmdb_id": 1579433,
-      "tmdb_type": "movie",
-      "title": "跨界任务2",
-      "sort": 6
-    },
-    {
       "tmdb_id": 969681,
       "tmdb_type": "movie",
       "title": "蜘蛛侠：崭新之日",
-      "sort": 7
+      "sort": 6
     },
     {
       "tmdb_id": 1368337,
       "tmdb_type": "movie",
       "title": "奥德赛",
-      "sort": 8
+      "sort": 7
     },
     {
-      "tmdb_id": 259909,
-      "tmdb_type": "tv",
-      "title": "嗜血法医：杀魔复生",
-      "sort": 9
+      "tmdb_id": 1579433,
+      "tmdb_type": "movie",
+      "title": "跨界任务2",
+      "sort": 8
     },
     {
       "tmdb_id": 1145110,
       "tmdb_type": "movie",
       "title": "国王",
+      "sort": 9
+    },
+    {
+      "tmdb_id": 1567605,
+      "tmdb_type": "movie",
+      "title": "寒夜怪谈",
       "sort": 10
     },
     {
@@ -70,15 +70,15 @@
       "sort": 11
     },
     {
-      "tmdb_id": 1421903,
-      "tmdb_type": "movie",
-      "title": "狼人魔咒",
+      "tmdb_id": 224021,
+      "tmdb_type": "tv",
+      "title": "奥勒谋杀案",
       "sort": 12
     },
     {
-      "tmdb_id": 1260649,
-      "tmdb_type": "movie",
-      "title": "勇敢者游戏3：失控世界",
+      "tmdb_id": 259909,
+      "tmdb_type": "tv",
+      "title": "嗜血法医：杀魔复生",
       "sort": 13
     },
     {
@@ -88,39 +88,39 @@
       "sort": 14
     },
     {
-      "tmdb_id": 791523,
-      "tmdb_type": "movie",
-      "title": "荒野丛林",
-      "sort": 15
-    },
-    {
-      "tmdb_id": 302986,
-      "tmdb_type": "tv",
-      "title": "重返你的球场",
-      "sort": 16
-    },
-    {
       "tmdb_id": 1585239,
       "tmdb_type": "movie",
       "title": "夜店小子",
+      "sort": 15
+    },
+    {
+      "tmdb_id": 1260649,
+      "tmdb_type": "movie",
+      "title": "勇敢者游戏3：失控世界",
+      "sort": 16
+    },
+    {
+      "tmdb_id": 1421903,
+      "tmdb_type": "movie",
+      "title": "狼人魔咒",
       "sort": 17
+    },
+    {
+      "tmdb_id": 1322273,
+      "tmdb_type": "movie",
+      "title": "苍穹之星",
+      "sort": 18
     },
     {
       "tmdb_id": 73223,
       "tmdb_type": "tv",
       "title": "黑色五叶草",
-      "sort": 18
-    },
-    {
-      "tmdb_id": 1339713,
-      "tmdb_type": "movie",
-      "title": "痴迷",
       "sort": 19
     },
     {
-      "tmdb_id": 296244,
-      "tmdb_type": "tv",
-      "title": "弗里斯科之王",
+      "tmdb_id": 1437696,
+      "tmdb_type": "movie",
+      "title": "故土",
       "sort": 20
     }
   ]
