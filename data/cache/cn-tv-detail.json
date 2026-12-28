@@ -1402,6 +1402,18 @@
   "runtime": [],
   "status": "Returning Series"
  },
+ "319022": {
+  "episodes": 8,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "GagaOOLala"
+  ],
+  "platform": "GagaOOLala",
+  "runtime": [],
+  "status": "Returning Series"
+ },
  "319659": {
   "episodes": 26,
   "genres": [
@@ -1596,6 +1608,19 @@
   "platform": "Viki",
   "runtime": [],
   "status": "Ended"
+ },
+ "332512": {
+  "episodes": 12,
+  "genres": [
+   18,
+   35
+  ],
+  "networks": [
+   "GagaOOLala"
+  ],
+  "platform": "GagaOOLala",
+  "runtime": [],
+  "status": "Returning Series"
  },
  "332800": {
   "episodes": 24,
