@@ -1,7 +1,7 @@
 {
   "name": "最新流媒体剧集",
   "cover": "https://image.tmdb.org/t/p/w780/A4Hc8XPc6c96OUzCpq5zCSauXTU.jpg",
-  "updated_at": "2026-12-27 23:29:12",
+  "updated_at": "2026-12-28 11:09:01",
   "videos": [
     {
       "tmdb_id": 337372,
@@ -42,7 +42,7 @@
     {
       "tmdb_id": 254630,
       "tmdb_type": "tv",
-      "title": "12 12 12",
+      "title": "生死追逐",
       "sort": 7
     },
     {
