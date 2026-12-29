@@ -1,7 +1,7 @@
 {
   "name": "最新日韩电视剧",
   "cover": "https://magichan741.github.io/emos-watch-dynamic/assets/cover-default.svg",
-  "updated_at": "2026-12-29 12:49:40",
+  "updated_at": "2026-12-30 00:39:31",
   "videos": [
     {
       "tmdb_id": 346698,
@@ -24,7 +24,7 @@
     {
       "tmdb_id": 344317,
       "tmdb_type": "tv",
-      "title": "High Korea: 약한 사람들",
+      "title": "瘾领韩流：韩国毒祸大解析",
       "sort": 4
     },
     {

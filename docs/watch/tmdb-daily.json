@@ -1,7 +1,7 @@
 {
   "name": "TMDB 每日热门",
   "cover": "https://image.tmdb.org/t/p/w780/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
-  "updated_at": "2026-12-29 12:49:40",
+  "updated_at": "2026-12-30 00:39:31",
   "videos": [
     {
       "tmdb_id": 1300968,
@@ -10,9 +10,9 @@
       "sort": 1
     },
     {
-      "tmdb_id": 224377,
-      "tmdb_type": "tv",
-      "title": "Harry Potter",
+      "tmdb_id": 1248832,
+      "tmdb_type": "movie",
+      "title": "挖掘者",
       "sort": 2
     },
     {
@@ -22,51 +22,51 @@
       "sort": 3
     },
     {
-      "tmdb_id": 1248832,
-      "tmdb_type": "movie",
-      "title": "挖掘者",
+      "tmdb_id": 224377,
+      "tmdb_type": "tv",
+      "title": "Harry Potter",
       "sort": 4
-    },
-    {
-      "tmdb_id": 1567605,
-      "tmdb_type": "movie",
-      "title": "寒夜怪谈",
-      "sort": 5
     },
     {
       "tmdb_id": 1170608,
       "tmdb_type": "movie",
       "title": "沙丘3",
+      "sort": 5
+    },
+    {
+      "tmdb_id": 1567605,
+      "tmdb_type": "movie",
+      "title": "寒夜怪谈",
       "sort": 6
-    },
-    {
-      "tmdb_id": 1562642,
-      "tmdb_type": "movie",
-      "title": "鬼影战士",
-      "sort": 7
-    },
-    {
-      "tmdb_id": 1421903,
-      "tmdb_type": "movie",
-      "title": "狼人魔咒",
-      "sort": 8
     },
     {
       "tmdb_id": 969681,
       "tmdb_type": "movie",
       "title": "蜘蛛侠：崭新之日",
-      "sort": 9
+      "sort": 7
+    },
+    {
+      "tmdb_id": 1562642,
+      "tmdb_type": "movie",
+      "title": "鬼影战士",
+      "sort": 8
     },
     {
       "tmdb_id": 1368337,
       "tmdb_type": "movie",
       "title": "奥德赛",
+      "sort": 9
+    },
+    {
+      "tmdb_id": 1400336,
+      "tmdb_type": "movie",
+      "title": "拜见岳父大人4",
       "sort": 10
     },
     {
-      "tmdb_id": 940009,
+      "tmdb_id": 1421903,
       "tmdb_type": "movie",
-      "title": "雷·古恩：黑暗星城",
+      "title": "狼人魔咒",
       "sort": 11
     },
     {
@@ -76,21 +76,21 @@
       "sort": 12
     },
     {
-      "tmdb_id": 1260649,
-      "tmdb_type": "movie",
-      "title": "勇敢者游戏3：失控世界",
+      "tmdb_id": 337372,
+      "tmdb_type": "tv",
+      "title": "埃什夫·泰克",
       "sort": 13
     },
     {
-      "tmdb_id": 791523,
+      "tmdb_id": 1260649,
       "tmdb_type": "movie",
-      "title": "荒野丛林",
+      "title": "勇敢者游戏3：失控世界",
       "sort": 14
     },
     {
-      "tmdb_id": 64840,
-      "tmdb_type": "tv",
-      "title": "信号",
+      "tmdb_id": 1375441,
+      "tmdb_type": "movie",
+      "title": "黄金时段",
       "sort": 15
     },
     {
@@ -100,27 +100,27 @@
       "sort": 16
     },
     {
-      "tmdb_id": 1585239,
+      "tmdb_id": 940009,
       "tmdb_type": "movie",
-      "title": "夜店小子",
+      "title": "雷·古恩：黑暗星城",
       "sort": 17
-    },
-    {
-      "tmdb_id": 1375441,
-      "tmdb_type": "movie",
-      "title": "黄金时段",
-      "sort": 18
     },
     {
       "tmdb_id": 1423191,
       "tmdb_type": "movie",
       "title": "生化危机：爆发夜",
+      "sort": 18
+    },
+    {
+      "tmdb_id": 1322273,
+      "tmdb_type": "movie",
+      "title": "逐星征途",
       "sort": 19
     },
     {
-      "tmdb_id": 1579433,
+      "tmdb_id": 791523,
       "tmdb_type": "movie",
-      "title": "跨界任务2",
+      "title": "荒野丛林",
       "sort": 20
     }
   ]
