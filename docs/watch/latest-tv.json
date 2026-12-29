@@ -1,7 +1,7 @@
 {
   "name": "最新剧集",
   "cover": "https://image.tmdb.org/t/p/w780/A4Hc8XPc6c96OUzCpq5zCSauXTU.jpg",
-  "updated_at": "2026-12-29 03:16:41",
+  "updated_at": "2026-12-29 12:49:40",
   "videos": [
     {
       "tmdb_id": 337372,
@@ -34,15 +34,15 @@
       "sort": 5
     },
     {
-      "tmdb_id": 302987,
+      "tmdb_id": 294484,
       "tmdb_type": "tv",
-      "title": "天赋",
+      "title": "明日乐园",
       "sort": 6
     },
     {
-      "tmdb_id": 258862,
+      "tmdb_id": 302987,
       "tmdb_type": "tv",
-      "title": "神之珠",
+      "title": "天赋",
       "sort": 7
     },
     {
@@ -52,9 +52,9 @@
       "sort": 8
     },
     {
-      "tmdb_id": 294484,
+      "tmdb_id": 258862,
       "tmdb_type": "tv",
-      "title": "明日乐园",
+      "title": "神之珠",
       "sort": 9
     },
     {
@@ -70,21 +70,21 @@
       "sort": 11
     },
     {
+      "tmdb_id": 297430,
+      "tmdb_type": "tv",
+      "title": "紫色大丽花",
+      "sort": 12
+    },
+    {
       "tmdb_id": 301354,
       "tmdb_type": "tv",
       "title": "文武",
-      "sort": 12
+      "sort": 13
     },
     {
       "tmdb_id": 294607,
       "tmdb_type": "tv",
       "title": "核潜密令",
-      "sort": 13
-    },
-    {
-      "tmdb_id": 297430,
-      "tmdb_type": "tv",
-      "title": "紫色大丽花",
       "sort": 14
     },
     {
@@ -190,57 +190,57 @@
       "sort": 31
     },
     {
-      "tmdb_id": 305245,
-      "tmdb_type": "tv",
-      "title": "染血平安夜",
-      "sort": 32
-    },
-    {
       "tmdb_id": 233970,
       "tmdb_type": "tv",
       "title": "广州风云",
-      "sort": 33
+      "sort": 32
     },
     {
       "tmdb_id": 346219,
       "tmdb_type": "tv",
       "title": "Beklenen Mehdi",
-      "sort": 34
+      "sort": 33
     },
     {
       "tmdb_id": 254364,
       "tmdb_type": "tv",
       "title": "隐瞒之事",
-      "sort": 35
+      "sort": 34
     },
     {
       "tmdb_id": 304083,
       "tmdb_type": "tv",
       "title": "此刻的生活",
-      "sort": 36
+      "sort": 35
     },
     {
       "tmdb_id": 315165,
       "tmdb_type": "tv",
       "title": "ฮักนะ..MyBoss",
-      "sort": 37
+      "sort": 36
     },
     {
       "tmdb_id": 319022,
       "tmdb_type": "tv",
       "title": "刺灯",
-      "sort": 38
+      "sort": 37
     },
     {
       "tmdb_id": 303552,
       "tmdb_type": "tv",
       "title": "代考风暴",
-      "sort": 39
+      "sort": 38
     },
     {
       "tmdb_id": 261315,
       "tmdb_type": "tv",
       "title": "十万狂花入梦来",
+      "sort": 39
+    },
+    {
+      "tmdb_id": 331962,
+      "tmdb_type": "tv",
+      "title": "Skimmer",
       "sort": 40
     }
   ]

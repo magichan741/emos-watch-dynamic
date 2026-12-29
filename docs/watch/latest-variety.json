@@ -1,7 +1,7 @@
 {
   "name": "最新热播综艺",
   "cover": "https://image.tmdb.org/t/p/w780/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
-  "updated_at": "2026-12-29 03:16:41",
+  "updated_at": "2026-12-29 12:49:40",
   "videos": [
     {
       "tmdb_id": 154770,
@@ -10,39 +10,39 @@
       "sort": 1
     },
     {
+      "tmdb_id": 137726,
+      "tmdb_type": "tv",
+      "title": "毛雪汪",
+      "sort": 2
+    },
+    {
       "tmdb_id": 89861,
       "tmdb_type": "tv",
       "title": "密室大逃脱",
-      "sort": 2
+      "sort": 3
     },
     {
       "tmdb_id": 231620,
       "tmdb_type": "tv",
       "title": "现在就出发",
-      "sort": 3
+      "sort": 4
     },
     {
       "tmdb_id": 103147,
       "tmdb_type": "tv",
       "title": "心动的信号",
-      "sort": 4
-    },
-    {
-      "tmdb_id": 137726,
-      "tmdb_type": "tv",
-      "title": "毛雪汪",
       "sort": 5
-    },
-    {
-      "tmdb_id": 121876,
-      "tmdb_type": "tv",
-      "title": "花儿与少年",
-      "sort": 6
     },
     {
       "tmdb_id": 338938,
       "tmdb_type": "tv",
       "title": "后会友期",
+      "sort": 6
+    },
+    {
+      "tmdb_id": 121876,
+      "tmdb_type": "tv",
+      "title": "花儿与少年",
       "sort": 7
     },
     {

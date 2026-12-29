@@ -1,7 +1,7 @@
 {
   "name": "最新电影",
   "cover": "https://image.tmdb.org/t/p/w780/8pyA3EYw0peYDI64l53SvRkUb4G.jpg",
-  "updated_at": "2026-12-29 03:16:41",
+  "updated_at": "2026-12-29 12:49:40",
   "videos": [
     {
       "tmdb_id": 1698043,
@@ -1308,7 +1308,7 @@
     {
       "tmdb_id": 1770388,
       "tmdb_type": "movie",
-      "title": "Love on the Christmas List",
+      "title": "圣诞清单之爱",
       "sort": 55
     },
     {
