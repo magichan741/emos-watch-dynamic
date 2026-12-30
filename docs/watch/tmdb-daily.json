@@ -1,18 +1,18 @@
 {
   "name": "TMDB 每日热门",
-  "cover": "https://image.tmdb.org/t/p/w780/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
-  "updated_at": "2026-12-30 11:40:27",
+  "cover": "https://image.tmdb.org/t/p/w780/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
+  "updated_at": "2026-12-31 00:19:43",
   "videos": [
-    {
-      "tmdb_id": 1300968,
-      "tmdb_type": "movie",
-      "title": "饥饿游戏：收获日出",
-      "sort": 1
-    },
     {
       "tmdb_id": 1003596,
       "tmdb_type": "movie",
       "title": "复仇者联盟5",
+      "sort": 1
+    },
+    {
+      "tmdb_id": 1170608,
+      "tmdb_type": "movie",
+      "title": "沙丘3",
       "sort": 2
     },
     {
@@ -22,9 +22,9 @@
       "sort": 3
     },
     {
-      "tmdb_id": 1170608,
+      "tmdb_id": 1300968,
       "tmdb_type": "movie",
-      "title": "沙丘3",
+      "title": "饥饿游戏：收获日出",
       "sort": 4
     },
     {
@@ -52,15 +52,15 @@
       "sort": 8
     },
     {
-      "tmdb_id": 1421903,
-      "tmdb_type": "movie",
-      "title": "狼人魔咒",
-      "sort": 9
-    },
-    {
       "tmdb_id": 1368337,
       "tmdb_type": "movie",
       "title": "奥德赛",
+      "sort": 9
+    },
+    {
+      "tmdb_id": 1421903,
+      "tmdb_type": "movie",
+      "title": "狼人魔咒",
       "sort": 10
     },
     {
@@ -70,9 +70,9 @@
       "sort": 11
     },
     {
-      "tmdb_id": 1375441,
+      "tmdb_id": 1339713,
       "tmdb_type": "movie",
-      "title": "黄金时段",
+      "title": "痴迷",
       "sort": 12
     },
     {
@@ -82,45 +82,45 @@
       "sort": 13
     },
     {
-      "tmdb_id": 1339713,
-      "tmdb_type": "movie",
-      "title": "痴迷",
-      "sort": 14
-    },
-    {
       "tmdb_id": 791523,
       "tmdb_type": "movie",
       "title": "荒野丛林",
-      "sort": 15
-    },
-    {
-      "tmdb_id": 337372,
-      "tmdb_type": "tv",
-      "title": "埃什夫·泰克",
-      "sort": 16
+      "sort": 14
     },
     {
       "tmdb_id": 940009,
       "tmdb_type": "movie",
       "title": "雷·古恩：黑暗星城",
-      "sort": 17
+      "sort": 15
     },
     {
       "tmdb_id": 1585239,
       "tmdb_type": "movie",
       "title": "夜店小子",
-      "sort": 18
-    },
-    {
-      "tmdb_id": 1423191,
-      "tmdb_type": "movie",
-      "title": "生化危机：爆发夜",
-      "sort": 19
+      "sort": 16
     },
     {
       "tmdb_id": 1765072,
       "tmdb_type": "movie",
       "title": "一切如你所见",
+      "sort": 17
+    },
+    {
+      "tmdb_id": 1260649,
+      "tmdb_type": "movie",
+      "title": "勇敢者游戏3：失控世界",
+      "sort": 18
+    },
+    {
+      "tmdb_id": 1375441,
+      "tmdb_type": "movie",
+      "title": "黄金时段",
+      "sort": 19
+    },
+    {
+      "tmdb_id": 687163,
+      "tmdb_type": "movie",
+      "title": "挽救计划",
       "sort": 20
     }
   ]

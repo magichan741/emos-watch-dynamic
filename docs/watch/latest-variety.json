@@ -1,7 +1,7 @@
 {
   "name": "最新热播综艺",
   "cover": "https://image.tmdb.org/t/p/w780/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
-  "updated_at": "2026-12-30 11:40:27",
+  "updated_at": "2026-12-31 00:19:43",
   "videos": [
     {
       "tmdb_id": 154770,
@@ -16,15 +16,15 @@
       "sort": 2
     },
     {
-      "tmdb_id": 89861,
-      "tmdb_type": "tv",
-      "title": "密室大逃脱",
-      "sort": 3
-    },
-    {
       "tmdb_id": 231620,
       "tmdb_type": "tv",
       "title": "现在就出发",
+      "sort": 3
+    },
+    {
+      "tmdb_id": 89861,
+      "tmdb_type": "tv",
+      "title": "密室大逃脱",
       "sort": 4
     },
     {
@@ -34,21 +34,21 @@
       "sort": 5
     },
     {
+      "tmdb_id": 338938,
+      "tmdb_type": "tv",
+      "title": "后会友期",
+      "sort": 6
+    },
+    {
       "tmdb_id": 121876,
       "tmdb_type": "tv",
       "title": "花儿与少年",
-      "sort": 6
+      "sort": 7
     },
     {
       "tmdb_id": 131040,
       "tmdb_type": "tv",
       "title": "披荆斩棘",
-      "sort": 7
-    },
-    {
-      "tmdb_id": 109096,
-      "tmdb_type": "tv",
-      "title": "密室大逃脱 大神版",
       "sort": 8
     },
     {
@@ -58,9 +58,9 @@
       "sort": 9
     },
     {
-      "tmdb_id": 338938,
+      "tmdb_id": 109096,
       "tmdb_type": "tv",
-      "title": "后会友期",
+      "title": "密室大逃脱 大神版",
       "sort": 10
     },
     {
@@ -100,21 +100,21 @@
       "sort": 16
     },
     {
+      "tmdb_id": 301350,
+      "tmdb_type": "tv",
+      "title": "陈鲁豫·慢谈",
+      "sort": 17
+    },
+    {
       "tmdb_id": 331649,
       "tmdb_type": "tv",
       "title": "大哥小助理",
-      "sort": 17
+      "sort": 18
     },
     {
       "tmdb_id": 207023,
       "tmdb_type": "tv",
       "title": "鲁健访谈",
-      "sort": 18
-    },
-    {
-      "tmdb_id": 301350,
-      "tmdb_type": "tv",
-      "title": "陈鲁豫·慢谈",
       "sort": 19
     },
     {
