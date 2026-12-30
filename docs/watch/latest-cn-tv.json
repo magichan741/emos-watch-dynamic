@@ -1,7 +1,7 @@
 {
   "name": "最新流媒体剧集",
   "cover": "https://image.tmdb.org/t/p/w780/A4Hc8XPc6c96OUzCpq5zCSauXTU.jpg",
-  "updated_at": "2026-12-30 00:39:31",
+  "updated_at": "2026-12-30 11:40:27",
   "videos": [
     {
       "tmdb_id": 337372,
@@ -274,15 +274,15 @@
       "sort": 45
     },
     {
-      "tmdb_id": 283220,
-      "tmdb_type": "tv",
-      "title": "国民Quiz",
-      "sort": 46
-    },
-    {
       "tmdb_id": 308007,
       "tmdb_type": "tv",
       "title": "镶金理想",
+      "sort": 46
+    },
+    {
+      "tmdb_id": 283220,
+      "tmdb_type": "tv",
+      "title": "国民Quiz",
       "sort": 47
     },
     {
