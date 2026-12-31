@@ -1,7 +1,7 @@
 {
   "name": "最新流媒体剧集",
   "cover": "https://image.tmdb.org/t/p/w780/A4Hc8XPc6c96OUzCpq5zCSauXTU.jpg",
-  "updated_at": "2026-12-31 00:19:43",
+  "updated_at": "2026-12-31 11:48:52",
   "videos": [
     {
       "tmdb_id": 337372,
@@ -12,7 +12,7 @@
     {
       "tmdb_id": 224377,
       "tmdb_type": "tv",
-      "title": "Harry Potter",
+      "title": "哈利·波特",
       "sort": 2
     },
     {
@@ -40,21 +40,21 @@
       "sort": 6
     },
     {
+      "tmdb_id": 276161,
+      "tmdb_type": "tv",
+      "title": "铁拳教育",
+      "sort": 7
+    },
+    {
       "tmdb_id": 213375,
       "tmdb_type": "tv",
       "title": "幻视任务",
-      "sort": 7
+      "sort": 8
     },
     {
       "tmdb_id": 273240,
       "tmdb_type": "tv",
       "title": "校园之外",
-      "sort": 8
-    },
-    {
-      "tmdb_id": 276161,
-      "tmdb_type": "tv",
-      "title": "铁拳教育",
       "sort": 9
     },
     {
