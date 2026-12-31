@@ -1,7 +1,7 @@
 {
   "name": "最新电影",
   "cover": "https://image.tmdb.org/t/p/w780/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
-  "updated_at": "2026-12-31 11:48:52",
+  "updated_at": "2027-01-01 00:34:38",
   "videos": [
     {
       "tmdb_id": 1600653,
@@ -28,12 +28,6 @@
       "sort": 2
     },
     {
-      "tmdb_id": 1318314,
-      "tmdb_type": "movie",
-      "title": "இரண்டு வானம்",
-      "sort": 2
-    },
-    {
       "tmdb_id": 1421903,
       "tmdb_type": "movie",
       "title": "狼人魔咒",
@@ -43,6 +37,12 @@
       "tmdb_id": 1372443,
       "tmdb_type": "movie",
       "title": "最后一名：约翰·塔格尔的故事",
+      "sort": 2
+    },
+    {
+      "tmdb_id": 1318314,
+      "tmdb_type": "movie",
+      "title": "இரண்டு வானம்",
       "sort": 2
     },
     {

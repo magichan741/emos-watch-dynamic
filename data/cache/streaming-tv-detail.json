@@ -1447,6 +1447,18 @@
    45
   ]
  },
+ "283961": {
+  "episodes": 30,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Mango TV"
+  ],
+  "runtime": [
+   45
+  ]
+ },
  "284110": {
   "episodes": 48,
   "genres": [
@@ -1850,6 +1862,16 @@
   "runtime": [
    43
   ]
+ },
+ "289729": {
+  "episodes": 8,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "Netflix"
+  ],
+  "runtime": []
  },
  "289763": {
   "episodes": 12,
@@ -2417,6 +2439,17 @@
   ],
   "runtime": []
  },
+ "301412": {
+  "episodes": 12,
+  "genres": [
+   18,
+   35
+  ],
+  "networks": [
+   "ENA"
+  ],
+  "runtime": []
+ },
  "301507": {
   "episodes": 6,
   "genres": [
@@ -2784,6 +2817,16 @@
   ],
   "networks": [
    "tvN"
+  ],
+  "runtime": []
+ },
+ "310818": {
+  "episodes": 24,
+  "genres": [
+   18
+  ],
+  "networks": [
+   "iQiyi"
   ],
   "runtime": []
  },

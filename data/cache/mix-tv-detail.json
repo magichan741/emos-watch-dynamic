@@ -457,6 +457,15 @@
    "Netflix"
   ]
  },
+ "251491": {
+  "genres": [
+   18,
+   35
+  ],
+  "networks": [
+   "Okko"
+  ]
+ },
  "251600": {
   "genres": [
    18
@@ -1171,6 +1180,15 @@
   ],
   "networks": [
    "Apple TV"
+  ]
+ },
+ "278850": {
+  "genres": [
+   18,
+   80
+  ],
+  "networks": [
+   "WeTV"
   ]
  },
  "278882": {
@@ -3686,6 +3704,15 @@
   "networks": [
    "Shudder",
    "AMC+"
+  ]
+ },
+ "324115": {
+  "genres": [
+   80,
+   18
+  ],
+  "networks": [
+   "Netflix"
   ]
  },
  "325082": {

@@ -1,126 +1,126 @@
 {
   "name": "最新日漫",
-  "cover": "https://image.tmdb.org/t/p/w780/eJdBP4SpVX96nliyJgEjS4Ams9n.jpg",
-  "updated_at": "2026-12-31 11:48:52",
+  "cover": "https://image.tmdb.org/t/p/w780/7eniNBOYZSJC7JvRngPAA7UncZr.jpg",
+  "updated_at": "2027-01-01 00:34:38",
   "videos": [
+    {
+      "tmdb_id": 337733,
+      "tmdb_type": "tv",
+      "title": "离巢的魔王城",
+      "sort": 1
+    },
     {
       "tmdb_id": 341099,
       "tmdb_type": "tv",
       "title": "魂环",
-      "sort": 1
+      "sort": 2
     },
     {
       "tmdb_id": 342075,
       "tmdb_type": "tv",
       "title": "扭曲仙境：荒原之爪篇",
-      "sort": 2
+      "sort": 3
     },
     {
       "tmdb_id": 346152,
       "tmdb_type": "tv",
       "title": "明日的告别",
-      "sort": 3
+      "sort": 4
     },
     {
       "tmdb_id": 346386,
       "tmdb_type": "tv",
       "title": "ワンダリングメイト",
-      "sort": 4
+      "sort": 5
     },
     {
       "tmdb_id": 345745,
       "tmdb_type": "tv",
       "title": "SALON de MONDE",
-      "sort": 5
+      "sort": 6
     },
     {
       "tmdb_id": 345576,
       "tmdb_type": "tv",
       "title": "DemVAMPS",
-      "sort": 6
+      "sort": 7
     },
     {
       "tmdb_id": 326247,
       "tmdb_type": "tv",
       "title": "愚者之夜",
-      "sort": 7
+      "sort": 8
     },
     {
       "tmdb_id": 328010,
       "tmdb_type": "tv",
       "title": "恶魔纹章",
-      "sort": 8
+      "sort": 9
     },
     {
       "tmdb_id": 344876,
       "tmdb_type": "tv",
       "title": "药屋少女的呢喃：总集编",
-      "sort": 9
+      "sort": 10
     },
     {
       "tmdb_id": 306565,
       "tmdb_type": "tv",
       "title": "黑暗机器",
-      "sort": 10
+      "sort": 11
     },
     {
       "tmdb_id": 312359,
       "tmdb_type": "tv",
       "title": "龙珠超：比鲁斯",
-      "sort": 11
+      "sort": 12
     },
     {
       "tmdb_id": 288588,
       "tmdb_type": "tv",
       "title": "和没有信徒的女神大人一起攻略异世界",
-      "sort": 12
+      "sort": 13
     },
     {
       "tmdb_id": 307903,
       "tmdb_type": "tv",
       "title": "恐怖收集者",
-      "sort": 13
+      "sort": 14
     },
     {
       "tmdb_id": 295420,
       "tmdb_type": "tv",
       "title": "朱色假面",
-      "sort": 14
+      "sort": 15
     },
     {
       "tmdb_id": 320909,
       "tmdb_type": "tv",
       "title": "萤火虫的出嫁",
-      "sort": 15
+      "sort": 16
     },
     {
       "tmdb_id": 302020,
       "tmdb_type": "tv",
       "title": "铁旅！邂逅铁道少女",
-      "sort": 16
+      "sort": 17
     },
     {
       "tmdb_id": 284580,
       "tmdb_type": "tv",
       "title": "某暗部的少女共栖",
-      "sort": 17
+      "sort": 18
     },
     {
       "tmdb_id": 339014,
       "tmdb_type": "tv",
       "title": "ガールズ＆パンツァー もっとらぶらぶ作戦です！",
-      "sort": 18
+      "sort": 19
     },
     {
       "tmdb_id": 323937,
       "tmdb_type": "tv",
       "title": "兽王武神丹帝拜恩",
-      "sort": 19
-    },
-    {
-      "tmdb_id": 339181,
-      "tmdb_type": "tv",
-      "title": "マゼンチュ",
       "sort": 20
     },
     {
