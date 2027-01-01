@@ -2852,6 +2852,14 @@
    "FX"
   ]
  },
+ "304885": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "WeTV"
+  ]
+ },
  "305245": {
   "genres": [
    80,
@@ -2886,6 +2894,15 @@
   ],
   "networks": [
    "tvN"
+  ]
+ },
+ "305986": {
+  "genres": [
+   18,
+   9648
+  ],
+  "networks": [
+   "Hulu"
   ]
  },
  "306114": {
@@ -3352,6 +3369,14 @@
    "Keshet 12"
   ]
  },
+ "314936": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "iQIYI International"
+  ]
+ },
  "314939": {
   "genres": [
    18
@@ -3417,6 +3442,16 @@
   ],
   "networks": [
    "Channel 3"
+  ]
+ },
+ "316294": {
+  "genres": [
+   18,
+   80,
+   10759
+  ],
+  "networks": [
+   "ONE 31"
   ]
  },
  "316470": {
@@ -3723,6 +3758,14 @@
   "networks": [
    "Univision",
    "Las Estrellas"
+  ]
+ },
+ "325294": {
+  "genres": [
+   18
+  ],
+  "networks": [
+   "YTV"
   ]
  },
  "325755": {
