@@ -1,7 +1,7 @@
 {
   "name": "最新电影",
   "cover": "https://image.tmdb.org/t/p/w780/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
-  "updated_at": "2027-01-02 00:50:41",
+  "updated_at": "2027-01-02 11:38:00",
   "videos": [
     {
       "tmdb_id": 1600653,
@@ -330,7 +330,7 @@
     {
       "tmdb_id": 1884240,
       "tmdb_type": "movie",
-      "title": "Doomsday Avengers",
+      "title": "末日复仇者",
       "sort": 14
     },
     {

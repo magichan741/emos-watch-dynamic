@@ -1,18 +1,18 @@
 {
   "name": "最新日漫",
-  "cover": "https://image.tmdb.org/t/p/w780/cViUtyMI9ZwncPh8ka9FeiJGDui.jpg",
-  "updated_at": "2027-01-02 00:50:41",
+  "cover": "https://image.tmdb.org/t/p/w780/tIhWFS3qGCjY27dPIUJvgtrfdqV.jpg",
+  "updated_at": "2027-01-02 11:38:00",
   "videos": [
     {
-      "tmdb_id": 336994,
+      "tmdb_id": 245198,
       "tmdb_type": "tv",
-      "title": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています",
+      "title": "末世孤雄",
       "sort": 1
     },
     {
-      "tmdb_id": 313394,
+      "tmdb_id": 336994,
       "tmdb_type": "tv",
-      "title": "悠久愚者·阿兹利的贤者之道",
+      "title": "转生成胖恶女后、不知为何被最终Boss王子殿下执着纠缠",
       "sort": 2
     },
     {
